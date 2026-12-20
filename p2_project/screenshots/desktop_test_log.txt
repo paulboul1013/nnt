@@ -1,0 +1,10 @@
+桌面版模擬器 2.7（零件使用 p1 與 p2 的自製晶片，只有 Nand 是內建）
+2026-12-19 22:01:44
+PASS  HalfAdder  End of script - Comparison ended successfully
+PASS  FullAdder  End of script - Comparison ended successfully
+PASS  Add16      End of script - Comparison ended successfully
+PASS  Inc16      End of script - Comparison ended successfully
+PASS  ALU-basic  End of script - Comparison ended successfully
+PASS  ALU        End of script - Comparison ended successfully
+PASS  ALU-zr     End of script - Comparison ended successfully
+-- 7/7 通過
