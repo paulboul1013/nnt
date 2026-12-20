@@ -1,0 +1,12 @@
+桌面版模擬器 2.7（零件使用 p1、p2、p3 的自製晶片；內建的只有 Nand、DFF，以及 b 的 RAM64）
+2026-12-19 22:50:14
+PASS  a/Bit       End of script - Comparison ended successfully (0s)
+PASS  a/Register  End of script - Comparison ended successfully (0s)
+PASS  a/RAM8      End of script - Comparison ended successfully (1s)
+PASS  a/RAM64     End of script - Comparison ended successfully (0s)
+PASS  a/PC        End of script - Comparison ended successfully (1s)
+PASS  a/PC-hold   End of script - Comparison ended successfully (0s)
+PASS  b/RAM512    End of script - Comparison ended successfully (0s)
+PASS  b/RAM4K     End of script - Comparison ended successfully (0s)
+PASS  b/RAM16K    End of script - Comparison ended successfully (1s)
+-- 9/9 通過
