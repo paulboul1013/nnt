@@ -1,0 +1,11 @@
+PASS  Memory               Memory: Comparison ended successfully（圖形介面）
+PASS  Memory-kbd           End of script - Comparison ended successfully
+PASS  CPU                  End of script - Comparison ended successfully
+PASS  CPU-external         End of script - Comparison ended successfully
+PASS  CPU-ainst            End of script - Comparison ended successfully
+PASS  ComputerAdd          End of script - Comparison ended successfully
+PASS  ComputerMax          End of script - Comparison ended successfully
+PASS  ComputerRect         End of script - Comparison ended successfully
+PASS  ComputerRect-screen  End of script - Comparison ended successfully
+PASS  ComputerHello        End of script - Comparison ended successfully
+-- 10/10 通過
