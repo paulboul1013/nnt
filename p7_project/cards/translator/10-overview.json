@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "VM 翻譯器",
+  "stage": "總覽",
+  "title": "push local 2 走過哪些地方？",
+  "highlight": "push local 2",
+  "subtitle": "從 .vm 的一行字，到 .asm 的一段指令",
+  "steps": [
+    {
+      "icon": "❓",
+      "action": "還有嗎？",
+      "result": "沒有就到 8",
+      "color": "blue"
+    },
+    {
+      "icon": "📖",
+      "action": "讀進來",
+      "result": "advance",
+      "color": "blue"
+    },
+    {
+      "icon": "🧹",
+      "action": "清理並切開",
+      "result": "得到三個詞",
+      "color": "blue"
+    },
+    {
+      "icon": "🔎",
+      "action": "問類型",
+      "result": "C_PUSH",
+      "color": "blue"
+    },
+    {
+      "icon": "📨",
+      "action": "取參數",
+      "result": "local 和 2",
+      "color": "blue"
+    },
+    {
+      "icon": "🚦",
+      "action": "派工",
+      "result": "writePushPop",
+      "color": "yellow"
+    },
+    {
+      "icon": "✍️",
+      "action": "寫出一段",
+      "result": "寫完回到 1",
+      "color": "purple"
+    },
+    {
+      "icon": "💾",
+      "action": "關閉檔案",
+      "result": "Xxx.asm",
+      "color": "purple"
+    }
+  ],
+  "body": [
+    "藍色是 **Parser**，黃色是**主程式**，紫色是 **CodeWriter**。",
+    "只有 CodeWriter 知道 `local` 要從 LCL 找起。"
+  ],
+  "example": [
+    "LCL = 300 時，這段輸出執行後會把 RAM[302] 的值推入堆疊",
+    "翻譯時看不到 300：那是**執行時**才存在的值"
+  ]
+}

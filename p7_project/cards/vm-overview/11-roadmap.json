@@ -1,0 +1,64 @@
+{
+  "type": "flow",
+  "section": "虛擬機與堆疊",
+  "stage": "總覽",
+  "title": "程式怎麼走到硬體？",
+  "highlight": "走到硬體",
+  "subtitle": "以 c = s1 + y 為例，標出每一段由哪個專案完成",
+  "steps": [
+    {
+      "icon": "✍️",
+      "action": "高階程式",
+      "result": "`c = s1 + y`",
+      "color": "white",
+      "note": "p9 寫 Jack"
+    },
+    {
+      "icon": "🧾",
+      "action": "編譯器",
+      "result": "名字換成區段",
+      "color": "mint",
+      "note": "p10、p11"
+    },
+    {
+      "icon": "🍽️",
+      "action": "VM 指令",
+      "result": "4 條堆疊操作",
+      "color": "blue"
+    },
+    {
+      "icon": "🗣️",
+      "action": "VM 翻譯器",
+      "result": "展開每條指令",
+      "color": "yellow",
+      "note": "p7、p8"
+    },
+    {
+      "icon": "📜",
+      "action": "組合語言",
+      "result": "操作 SP 和 RAM",
+      "color": "purple"
+    },
+    {
+      "icon": "🔤",
+      "action": "組譯器",
+      "result": "換成 0 和 1",
+      "color": "white",
+      "note": "p6 已完成"
+    },
+    {
+      "icon": "💻",
+      "action": "Hack 電腦",
+      "result": "c 變成 42",
+      "color": "white",
+      "note": "p1–p5 已完成"
+    }
+  ],
+  "body": [
+    "**p7 做第 4 步的前半**：push/pop 和 9 個算術邏輯指令。p8 補上分支與函式。",
+    "p12 的作業系統提供畫面輸出、記憶體配置等服務，不在這條線上。"
+  ],
+  "example": [
+    "做 p7 時還沒有編譯器，所以官方直接給你 `.vm` 檔"
+  ]
+}

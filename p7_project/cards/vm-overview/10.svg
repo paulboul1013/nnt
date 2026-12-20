@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 486">
+<rect x="8" y="6" width="300" height="84" rx="10" class="box f-cream "/>
+<text x="24" y="40" font-size="26" class="mono b" text-anchor="start">constant</text>
+<text x="24" y="76" font-size="26" class="" text-anchor="start">常數 0、1、2…</text>
+<rect x="320" y="6" width="300" height="84" rx="10" class="box f-mint "/>
+<text x="336" y="40" font-size="26" class="mono b" text-anchor="start">argument</text>
+<text x="336" y="76" font-size="26" class="" text-anchor="start">函式的參數</text>
+<rect x="8" y="100" width="300" height="84" rx="10" class="box f-mint "/>
+<text x="24" y="134" font-size="26" class="mono b" text-anchor="start">local</text>
+<text x="24" y="170" font-size="26" class="" text-anchor="start">函式的區域變數</text>
+<rect x="320" y="100" width="300" height="84" rx="10" class="box f-apricot "/>
+<text x="336" y="134" font-size="26" class="mono b" text-anchor="start">static</text>
+<text x="336" y="170" font-size="26" class="" text-anchor="start">類別的靜態變數</text>
+<rect x="8" y="194" width="300" height="84" rx="10" class="box f-mint "/>
+<text x="24" y="228" font-size="26" class="mono b" text-anchor="start">this</text>
+<text x="24" y="264" font-size="26" class="" text-anchor="start">物件的欄位</text>
+<rect x="320" y="194" width="300" height="84" rx="10" class="box f-mint "/>
+<text x="336" y="228" font-size="26" class="mono b" text-anchor="start">that</text>
+<text x="336" y="264" font-size="26" class="" text-anchor="start">陣列的元素</text>
+<rect x="8" y="288" width="300" height="84" rx="10" class="box f-apricot "/>
+<text x="24" y="322" font-size="26" class="mono b" text-anchor="start">pointer</text>
+<text x="24" y="358" font-size="26" class="" text-anchor="start">this、that 的起點</text>
+<rect x="320" y="288" width="300" height="84" rx="10" class="box f-apricot "/>
+<text x="336" y="322" font-size="26" class="mono b" text-anchor="start">temp</text>
+<text x="336" y="358" font-size="26" class="" text-anchor="start">編譯器的暫存格</text>
+<rect x="104" y="406" width="90" height="48" rx="10" class="box f-blue "/><text x="149.0" y="439.1" font-size="26" class="b" text-anchor="middle">堆疊</text>
+<line x1="500" y1="420" x2="202" y2="420" class="line " marker-end="url(#arrow)"/>
+<line x1="200" y1="442" x2="498" y2="442" class="line " marker-end="url(#arrow)"/>
+<rect x="506" y="406" width="90" height="48" rx="10" class="box f-white "/><text x="551.0" y="439.1" font-size="26" class="b" text-anchor="middle">區段</text>
+<text x="350" y="410" font-size="26" class="mono b" text-anchor="middle">push</text>
+<text x="350" y="472" font-size="26" class="mono b" text-anchor="middle">pop</text>
+</svg>

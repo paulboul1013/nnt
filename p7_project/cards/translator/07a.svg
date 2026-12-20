@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="4" width="92" height="44" rx="10" class="box f-blue "/><text x="52.0" y="35.1" font-size="26" class="mono" text-anchor="middle">eq</text>
+<line x1="102" y1="26" x2="134" y2="26" class="line " marker-end="url(#arrow)"/>
+<rect x="144" y="4" width="130" height="44" rx="10" class="box f-purple "/><text x="209.0" y="35.1" font-size="26" class="mono" text-anchor="middle">(TRUE)</text>
+<rect x="6" y="56" width="92" height="44" rx="10" class="box f-blue "/><text x="52.0" y="87.1" font-size="26" class="mono" text-anchor="middle">lt</text>
+<line x1="102" y1="78" x2="134" y2="78" class="line " marker-end="url(#arrow)"/>
+<rect x="144" y="56" width="130" height="44" rx="10" class="box f-purple "/><text x="209.0" y="87.1" font-size="26" class="mono" text-anchor="middle">(TRUE)</text>
+<text x="290" y="62" font-size="26" class="b" text-anchor="start">名字撞在一起</text>
+<text x="6" y="144" font-size="26" class="" text-anchor="start">eq 一跳，跳到別人的標籤</text>
+</svg>

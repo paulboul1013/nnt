@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "標準映射與 push/pop",
+  "stage": "總覽",
+  "title": "pop local 2 怎麼走完？",
+  "highlight": "怎麼走完",
+  "subtitle": "LCL = 300、SP = 258，堆疊頂端是 8",
+  "steps": [
+    {
+      "icon": "📖",
+      "action": "讀指令",
+      "result": "pop、local、2",
+      "color": "white"
+    },
+    {
+      "icon": "🗺️",
+      "action": "看區段",
+      "result": "local 用 LCL",
+      "color": "mint"
+    },
+    {
+      "icon": "🧮",
+      "action": "算位址",
+      "result": "300 + 2 = 302",
+      "color": "mint"
+    },
+    {
+      "icon": "📝",
+      "action": "寄放位址",
+      "result": "R13 = 302",
+      "color": "white"
+    },
+    {
+      "icon": "⬅️",
+      "action": "SP--",
+      "result": "258 → 257",
+      "color": "yellow"
+    },
+    {
+      "icon": "🍽️",
+      "action": "取頂端的值",
+      "result": "D = 8",
+      "color": "blue"
+    },
+    {
+      "icon": "🚶",
+      "action": "走回 302",
+      "result": "照 R13 走",
+      "color": "white"
+    },
+    {
+      "icon": "✅",
+      "action": "放下",
+      "result": "RAM[302] = 8",
+      "color": "mint"
+    }
+  ],
+  "body": [
+    "1 和 2 是翻譯器在**翻譯時**做的；3 到 8 由產生的組合語言在**執行時**做。",
+    "四個基底型區段都走這條路。換成 temp，第 3 步就改成 5 + i。"
+  ],
+  "example": [
+    "執行前：SP = 258，`RAM[257]` = 8，`RAM[302]` = 0",
+    "執行後：SP = 257，`RAM[302]` = 8"
+  ]
+}

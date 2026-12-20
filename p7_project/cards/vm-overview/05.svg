@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 410">
+<text x="112" y="34" font-size="26" class="b" text-anchor="middle">add 之前</text>
+<line x1="82" y1="58" x2="170" y2="58" class="line" style="stroke-width:6"/><rect x="90" y="58" width="72" height="40" rx="0" class="box f-blue "/><text x="126.0" y="87.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="90" y="98" width="72" height="40" rx="0" class="box f-blue "/><text x="126.0" y="127.1" font-size="26" class="mono b" text-anchor="middle">3</text><rect x="90" y="138" width="72" height="40" rx="0" class="box f-yellow "/><text x="126.0" y="167.1" font-size="26" class="mono b" text-anchor="middle">7</text><rect x="90" y="178" width="72" height="40" rx="0" class="box f-white thin dash"/><rect x="16" y="182.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="43.0" y="205.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M73 189.0 L87 198.0 L73 207.0 Z" class="box f-ink" style="stroke-width:1"/>
+<rect x="204" y="58" width="180" height="150" rx="10" class="box f-cream "/>
+<text x="294" y="94" font-size="26" class="mono b" text-anchor="middle">add</text>
+<text x="294" y="134" font-size="26" class="" text-anchor="middle">彈出 7 和 3</text>
+<text x="294" y="174" font-size="26" class="b" text-anchor="middle">3 + 7 = 10</text>
+<line x1="168" y1="130" x2="199" y2="130" class="line " marker-end="url(#arrow)"/>
+<line x1="388" y1="130" x2="438" y2="130" class="line " marker-end="url(#arrow)"/>
+<text x="552" y="34" font-size="26" class="b" text-anchor="middle">add 之後</text>
+<line x1="522" y1="58" x2="610" y2="58" class="line" style="stroke-width:6"/><rect x="530" y="58" width="72" height="40" rx="0" class="box f-blue "/><text x="566.0" y="87.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="530" y="98" width="72" height="40" rx="0" class="box f-yellow "/><text x="566.0" y="127.1" font-size="26" class="mono b" text-anchor="middle">10</text><rect x="530" y="138" width="72" height="40" rx="0" class="box f-white thin dash"/><rect x="456" y="142.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="483.0" y="165.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M513 149.0 L527 158.0 L513 167.0 Z" class="box f-ink" style="stroke-width:1"/>
+<line x1="10" y1="246" x2="618" y2="246" class="line thin dash"/>
+<line x1="82" y1="276" x2="170" y2="276" class="line" style="stroke-width:6"/><rect x="90" y="276" width="72" height="40" rx="0" class="box f-blue "/><text x="126.0" y="305.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="90" y="316" width="72" height="40" rx="0" class="box f-yellow "/><text x="126.0" y="345.1" font-size="26" class="mono b" text-anchor="middle">10</text><rect x="90" y="356" width="72" height="40" rx="0" class="box f-white thin dash"/><rect x="16" y="360.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="43.0" y="383.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M73 367.0 L87 376.0 L73 385.0 Z" class="box f-ink" style="stroke-width:1"/>
+<rect x="204" y="270" width="180" height="126" rx="10" class="box f-cream "/>
+<text x="294" y="306" font-size="26" class="mono b" text-anchor="middle">neg</text>
+<text x="294" y="344" font-size="26" class="" text-anchor="middle">只彈出 10</text>
+<text x="294" y="380" font-size="26" class="b" text-anchor="middle">變號 → -10</text>
+<line x1="168" y1="336" x2="199" y2="336" class="line " marker-end="url(#arrow)"/>
+<line x1="388" y1="336" x2="438" y2="336" class="line " marker-end="url(#arrow)"/>
+<line x1="522" y1="276" x2="610" y2="276" class="line" style="stroke-width:6"/><rect x="530" y="276" width="72" height="40" rx="0" class="box f-blue "/><text x="566.0" y="305.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="530" y="316" width="72" height="40" rx="0" class="box f-yellow "/><text x="566.0" y="345.1" font-size="26" class="mono b" text-anchor="middle">-10</text><rect x="530" y="356" width="72" height="40" rx="0" class="box f-white thin dash"/><rect x="456" y="360.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="483.0" y="383.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M513 367.0 L527 376.0 L513 385.0 Z" class="box f-ink" style="stroke-width:1"/>
+</svg>

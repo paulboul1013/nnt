@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "VM 翻譯器",
+  "stage": "細節",
+  "title": "static 要用到檔名",
+  "highlight": "檔名",
+  "subtitle": "像在置物櫃貼上部門名，別部門就不會拿錯",
+  "life": {
+    "emoji": "🏷️🗄️",
+    "lines": [
+      "櫃子貼「業務部 3」",
+      "會計部也有 3 號",
+      "名字不同就不會混"
+    ],
+    "lookup": {
+      "title": "只寫部門名",
+      "rows": [
+        "不必寫整段地址"
+      ]
+    }
+  },
+  "tech": "08.svg",
+  "body": [
+    "`static i` 翻成符號 `Xxx.i`，`Xxx` 是**不含路徑、不含副檔名**的檔名。",
+    "所以 CodeWriter 必須知道輸入檔叫什麼，官方 API 卻沒寫怎麼給它。"
+  ],
+  "example": [
+    "`StaticTest.vm` 裡的 `pop static 3` → 符號 `StaticTest.3`",
+    "實測：帶著路徑時，錯誤訊息是 `'home' is found`"
+  ]
+}

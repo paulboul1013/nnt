@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="82" y="30" font-size="26" class="b" text-anchor="middle">執行前</text>
+<rect x="62" y="46" width="76" height="40" rx="0" class="box f-yellow"/><text x="100.0" y="75.1" font-size="26" class="mono b" text-anchor="middle">258</text>
+<text x="52" y="75.0" font-size="26" class="mono muted" text-anchor="end">SP</text>
+<rect x="62" y="86" width="76" height="40" rx="0" class="box f-mint"/><text x="100.0" y="115.1" font-size="26" class="mono b" text-anchor="middle">300</text>
+<text x="52" y="115.0" font-size="26" class="mono muted" text-anchor="end">LCL</text>
+<rect x="62" y="144" width="76" height="40" rx="0" class="box f-blue"/><text x="100.0" y="173.1" font-size="26" class="mono b" text-anchor="middle">7</text>
+<text x="52" y="173.0" font-size="26" class="mono muted" text-anchor="end">256</text>
+<rect x="62" y="184" width="76" height="40" rx="0" class="box f-blue"/><text x="100.0" y="213.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<text x="52" y="213.0" font-size="26" class="mono muted" text-anchor="end">257</text>
+<rect x="62" y="224" width="76" height="40" rx="0" class="box f-white"/><text x="100.0" y="253.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="52" y="253.0" font-size="26" class="mono muted" text-anchor="end">258</text>
+<rect x="62" y="282" width="76" height="40" rx="0" class="box f-mint"/><text x="100.0" y="311.1" font-size="26" class="mono b" text-anchor="middle">10</text>
+<text x="52" y="311.0" font-size="26" class="mono muted" text-anchor="end">300</text>
+<rect x="62" y="322" width="76" height="40" rx="0" class="box f-mint"/><text x="100.0" y="351.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="52" y="351.0" font-size="26" class="mono muted" text-anchor="end">301</text>
+<rect x="62" y="362" width="76" height="40" rx="0" class="box f-mint"/><text x="100.0" y="391.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="52" y="391.0" font-size="26" class="mono muted" text-anchor="end">302</text>
+<line x1="168" y1="244" x2="144" y2="244" class="line thin" marker-end="url(#arrow)"/><text x="179" y="253" font-size="26" class="b" text-anchor="start">SP</text>
+<text x="492" y="30" font-size="26" class="b" text-anchor="middle">執行後</text>
+<rect x="472" y="46" width="76" height="40" rx="0" class="box f-yellow"/><text x="510.0" y="75.1" font-size="26" class="mono b" text-anchor="middle">257</text>
+<text x="462" y="75.0" font-size="26" class="mono muted" text-anchor="end">SP</text>
+<rect x="472" y="86" width="76" height="40" rx="0" class="box f-mint"/><text x="510.0" y="115.1" font-size="26" class="mono b" text-anchor="middle">300</text>
+<text x="462" y="115.0" font-size="26" class="mono muted" text-anchor="end">LCL</text>
+<rect x="472" y="144" width="76" height="40" rx="0" class="box f-blue"/><text x="510.0" y="173.1" font-size="26" class="mono b" text-anchor="middle">7</text>
+<text x="462" y="173.0" font-size="26" class="mono muted" text-anchor="end">256</text>
+<rect x="472" y="184" width="76" height="40" rx="0" class="box f-white"/><text x="510.0" y="213.1" font-size="26" class="mono" text-anchor="middle">8</text>
+<text x="462" y="213.0" font-size="26" class="mono muted" text-anchor="end">257</text>
+<rect x="472" y="224" width="76" height="40" rx="0" class="box f-white"/><text x="510.0" y="253.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="462" y="253.0" font-size="26" class="mono muted" text-anchor="end">258</text>
+<rect x="472" y="282" width="76" height="40" rx="0" class="box f-mint"/><text x="510.0" y="311.1" font-size="26" class="mono b" text-anchor="middle">10</text>
+<text x="462" y="311.0" font-size="26" class="mono muted" text-anchor="end">300</text>
+<rect x="472" y="322" width="76" height="40" rx="0" class="box f-mint"/><text x="510.0" y="351.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="462" y="351.0" font-size="26" class="mono muted" text-anchor="end">301</text>
+<rect x="472" y="362" width="76" height="40" rx="0" class="box f-yellow"/><text x="510.0" y="391.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<text x="462" y="391.0" font-size="26" class="mono muted" text-anchor="end">302</text>
+<line x1="578" y1="204" x2="554" y2="204" class="line thin" marker-end="url(#arrow)"/><text x="589" y="213" font-size="26" class="b" text-anchor="start">SP</text>
+<rect x="228" y="50" width="150" height="44" rx="10" class="box f-purple"/><text x="303.0" y="81.1" font-size="26" class="b" text-anchor="middle">1 算位址</text>
+<text x="303" y="128" font-size="26" class="" text-anchor="middle">300 + 2 = 302</text>
+<rect x="228" y="158" width="150" height="44" rx="10" class="box f-purple"/><text x="303.0" y="189.1" font-size="26" class="b" text-anchor="middle">2 SP--</text>
+<text x="303" y="236" font-size="26" class="" text-anchor="middle">258 → 257</text>
+<rect x="228" y="290" width="150" height="44" rx="10" class="box f-purple"/><text x="303.0" y="321.1" font-size="26" class="b" text-anchor="middle">3 搬過去</text>
+<text x="303" y="368" font-size="26" class="" text-anchor="middle">RAM[302] ← 8</text>
+<text x="8" y="436" font-size="26" class="muted" text-anchor="start">257 裡的 8 還在，但已經不算堆疊的內容</text>
+</svg>

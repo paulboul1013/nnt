@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="10" y="8" width="608" height="52" rx="10" class="box f-cream "/><text x="314.0" y="43.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text xml:space="preserve" x="26" y="43" font-size="26" class="mono" text-anchor="start">    push local 2  // 取值 \r\n</text>
+<line x1="60" y1="64" x2="60" y2="100" class="line " marker-end="url(#arrow)"/>
+<text x="82" y="94" font-size="26" class="muted" text-anchor="start">砍掉 // 之後的字，再去頭去尾</text>
+<rect x="10" y="108" width="240" height="48" rx="10" class="box f-white "/><text x="130.0" y="141.1" font-size="26" class="mono" text-anchor="middle">push local 2</text>
+<line x1="60" y1="160" x2="60" y2="196" class="line " marker-end="url(#arrow)"/>
+<text x="82" y="190" font-size="26" class="muted" text-anchor="start">依空白切開</text>
+<rect x="10" y="204" width="130" height="50" rx="10" class="box f-blue "/><text x="75.0" y="238.1" font-size="26" class="mono b" text-anchor="middle">push</text>
+<line x1="75" y1="258" x2="75" y2="300" class="line " marker-end="url(#arrow)"/>
+<rect x="230" y="204" width="130" height="50" rx="10" class="box f-mint "/><text x="295.0" y="238.1" font-size="26" class="mono b" text-anchor="middle">local</text>
+<line x1="295" y1="258" x2="295" y2="300" class="line " marker-end="url(#arrow)"/>
+<rect x="450" y="204" width="130" height="50" rx="10" class="box f-yellow "/><text x="515.0" y="238.1" font-size="26" class="mono b" text-anchor="middle">2</text>
+<line x1="515" y1="258" x2="515" y2="300" class="line " marker-end="url(#arrow)"/>
+<text x="10" y="336" font-size="26" class="mono b" text-anchor="start">commandType</text>
+<text x="10" y="374" font-size="26" class="mono" text-anchor="start">C_PUSH</text>
+<text x="230" y="336" font-size="26" class="mono b" text-anchor="start">arg1</text>
+<text x="230" y="374" font-size="26" class="mono" text-anchor="start">&quot;local&quot;</text>
+<text x="376" y="374" font-size="26" class="muted" text-anchor="start">字串</text>
+<text x="450" y="336" font-size="26" class="mono b" text-anchor="start">arg2</text>
+<text x="450" y="374" font-size="26" class="mono" text-anchor="start">2</text>
+<text x="486" y="374" font-size="26" class="muted" text-anchor="start">整數</text>
+<text x="10" y="426" font-size="26" class="b" text-anchor="start">Parser 不知道 local 在 RAM 的哪裡，也不必知道</text>
+</svg>

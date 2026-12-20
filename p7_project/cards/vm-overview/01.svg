@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 410">
+<text x="60" y="34" font-size="26" class="b" text-anchor="middle">高階語言</text>
+<text x="274" y="34" font-size="26" class="b" text-anchor="middle">VM 指令</text>
+<text x="530" y="34" font-size="26" class="b" text-anchor="middle">組合語言</text>
+<rect x="8" y="160" width="104" height="56" rx="10" class="box f-white "/><text x="60.0" y="197.1" font-size="26" class="mono b" text-anchor="middle">7 + 8</text>
+<line x1="116" y1="188" x2="140" y2="188" class="line " marker-end="url(#arrow)"/>
+<text x="60" y="258" font-size="26" class="" text-anchor="middle">編譯器</text>
+<text x="60" y="292" font-size="22" class="muted sm" text-anchor="middle">p10、p11</text>
+<rect x="146" y="92" width="258" height="52" rx="10" class="box f-blue "/><text x="275.0" y="127.1" font-size="26" class="mono b" text-anchor="middle">push constant 7</text>
+<rect x="146" y="164" width="258" height="52" rx="10" class="box f-white "/><text x="275.0" y="199.1" font-size="26" class="mono" text-anchor="middle">push constant 8</text>
+<rect x="146" y="236" width="258" height="52" rx="10" class="box f-white "/><text x="275.0" y="271.1" font-size="26" class="mono" text-anchor="middle">add</text>
+<line x1="408" y1="118" x2="446" y2="118" class="line " marker-end="url(#arrow)"/>
+<text x="275" y="346" font-size="26" class="" text-anchor="middle">VM 翻譯器</text>
+<text x="275" y="380" font-size="22" class="muted sm" text-anchor="middle">p7、p8</text>
+<rect x="454" y="52" width="152" height="300" rx="10" class="box f-purple "/>
+<text x="478" y="90" font-size="26" class="mono" text-anchor="start">@7</text>
+<text x="478" y="130" font-size="26" class="mono" text-anchor="start">D=A</text>
+<text x="478" y="170" font-size="26" class="mono" text-anchor="start">@SP</text>
+<text x="478" y="210" font-size="26" class="mono" text-anchor="start">A=M</text>
+<text x="478" y="250" font-size="26" class="mono" text-anchor="start">M=D</text>
+<text x="478" y="290" font-size="26" class="mono" text-anchor="start">@SP</text>
+<text x="478" y="330" font-size="26" class="mono" text-anchor="start">M=M+1</text>
+<text x="530" y="388" font-size="26" class="b" text-anchor="middle">1 條變 7 條</text>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "type": "compare",
+  "section": "VM 翻譯器",
+  "stage": "陷阱",
+  "title": "標籤名稱可以寫死嗎？",
+  "highlight": "寫死",
+  "subtitle": "SimpleAdd 測不出來，到 StackTest 才出事",
+  "life": {
+    "items": [
+      {
+        "emoji": "😵",
+        "name": "寫死名稱",
+        "color": "apricot",
+        "line": "兩間都叫「會議室」"
+      },
+      {
+        "emoji": "🔢",
+        "name": "加上編號",
+        "color": "mint",
+        "line": "會議室 0、會議室 1"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "寫死",
+      "color": "apricot",
+      "tech": "07a.svg"
+    },
+    {
+      "name": "編號",
+      "color": "mint",
+      "tech": "07b.svg"
+    }
+  ],
+  "body": [
+    "StackTest 有 9 個比較指令，每個都要自己的標籤。CodeWriter 要留一個**計數器**，整個檔案共用，不歸零。"
+  ],
+  "example": [
+    "實測：標籤全部同名時，第一個 `eq` 就跳到最後一個標籤",
+    "結果 SP 停在 258，正確答案是 266，比較失敗"
+  ]
+}

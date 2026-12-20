@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "VM 翻譯器",
+  "stage": "機制",
+  "title": "和 p6 組譯器差在哪？",
+  "highlight": "差在哪",
+  "subtitle": "都是讀文字、寫文字，難的地方卻不同",
+  "life": {
+    "items": [
+      {
+        "emoji": "📖",
+        "name": "查字典",
+        "color": "purple",
+        "line": "一個字換一個字"
+      },
+      {
+        "emoji": "🗣️",
+        "name": "口譯",
+        "color": "blue",
+        "line": "一句展開成步驟"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "組譯器",
+      "color": "purple",
+      "tech": "02a.svg"
+    },
+    {
+      "name": "翻譯器",
+      "color": "blue",
+      "tech": "02b.svg"
+    }
+  ],
+  "body": [
+    "組譯器難在**查位址**：標籤可能先使用、後宣告。翻譯器難在**設計組合語言**。",
+    "翻譯器只要寫出符號名稱，位址留給組譯器去算。"
+  ],
+  "example": [
+    "翻譯器寫 `@LCL`、`@StaticTest.3`，不必知道它們是幾號",
+    "這些名字由後面的組譯器換成數字，p6 已經做好了"
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="6" y="34" font-size="26" class="b" text-anchor="start">正常：19 條指令</text>
+<rect x="6" y="48" width="155.79999999999998" height="50" rx="10" class="box f-purple"/><text x="83.89999999999999" y="82.1" font-size="26" class="b" text-anchor="middle">程式</text>
+<rect x="161.79999999999998" y="48" width="336.2" height="50" rx="10" class="box f-cream"/><text x="329.9" y="82.1" font-size="26" class="" text-anchor="middle">空 ROM，什麼都不變</text>
+<text x="6" y="152" font-size="26" class="b" text-anchor="start">太肥：62 條指令</text>
+<rect x="6" y="166" width="491.99999999999994" height="50" rx="10" class="box f-purple"/><text x="251.99999999999997" y="200.1" font-size="26" class="b" text-anchor="middle">跑了 60 個週期，答案還沒寫進去</text>
+<line x1="498" y1="22" x2="498" y2="250" class="line dash"/>
+<text x="508" y="70" font-size="22" class="b sm" text-anchor="start">repeat 60</text>
+<text x="508" y="98" font-size="22" class="sm" text-anchor="start">到此為止</text>
+<text x="508" y="210" font-size="22" class="b sm" text-anchor="start">還差 2 條</text>
+<text x="6" y="284" font-size="26" class="b" text-anchor="start">各測試平均每條 VM 指令可用的週期</text>
+<rect x="6" y="302" width="114" height="50" rx="10" class="box f-white"/><text x="63.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">20</text>
+<text x="63" y="386" font-size="26" class="" text-anchor="middle">Simple</text>
+<rect x="130" y="302" width="114" height="50" rx="10" class="box f-white"/><text x="187.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">26</text>
+<text x="187" y="386" font-size="26" class="" text-anchor="middle">Stack</text>
+<rect x="254" y="302" width="114" height="50" rx="10" class="box f-white"/><text x="311.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">24</text>
+<text x="311" y="386" font-size="26" class="" text-anchor="middle">Basic</text>
+<rect x="378" y="302" width="114" height="50" rx="10" class="box f-white"/><text x="435.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">30</text>
+<text x="435" y="386" font-size="26" class="" text-anchor="middle">Pointer</text>
+<rect x="502" y="302" width="114" height="50" rx="10" class="box f-yellow"/><text x="559.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">18</text>
+<text x="559" y="386" font-size="26" class="" text-anchor="middle">Static</text>
+<text x="6" y="428" font-size="26" class="muted" text-anchor="start">StaticTest 最緊：200 ÷ 11 ≈ 18</text>
+</svg>

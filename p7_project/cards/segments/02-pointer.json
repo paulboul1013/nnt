@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "標準映射與 push/pop",
+  "stage": "機制",
+  "title": "指標：D=M 和 A=M 差在哪？",
+  "highlight": "指標",
+  "subtitle": "先執行 @SP，站在 0 號格前；格子裡的便條寫著 258",
+  "life": {
+    "items": [
+      {
+        "emoji": "📝",
+        "name": "抄下號碼",
+        "color": "apricot",
+        "line": "人還站在 0 號櫃"
+      },
+      {
+        "emoji": "🚶",
+        "name": "照號碼走",
+        "color": "mint",
+        "line": "走到 258 號櫃前"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "D=M",
+      "color": "apricot",
+      "tech": "02a.svg"
+    },
+    {
+      "name": "A=M",
+      "color": "mint",
+      "tech": "02b.svg"
+    }
+  ],
+  "body": [
+    "**指標**就是「內容是位址」的格子，SP 就是一個指標。",
+    "M 永遠是 A 所指的那一格，所以 `A=M` 之後讀寫的是**指標指到的格子**。"
+  ],
+  "example": [
+    "`@SP` 之後寫 `M=D`：蓋掉便條本身，`RAM[0]` 被改掉",
+    "`@SP`、`A=M` 之後寫 `M=D`：值放進 `RAM[258]`，便條沒事"
+  ]
+}

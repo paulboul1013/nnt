@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "算術邏輯指令",
+  "stage": "細節",
+  "title": "先彈出來的是 y",
+  "highlight": "y",
+  "subtitle": "後放的先拿到，所以 sub 要算「後拿到的減先拿到的」",
+  "life": {
+    "items": [
+      {
+        "emoji": "💸",
+        "name": "84 − 112",
+        "color": "yellow",
+        "line": "有 84 付 112，欠 28"
+      },
+      {
+        "emoji": "💰",
+        "name": "112 − 84",
+        "color": "white",
+        "line": "有 112 付 84，剩 28"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "x − y",
+      "color": "yellow",
+      "tech": "03a.svg"
+    },
+    {
+      "name": "y − x",
+      "color": "white",
+      "tech": "03b.svg"
+    }
+  ],
+  "body": [
+    "x 先推入、y 後推入，所以**頂端是 y**。`sub` 要算 x − y，寫反時正負號顛倒。",
+    "`gt` 和 `lt` 也看順序；`add`、`and`、`or`、`eq` 則不受影響。"
+  ],
+  "example": [
+    "取自 StackTest.vm 的 `push constant 112`、`sub`",
+    "只把 `sub` 寫反，RAM[265] 變成 −115，測試失敗（實測）"
+  ]
+}

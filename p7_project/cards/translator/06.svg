@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="10" y="6" width="608" height="112" rx="10" class="box f-white "/>
+<rect x="22" y="18" width="86" height="88" rx="10" class="box f-blue "/><text x="65.0" y="71.8" font-size="28" class="b" text-anchor="middle">二元</text>
+<text x="126" y="52" font-size="26" class="mono b" text-anchor="start">add sub and or</text>
+<text x="126" y="96" font-size="26" class="muted" text-anchor="start">取出兩個值</text>
+<line x1="298" y1="86" x2="328" y2="86" class="line thin" marker-end="url(#arrow)"/>
+<text x="340" y="96" font-size="26" class="" text-anchor="start">放回一個，SP 減 1</text>
+<rect x="10" y="130" width="608" height="112" rx="10" class="box f-white "/>
+<rect x="22" y="142" width="86" height="88" rx="10" class="box f-blue "/><text x="65.0" y="195.8" font-size="28" class="b" text-anchor="middle">一元</text>
+<text x="126" y="176" font-size="26" class="mono b" text-anchor="start">neg not</text>
+<text x="126" y="220" font-size="26" class="muted" text-anchor="start">只動頂端的值</text>
+<line x1="298" y1="210" x2="328" y2="210" class="line thin" marker-end="url(#arrow)"/>
+<text x="340" y="220" font-size="26" class="" text-anchor="start">原地改寫，SP 不變</text>
+<rect x="10" y="254" width="608" height="112" rx="10" class="box f-white "/>
+<rect x="22" y="266" width="86" height="88" rx="10" class="box f-blue "/><text x="65.0" y="319.8" font-size="28" class="b" text-anchor="middle">比較</text>
+<text x="126" y="300" font-size="26" class="mono b" text-anchor="start">eq gt lt</text>
+<text x="126" y="344" font-size="26" class="muted" text-anchor="start">取出兩個值</text>
+<line x1="298" y1="334" x2="328" y2="334" class="line thin" marker-end="url(#arrow)"/>
+<text x="340" y="344" font-size="26" class="" text-anchor="start">放回 -1 或 0，SP 減 1</text>
+<rect x="10" y="384" width="608" height="50" rx="10" class="box f-yellow "/><text x="314.0" y="418.1" font-size="26" class="b" text-anchor="middle">同一類只換一個運算或跳躍條件</text>
+</svg>

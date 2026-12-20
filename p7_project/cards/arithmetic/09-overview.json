@@ -1,0 +1,56 @@
+{
+  "type": "flow",
+  "section": "算術邏輯指令",
+  "stage": "總覽",
+  "title": "一條算術指令怎麼翻？",
+  "highlight": "怎麼翻",
+  "subtitle": "以 7 + 8 的 add 為例，起點是 SP = 258",
+  "steps": [
+    {
+      "icon": "📖",
+      "action": "認出指令",
+      "result": "add：二元",
+      "color": "purple",
+      "note": "一元跳過 2"
+    },
+    {
+      "icon": "🍽️",
+      "action": "彈出 y",
+      "result": "拿到 8，SP 變 257",
+      "color": "yellow"
+    },
+    {
+      "icon": "👆",
+      "action": "找到 x",
+      "result": "SP 上一格的 7",
+      "color": "blue"
+    },
+    {
+      "icon": "🧮",
+      "action": "計算",
+      "result": "7 + 8 = 15",
+      "color": "white",
+      "note": "比較要跳躍"
+    },
+    {
+      "icon": "✍️",
+      "action": "原地寫回",
+      "result": "RAM[256] = 15",
+      "color": "blue"
+    },
+    {
+      "icon": "📝",
+      "action": "SP 已就位",
+      "result": "停在 257",
+      "color": "yellow"
+    }
+  ],
+  "body": [
+    "九個指令的**取值和寫回大同小異，主要差在第 4 步**，片段可以共用。",
+    "直接改寫頂端那格，就不必再彈出一次、推入一次。"
+  ],
+  "example": [
+    "照定義做：SP 258 → 257 → 256 → 257；原地改：258 → 257",
+    "兩種做法結束時，SP 和頂端的值完全相同"
+  ]
+}

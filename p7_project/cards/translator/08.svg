@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="10" y="30" font-size="26" class="b" text-anchor="start">命令列給的路徑</text>
+<rect x="10" y="44" width="608" height="54" rx="10" class="box f-cream "/><text x="314.0" y="80.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="26" y="80" font-size="28" class="mono"><tspan class="faint">/home/me/</tspan><tspan class="b">StaticTest</tspan><tspan class="faint">.vm</tspan></text>
+<line x1="110" y1="102" x2="110" y2="150" class="line " marker-end="url(#arrow)"/>
+<text x="132" y="136" font-size="26" class="muted" text-anchor="start">去掉資料夾，再去掉副檔名</text>
+<rect x="10" y="158" width="230" height="54" rx="10" class="box f-yellow "/><text x="125.0" y="194.8" font-size="28" class="mono b" text-anchor="middle">StaticTest</text>
+<text x="258" y="194" font-size="30" class="b" text-anchor="start">＋</text>
+<rect x="304" y="158" width="60" height="54" rx="10" class="box f-white "/><text x="334.0" y="194.8" font-size="28" class="mono b" text-anchor="middle">.</text>
+<text x="380" y="194" font-size="30" class="b" text-anchor="start">＋</text>
+<rect x="426" y="158" width="60" height="54" rx="10" class="box f-yellow "/><text x="456.0" y="194.8" font-size="28" class="mono b" text-anchor="middle">3</text>
+<line x1="125" y1="216" x2="125" y2="264" class="line " marker-end="url(#arrow)"/>
+<text x="147" y="250" font-size="26" class="muted" text-anchor="start">接成組合語言的符號</text>
+<rect x="10" y="272" width="300" height="56" rx="10" class="box f-purple "/><text x="160.0" y="309.8" font-size="28" class="mono b" text-anchor="middle">@StaticTest.3</text>
+<line x1="316" y1="300" x2="372" y2="300" class="line " marker-end="url(#arrow)"/>
+<text x="386" y="296" font-size="26" class="b" text-anchor="start">交給組譯器</text>
+<text x="386" y="332" font-size="26" class="" text-anchor="start">從 RAM[16] 起配</text>
+<line x1="10" y1="356" x2="618" y2="356" class="line thin dash"/>
+<text x="10" y="392" font-size="26" class="b" text-anchor="start">忘了去掉資料夾：</text>
+<text x="228" y="392" font-size="26" class="mono" text-anchor="start">@/home/me/StaticTest.3</text>
+<text x="10" y="432" font-size="26" class="muted" text-anchor="start">CPU 模擬器載入時就報錯</text>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "算術邏輯指令",
+  "stage": "細節",
+  "title": "為什麼 true 是 −1？",
+  "highlight": "−1",
+  "subtitle": "Hack 的 not 一次翻轉 16 個位元，不是只翻一個",
+  "life": {
+    "items": [
+      {
+        "emoji": "💡",
+        "name": "16 盞只亮一盞",
+        "color": "white",
+        "line": "全部切換，剩 15 盞亮"
+      },
+      {
+        "emoji": "🌞",
+        "name": "16 盞全亮",
+        "color": "yellow",
+        "line": "全部切換，就全暗"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "用 1",
+      "color": "white",
+      "tech": "04a.svg"
+    },
+    {
+      "name": "用 −1",
+      "color": "yellow",
+      "tech": "04b.svg"
+    }
+  ],
+  "body": [
+    "官方規定 **true = −1、false = 0**。−1 的 16 個位元全是 1，0 的全是 0，",
+    "所以同一個按位元的 `not`，對真假值也剛好成立。"
+  ],
+  "example": [
+    "`and`：−1 & 0 = 0；`or`：−1 | 0 = −1；`not`：!(−1) = 0",
+    "比較結果寫成 1：RAM[256] 應為 −1 卻是 1，測試失敗（實測）"
+  ]
+}

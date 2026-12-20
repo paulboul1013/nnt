@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "算術邏輯指令",
+  "stage": "陷阱",
+  "title": "每次比較都要新標籤",
+  "highlight": "新標籤",
+  "subtitle": "StackTest 有 9 個比較，共用一個名字就會跳錯地方",
+  "life": {
+    "items": [
+      {
+        "emoji": "🚪",
+        "name": "九扇門同名",
+        "color": "white",
+        "line": "送貨員全跑到最後一扇"
+      },
+      {
+        "emoji": "🔢",
+        "name": "門牌各有編號",
+        "color": "yellow",
+        "line": "每次都送對地方"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "同名",
+      "color": "white",
+      "tech": "06a.svg"
+    },
+    {
+      "name": "編號",
+      "color": "yellow",
+      "tech": "06b.svg"
+    }
+  ],
+  "body": [
+    "翻譯器每翻一個比較就輸出一組標籤，名字後面要接**遞增的流水號**。",
+    "桌面版組譯器遇到重複標籤不會報錯，只會採用**最後一個**的位址。"
+  ],
+  "example": [
+    "同名時第 1 個 `eq` 成立就跳走，第 2–9 個比較沒執行（實測）",
+    "`EQ$0` 只是示範名稱；不要取成 `StackTest.0`，那是 static 變數"
+  ]
+}

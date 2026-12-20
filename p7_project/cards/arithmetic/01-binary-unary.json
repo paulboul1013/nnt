@@ -1,0 +1,47 @@
+{
+  "type": "compare",
+  "section": "算術邏輯指令",
+  "stage": "直覺",
+  "title": "二元少一格，一元不變",
+  "highlight": [
+    "二元",
+    "一元"
+  ],
+  "subtitle": "差別在這條指令要從堆疊拿走幾個數",
+  "life": {
+    "items": [
+      {
+        "emoji": "🍽️🍽️",
+        "name": "拿兩個，放一個",
+        "color": "yellow",
+        "line": "疊盤子矮了一個"
+      },
+      {
+        "emoji": "🍽️",
+        "name": "拿一個，放一個",
+        "color": "purple",
+        "line": "高度沒有變"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "二元",
+      "color": "yellow",
+      "tech": "01a.svg"
+    },
+    {
+      "name": "一元",
+      "color": "purple",
+      "tech": "01b.svg"
+    }
+  ],
+  "body": [
+    "**二元**指令彈出兩個、推入一個，所以 SP 淨減 1。",
+    "**一元**指令（`neg`、`not`）彈出一個、推入一個，SP 不變。"
+  ],
+  "example": [
+    "二元共七個：`add` `sub` `and` `or` `eq` `gt` `lt`",
+    "虛線格的 8 是彈出後留下的舊值，已經不在堆疊裡"
+  ]
+}

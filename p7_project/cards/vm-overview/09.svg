@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 424">
+<text x="118" y="32" font-size="26" class="mono b" text-anchor="middle">static</text>
+<text x="20" y="77" font-size="26" class="mono muted" text-anchor="start">0</text>
+<rect x="46" y="46" width="82" height="44" rx="0" class="box f-yellow "/><text x="87.0" y="77.1" font-size="26" class="mono b" text-anchor="middle">30</text>
+<text x="138" y="77" font-size="26" class="mono b" text-anchor="start">s1</text>
+<text x="20" y="121" font-size="26" class="mono muted" text-anchor="start">1</text>
+<rect x="46" y="90" width="82" height="44" rx="0" class="box f-apricot "/>
+<text x="138" y="121" font-size="26" class="mono" text-anchor="start">s2</text>
+<text x="326" y="32" font-size="26" class="mono b" text-anchor="middle">argument</text>
+<text x="228" y="77" font-size="26" class="mono muted" text-anchor="start">0</text>
+<rect x="254" y="46" width="82" height="44" rx="0" class="box f-mint "/><text x="295.0" y="77.1" font-size="26" class="mono b" text-anchor="middle">7</text>
+<text x="346" y="77" font-size="26" class="mono" text-anchor="start">x</text>
+<text x="228" y="121" font-size="26" class="mono muted" text-anchor="start">1</text>
+<rect x="254" y="90" width="82" height="44" rx="0" class="box f-yellow "/><text x="295.0" y="121.1" font-size="26" class="mono b" text-anchor="middle">12</text>
+<text x="346" y="121" font-size="26" class="mono b" text-anchor="start">y</text>
+<text x="534" y="32" font-size="26" class="mono b" text-anchor="middle">local</text>
+<text x="436" y="77" font-size="26" class="mono muted" text-anchor="start">0</text>
+<rect x="462" y="46" width="82" height="44" rx="0" class="box f-mint "/>
+<text x="554" y="77" font-size="26" class="mono" text-anchor="start">a</text>
+<text x="436" y="121" font-size="26" class="mono muted" text-anchor="start">1</text>
+<rect x="462" y="90" width="82" height="44" rx="0" class="box f-mint "/>
+<text x="554" y="121" font-size="26" class="mono" text-anchor="start">b</text>
+<text x="436" y="165" font-size="26" class="mono muted" text-anchor="start">2</text>
+<rect x="462" y="134" width="82" height="44" rx="0" class="box f-yellow "/><text x="503.0" y="165.1" font-size="26" class="mono b" text-anchor="middle">42</text>
+<text x="554" y="165" font-size="26" class="mono b" text-anchor="start">c</text>
+<line x1="10" y1="204" x2="618" y2="204" class="line thin dash"/>
+<rect x="20" y="220" width="262" height="42" rx="10" class="box f-white "/><text x="151.0" y="250.1" font-size="26" class="mono b" text-anchor="middle">push static 0</text>
+<text x="298" y="250" font-size="26" class="" text-anchor="start">拿 s1</text>
+<text x="420" y="250" font-size="22" class="muted sm" text-anchor="start">堆疊</text>
+<rect x="474" y="220" width="60" height="42" rx="0" class="box f-blue "/><text x="504.0" y="250.1" font-size="26" class="mono b" text-anchor="middle">30</text>
+<rect x="20" y="270" width="262" height="42" rx="10" class="box f-white "/><text x="151.0" y="300.1" font-size="26" class="mono b" text-anchor="middle">push argument 1</text>
+<text x="298" y="300" font-size="26" class="" text-anchor="start">拿 y</text>
+<text x="420" y="300" font-size="22" class="muted sm" text-anchor="start">堆疊</text>
+<rect x="474" y="270" width="60" height="42" rx="0" class="box f-blue "/><text x="504.0" y="300.1" font-size="26" class="mono b" text-anchor="middle">30</text>
+<rect x="534" y="270" width="60" height="42" rx="0" class="box f-blue "/><text x="564.0" y="300.1" font-size="26" class="mono b" text-anchor="middle">12</text>
+<rect x="20" y="320" width="262" height="42" rx="10" class="box f-white "/><text x="151.0" y="350.1" font-size="26" class="mono b" text-anchor="middle">add</text>
+<text x="298" y="350" font-size="26" class="" text-anchor="start">相加</text>
+<text x="420" y="350" font-size="22" class="muted sm" text-anchor="start">堆疊</text>
+<rect x="474" y="320" width="60" height="42" rx="0" class="box f-blue "/><text x="504.0" y="350.1" font-size="26" class="mono b" text-anchor="middle">42</text>
+<rect x="20" y="370" width="262" height="42" rx="10" class="box f-white "/><text x="151.0" y="400.1" font-size="26" class="mono b" text-anchor="middle">pop local 2</text>
+<text x="298" y="400" font-size="26" class="" text-anchor="start">存回 c</text>
+<text x="420" y="400" font-size="22" class="muted sm" text-anchor="start">堆疊</text>
+<text x="482" y="400" font-size="26" class="muted" text-anchor="start">空</text>
+</svg>

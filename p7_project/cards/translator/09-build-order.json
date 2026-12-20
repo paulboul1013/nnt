@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "VM 翻譯器",
+  "stage": "實戰",
+  "title": "先做什麼，再做什麼？",
+  "highlight": "先做什麼",
+  "subtitle": "每做完一小步，就用一支官方測試確認",
+  "steps": [
+    {
+      "icon": "📝",
+      "action": "紙上推演",
+      "result": "畫 RAM 追蹤",
+      "color": "white"
+    },
+    {
+      "icon": "➕",
+      "action": "常數與 add",
+      "result": "過 SimpleAdd",
+      "color": "blue"
+    },
+    {
+      "icon": "🧮",
+      "action": "其餘 8 運算",
+      "result": "過 StackTest",
+      "color": "blue"
+    },
+    {
+      "icon": "🗄️",
+      "action": "四個基底型",
+      "result": "local 等",
+      "color": "mint"
+    },
+    {
+      "icon": "📦",
+      "action": "加上 temp",
+      "result": "過 BasicTest",
+      "color": "apricot"
+    },
+    {
+      "icon": "👉",
+      "action": "加 pointer",
+      "result": "過 PointerTest",
+      "color": "apricot"
+    },
+    {
+      "icon": "🏷️",
+      "action": "加 static",
+      "result": "過 StaticTest",
+      "color": "apricot"
+    },
+    {
+      "icon": "💾",
+      "action": "留一份備份",
+      "result": "再開始 p8",
+      "color": "yellow"
+    }
+  ],
+  "body": [
+    "第 2、3 步是官方的 **Stage I**，第 4 到 7 步是 **Stage II**。",
+    "每次只加一點，出錯時就知道該看哪裡。"
+  ],
+  "example": [
+    "BasicTest 會用到 `temp 6`，只做完第 4 步還不會過",
+    "`temp` 提早做完再跑 BasicTest，順序才接得上"
+  ]
+}

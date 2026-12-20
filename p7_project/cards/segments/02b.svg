@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="14" width="88" height="48" rx="10" class="box f-purple"/><text x="50.0" y="47.1" font-size="26" class="mono b" text-anchor="middle">A=M</text>
+<text x="108" y="47" font-size="26" class="" text-anchor="start">照便條走到 258 號</text>
+<rect x="6" y="92" width="190" height="50" rx="10" class="box f-yellow"/><text x="101.0" y="126.1" font-size="26" class="mono b" text-anchor="middle">RAM[0] 258</text>
+<line x1="200" y1="117" x2="222" y2="117" class="line thin" marker-end="url(#arrow)"/>
+<rect x="232" y="92" width="106" height="50" rx="10" class="box f-white"/><text x="285.0" y="126.1" font-size="26" class="mono b" text-anchor="middle">A 258</text>
+<text x="352" y="110" font-size="26" class="" text-anchor="start">M 變成</text>
+<text x="352" y="146" font-size="26" class="b" text-anchor="start">258 號格</text>
+</svg>

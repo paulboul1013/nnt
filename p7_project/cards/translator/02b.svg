@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="8" width="88" height="46" rx="10" class="box f-blue "/><text x="50.0" y="40.1" font-size="26" class="mono" text-anchor="middle">add</text>
+<line x1="98" y1="31" x2="136" y2="31" class="line " marker-end="url(#arrow)"/>
+<rect x="146" y="8" width="54" height="46" rx="6" class="box f-purple "/>
+<rect x="210" y="8" width="54" height="46" rx="6" class="box f-purple "/>
+<rect x="274" y="8" width="54" height="46" rx="6" class="box f-purple "/>
+<rect x="338" y="8" width="54" height="46" rx="6" class="box f-purple "/>
+<rect x="402" y="8" width="54" height="46" rx="6" class="box f-purple "/>
+<text x="6" y="98" font-size="26" class="b" text-anchor="start">一條 → 好幾條</text>
+<text x="6" y="144" font-size="26" class="" text-anchor="start">掃一遍就好，不用符號表</text>
+</svg>

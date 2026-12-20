@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "標準映射與 push/pop",
+  "stage": "細節",
+  "title": "pointer：改寫便條本身",
+  "highlight": "pointer",
+  "subtitle": "像把便條上的門牌改掉，this 櫃就換成另一座",
+  "life": {
+    "emoji": "📝🔀",
+    "lines": [
+      "便條改成 3030",
+      "之後說「this 第 2 格」",
+      "就走到 3032 號"
+    ],
+    "lookup": {
+      "title": "兩張便條",
+      "rows": [
+        "0 → THIS",
+        "1 → THAT"
+      ]
+    }
+  },
+  "tech": "08.svg",
+  "body": [
+    "`pointer` 只有兩格：`pointer 0` 就是 **THIS**，`pointer 1` 就是 **THAT**。",
+    "改了它，`this`、`that` 的基底就換掉；原來的資料沒有搬動。"
+  ],
+  "example": [
+    "官方 PointerTest：`pop this 2` 存 32 到 3032，`pop that 6` 存 46 到 3046",
+    "`push pointer 0` 推入 THIS 的值 3030，不是 `RAM[3030]` 的內容"
+  ]
+}

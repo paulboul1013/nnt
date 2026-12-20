@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="36" y="91" font-size="22" class="b sm" text-anchor="end">SP</text>
+<text x="46" y="180" font-size="22" class="mono muted sm" text-anchor="end">256</text>
+<text x="46" y="240" font-size="22" class="mono muted sm" text-anchor="end">257</text>
+<text x="46" y="300" font-size="22" class="mono muted sm" text-anchor="end">258</text>
+<text x="89" y="36" font-size="26" class="b" text-anchor="middle">起點</text>
+<rect x="52" y="62" width="74" height="42" rx="10" class="box f-yellow "/><text x="89.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">256</text>
+<rect x="56" y="142" width="66" height="60" rx="0" class="box f-white "/><text x="89.0" y="181.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<rect x="142" y="154" width="50" height="36" rx="8" class="box f-yellow "/><text x="167.0" y="179.7" font-size="22" class="b sm" text-anchor="middle">SP</text>
+<line x1="142" y1="172" x2="125" y2="172" class="line thin" marker-end="url(#arrow)"/>
+<rect x="56" y="202" width="66" height="60" rx="0" class="box f-white "/><text x="89.0" y="241.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<rect x="56" y="262" width="66" height="60" rx="0" class="box f-white "/><text x="89.0" y="301.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<text x="232" y="36" font-size="26" class="b" text-anchor="middle">推入 7</text>
+<rect x="195" y="62" width="74" height="42" rx="10" class="box f-yellow "/><text x="232.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">257</text>
+<rect x="199" y="142" width="66" height="60" rx="0" class="box f-blue "/><text x="232.0" y="181.1" font-size="26" class="mono b" text-anchor="middle">7</text>
+<rect x="199" y="202" width="66" height="60" rx="0" class="box f-white "/><text x="232.0" y="241.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<rect x="285" y="214" width="50" height="36" rx="8" class="box f-yellow "/><text x="310.0" y="239.7" font-size="22" class="b sm" text-anchor="middle">SP</text>
+<line x1="285" y1="232" x2="268" y2="232" class="line thin" marker-end="url(#arrow)"/>
+<rect x="199" y="262" width="66" height="60" rx="0" class="box f-white "/><text x="232.0" y="301.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<text x="375" y="36" font-size="26" class="b" text-anchor="middle">推入 8</text>
+<rect x="338" y="62" width="74" height="42" rx="10" class="box f-yellow "/><text x="375.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">258</text>
+<rect x="342" y="142" width="66" height="60" rx="0" class="box f-blue "/><text x="375.0" y="181.1" font-size="26" class="mono b" text-anchor="middle">7</text>
+<rect x="342" y="202" width="66" height="60" rx="0" class="box f-blue "/><text x="375.0" y="241.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<rect x="342" y="262" width="66" height="60" rx="0" class="box f-white "/><text x="375.0" y="301.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<rect x="428" y="274" width="50" height="36" rx="8" class="box f-yellow "/><text x="453.0" y="299.7" font-size="22" class="b sm" text-anchor="middle">SP</text>
+<line x1="428" y1="292" x2="411" y2="292" class="line thin" marker-end="url(#arrow)"/>
+<text x="518" y="36" font-size="26" class="b mono" text-anchor="middle">add</text>
+<rect x="481" y="62" width="74" height="42" rx="10" class="box f-yellow "/><text x="518.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">257</text>
+<rect x="485" y="142" width="66" height="60" rx="0" class="box f-blue "/><text x="518.0" y="181.1" font-size="26" class="mono b" text-anchor="middle">15</text>
+<rect x="485" y="202" width="66" height="60" class="line dash f-white"/><text x="518.0" y="241.0" font-size="26" class="mono faint" text-anchor="middle">8</text>
+<rect x="571" y="214" width="50" height="36" rx="8" class="box f-yellow "/><text x="596.0" y="239.7" font-size="22" class="b sm" text-anchor="middle">SP</text>
+<line x1="571" y1="232" x2="554" y2="232" class="line thin" marker-end="url(#arrow)"/>
+<rect x="485" y="262" width="66" height="60" rx="0" class="box f-white "/><text x="518.0" y="301.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<path d="M518 360 V266" class="line f-none thin dash" marker-end="url(#arrow)"/>
+<text x="612" y="392" font-size="26" class="b" text-anchor="end">8 還留在 RAM[257]，但 SP 指著這格</text>
+<text x="612" y="428" font-size="26" class="muted" text-anchor="end">它已經是空位，下次推入就被蓋掉</text>
+</svg>

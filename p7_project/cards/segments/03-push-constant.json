@@ -1,0 +1,35 @@
+{
+  "type": "concept",
+  "section": "標準映射與 push/pop",
+  "stage": "細節",
+  "title": "push constant 17 逐行看",
+  "highlight": "push constant",
+  "subtitle": "像把寫著 17 的盤子疊上去，再把便條往後夾一格",
+  "life": {
+    "emoji": "🍽️📝",
+    "lines": [
+      "手上拿好 17 號盤",
+      "看便條找到空位",
+      "放下盤子，便條後移"
+    ],
+    "lookup": {
+      "title": "便條",
+      "rows": [
+        "原本 258",
+        {
+          "text": "之後 259",
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "tech": "03.svg",
+  "body": [
+    "這 7 行分三段：**D = 17**，**RAM[SP] = D**，**SP++**。",
+    "常數要先放進 D，因為 A 接下來得拿去裝 SP 的位址。"
+  ],
+  "example": [
+    "開始前堆疊有 12、5，SP = 258；結束後是 12、5、17，SP = 259",
+    "只改了兩格 RAM：`RAM[258]` 和 `RAM[0]`（CPU 模擬器實測）"
+  ]
+}

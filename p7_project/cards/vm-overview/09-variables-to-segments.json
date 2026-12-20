@@ -1,0 +1,33 @@
+{
+  "type": "concept",
+  "section": "虛擬機與堆疊",
+  "stage": "機制",
+  "title": "c = s1 + y 怎麼變成 VM？",
+  "highlight": "c = s1 + y",
+  "subtitle": "像置物櫃：變數名換成「哪一排、第幾格」",
+  "life": {
+    "emoji": "🗄️🔢",
+    "lines": [
+      "同類東西放同一排",
+      "每一排都從 0 號起",
+      "只報排名和格號"
+    ],
+    "lookup": {
+      "title": "編譯器排的位置",
+      "rows": [
+        "s1 → static 0",
+        "y → argument 1",
+        "c → local 2"
+      ]
+    }
+  },
+  "tech": "09.svg",
+  "body": [
+    "編譯器依變數的**種類**選區段，依宣告順序給編號。",
+    "所以 VM 指令裡看不到 `s1`、`y`、`c` 這些名字。"
+  ],
+  "example": [
+    "`bar(int x, int y)`：x 是 `argument 0`，y 是 `argument 1`",
+    "設 s1 = 30、y = 12，執行後 c = 42"
+  ]
+}

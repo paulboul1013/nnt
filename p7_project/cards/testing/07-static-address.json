@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "工具與測試",
+  "stage": "陷阱",
+  "title": "static 位址不同，不是錯",
+  "highlight": "不是錯",
+  "subtitle": "StaticTest 在兩台模擬器的 RAM 長得不一樣",
+  "life": {
+    "items": [
+      {
+        "emoji": "🔢",
+        "name": "照編號",
+        "color": "blue",
+        "line": "8 號就放第 8 格"
+      },
+      {
+        "emoji": "🚶",
+        "name": "照先後",
+        "color": "purple",
+        "line": "先到先放第一格"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "VM",
+      "color": "blue",
+      "tech": "07a.svg"
+    },
+    {
+      "name": "CPU",
+      "color": "purple",
+      "tech": "07b.svg"
+    }
+  ],
+  "body": [
+    "翻譯器把 static 寫成有名字的**符號**，載入時從 RAM[16] 起照出現順序分配。程式先 `pop static 8`，所以它拿到 16。",
+    "只要每個名字對到固定的一格，計算就正確。"
+  ],
+  "example": [
+    "兩邊都算 333 - 111 + 888，RAM[256] 都是 1110",
+    "所以 StaticTest 只比對 RAM[256]，不比對 static 住在哪裡"
+  ]
+}

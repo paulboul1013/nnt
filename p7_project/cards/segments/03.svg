@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="62" y="32" font-size="26" class="b" text-anchor="middle">指令</text>
+<text x="186" y="32" font-size="26" class="b" text-anchor="middle">A</text>
+<text x="272" y="32" font-size="26" class="b" text-anchor="middle">D</text>
+<text x="396" y="32" font-size="26" class="b" text-anchor="middle">RAM[258]</text>
+<text x="544" y="32" font-size="26" class="b" text-anchor="middle">RAM[0]</text>
+<rect x="8" y="48" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="78.1" font-size="26" class="mono b" text-anchor="middle">@17</text>
+<rect x="146" y="48" width="80" height="42" rx="10" class="box f-yellow"/><text x="186.0" y="78.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<text x="272" y="78" font-size="26" class="mono faint" text-anchor="middle">0</text>
+<text x="396" y="78" font-size="26" class="faint" text-anchor="middle">空</text>
+<text x="544" y="78" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="96" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="126.1" font-size="26" class="mono b" text-anchor="middle">D=A</text>
+<text x="186" y="126" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<rect x="232" y="96" width="80" height="42" rx="10" class="box f-yellow"/><text x="272.0" y="126.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<text x="396" y="126" font-size="26" class="faint" text-anchor="middle">空</text>
+<text x="544" y="126" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="144" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="174.1" font-size="26" class="mono b" text-anchor="middle">@SP</text>
+<rect x="146" y="144" width="80" height="42" rx="10" class="box f-yellow"/><text x="186.0" y="174.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="272" y="174" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<text x="396" y="174" font-size="26" class="faint" text-anchor="middle">空</text>
+<text x="544" y="174" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="192" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="222.1" font-size="26" class="mono b" text-anchor="middle">A=M</text>
+<rect x="146" y="192" width="80" height="42" rx="10" class="box f-yellow"/><text x="186.0" y="222.1" font-size="26" class="mono b" text-anchor="middle">258</text>
+<text x="272" y="222" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<text x="396" y="222" font-size="26" class="faint" text-anchor="middle">空</text>
+<text x="544" y="222" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="240" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="270.1" font-size="26" class="mono b" text-anchor="middle">M=D</text>
+<text x="186" y="270" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<text x="272" y="270" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<rect x="356" y="240" width="80" height="42" rx="10" class="box f-yellow"/><text x="396.0" y="270.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<text x="544" y="270" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="288" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="318.1" font-size="26" class="mono b" text-anchor="middle">@SP</text>
+<rect x="146" y="288" width="80" height="42" rx="10" class="box f-yellow"/><text x="186.0" y="318.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="272" y="318" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<text x="396" y="318" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<text x="544" y="318" font-size="26" class="mono faint" text-anchor="middle">258</text>
+<rect x="8" y="336" width="110" height="42" rx="10" class="box f-purple"/><text x="63.0" y="366.1" font-size="26" class="mono b" text-anchor="middle">M=M+1</text>
+<text x="186" y="366" font-size="26" class="mono faint" text-anchor="middle">0</text>
+<text x="272" y="366" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<text x="396" y="366" font-size="26" class="mono faint" text-anchor="middle">17</text>
+<rect x="504" y="336" width="80" height="42" rx="10" class="box f-yellow"/><text x="544.0" y="366.1" font-size="26" class="mono b" text-anchor="middle">259</text>
+<text x="8" y="422" font-size="26" class="muted" text-anchor="start">黃底 = 這條指令剛改變的值</text>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "type": "flow",
+  "section": "工具與測試",
+  "stage": "總覽",
+  "title": "每支測試怎麼走一遍？",
+  "highlight": "走一遍",
+  "subtitle": "一支過了再做下一支，順序照官方給的",
+  "steps": [
+    {
+      "icon": "📂",
+      "action": "複製測試檔",
+      "result": "不弄髒官方檔",
+      "color": "white"
+    },
+    {
+      "icon": "👩‍🍳",
+      "action": "VM 模擬器",
+      "result": "看正確行為",
+      "color": "blue"
+    },
+    {
+      "icon": "📝",
+      "action": "記下變化",
+      "result": "哪幾格變了",
+      "color": "yellow"
+    },
+    {
+      "icon": "🗣️",
+      "action": "跑翻譯器",
+      "result": "產生 .asm",
+      "color": "purple"
+    },
+    {
+      "icon": "👀",
+      "action": "檢查 .asm",
+      "result": "先抓明顯的錯",
+      "color": "purple",
+      "note": "有錯 → 回 4"
+    },
+    {
+      "icon": "🧑‍⚖️",
+      "action": "CPU 模擬器",
+      "result": "跑 .tst 比對",
+      "color": "apricot"
+    },
+    {
+      "icon": "🔍",
+      "action": "讀 .out",
+      "result": "先 SP，再看值",
+      "color": "yellow",
+      "note": "失敗 → 回 4"
+    },
+    {
+      "icon": "🧪",
+      "action": "自己補測",
+      "result": "官方沒考的",
+      "color": "mint"
+    }
+  ],
+  "body": [
+    "步驟 2、3 決定**你知不知道正確答案**，跳過它們，後面只能猜。",
+    "步驟 7 看到 successfully，也只代表考過的地方正確。"
+  ],
+  "example": [
+    "SimpleAdd 成功的樣子：RAM[0] = 257、RAM[256] = 15",
+    "五支都過之後，備份一份翻譯器，p8 要接著改"
+  ]
+}

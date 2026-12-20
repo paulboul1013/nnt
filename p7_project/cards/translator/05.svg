@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 500">
+<rect x="150" y="4" width="328" height="50" rx="10" class="box f-purple "/><text x="314.0" y="38.1" font-size="26" class="mono b" text-anchor="middle">writePushPop</text>
+<text x="314" y="88" font-size="26" class="muted" text-anchor="middle">看 segment 是哪一種</text>
+<rect x="10" y="102" width="246" height="74" rx="10" class="box f-white "/>
+<text x="133" y="148" font-size="26" class="mono" text-anchor="middle">constant</text>
+<line x1="260" y1="139" x2="286" y2="139" class="line thin" marker-end="url(#arrow)"/>
+<text x="304" y="148" font-size="26" class="b" text-anchor="start">值就是 i</text>
+<text x="622" y="148" font-size="26" class="mono" text-anchor="end">17</text>
+<rect x="10" y="184" width="246" height="74" rx="10" class="box f-mint "/>
+<text x="133" y="216" font-size="26" class="mono" text-anchor="middle">local argument</text>
+<text x="133" y="247" font-size="26" class="mono" text-anchor="middle">this that</text>
+<line x1="260" y1="221" x2="286" y2="221" class="line thin" marker-end="url(#arrow)"/>
+<text x="304" y="230" font-size="26" class="b" text-anchor="start">指標的值 + i</text>
+<text x="622" y="230" font-size="26" class="mono" text-anchor="end">300+2</text>
+<rect x="10" y="266" width="246" height="74" rx="10" class="box f-apricot "/>
+<text x="133" y="298" font-size="26" class="mono" text-anchor="middle">temp</text>
+<text x="133" y="329" font-size="26" class="mono" text-anchor="middle">pointer</text>
+<line x1="260" y1="303" x2="286" y2="303" class="line thin" marker-end="url(#arrow)"/>
+<text x="304" y="312" font-size="26" class="b" text-anchor="start">固定位址</text>
+<text x="622" y="312" font-size="26" class="mono" text-anchor="end">5+6=11</text>
+<rect x="10" y="348" width="246" height="74" rx="10" class="box f-apricot "/>
+<text x="133" y="394" font-size="26" class="mono" text-anchor="middle">static</text>
+<line x1="260" y1="385" x2="286" y2="385" class="line thin" marker-end="url(#arrow)"/>
+<text x="304" y="394" font-size="26" class="b" text-anchor="start">符號 檔名.i</text>
+<text x="622" y="394" font-size="26" class="mono" text-anchor="end">Xxx.3</text>
+<rect x="10" y="440" width="608" height="52" rx="10" class="box f-yellow "/><text x="314.0" y="475.1" font-size="26" class="" text-anchor="middle">push 最後都一樣：D 推入堆疊，SP 加 1</text>
+</svg>

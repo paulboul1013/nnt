@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="10" width="226" height="46" rx="10" class="box f-purple"/><text x="119.0" y="42.1" font-size="26" class="mono b" text-anchor="middle">SimpleAdd.asm</text>
+<line x1="236" y1="33" x2="270" y2="33" class="line " marker-end="url(#arrow)"/>
+<text x="280" y="42" font-size="26" class="" text-anchor="start">執行翻譯結果</text>
+<line x1="80" y1="60" x2="80" y2="96" class="line " marker-end="url(#arrow)"/>
+<text x="6" y="136" font-size="26" class="b" text-anchor="start">驗收：翻譯器翻對了沒</text>
+</svg>

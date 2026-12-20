@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190">
+<text x="30" y="66" font-size="26" class="b" text-anchor="middle">x</text>
+<rect x="52" y="34" width="80" height="48" rx="0" class="box f-blue "/><text x="92.0" y="67.1" font-size="26" class="mono b" text-anchor="middle">84</text>
+<text x="30" y="114" font-size="26" class="b" text-anchor="middle">y</text>
+<rect x="52" y="82" width="80" height="48" rx="0" class="box f-blue "/><text x="92.0" y="115.1" font-size="26" class="mono b" text-anchor="middle">112</text>
+<text x="92" y="166" font-size="22" class="sm muted" text-anchor="middle">先彈出 y</text>
+<line x1="140" y1="82" x2="182" y2="82" class="line " marker-end="url(#arrow)"/>
+<rect x="190" y="56" width="152" height="52" rx="10" class="box f-white "/><text x="266.0" y="91.1" font-size="26" class="mono b" text-anchor="middle">84 - 112</text>
+<line x1="346" y1="82" x2="382" y2="82" class="line " marker-end="url(#arrow)"/>
+<rect x="390" y="56" width="76" height="52" rx="10" class="box f-yellow "/><text x="428.0" y="91.1" font-size="26" class="mono b" text-anchor="middle">-28</text>
+<text x="466" y="160" font-size="26" class="b" text-anchor="end">最後得到 −91，正確</text>
+</svg>

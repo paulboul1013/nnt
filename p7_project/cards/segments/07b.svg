@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="10" width="130" height="48" rx="10" class="box f-mint"/><text x="71.0" y="43.1" font-size="26" class="mono b" text-anchor="middle">local 2</text>
+<line x1="140" y1="34" x2="172" y2="34" class="line " marker-end="url(#arrow)"/>
+<text x="182" y="43" font-size="26" class="" text-anchor="start">LCL + 2</text>
+<line x1="284" y1="34" x2="308" y2="34" class="line " marker-end="url(#arrow)"/>
+<rect x="316" y="10" width="148" height="48" rx="10" class="box f-yellow"/><text x="390.0" y="43.1" font-size="26" class="mono b" text-anchor="middle">RAM[302]</text>
+<text x="6" y="104" font-size="26" class="b" text-anchor="start">LCL 執行時才知道</text>
+<text x="6" y="142" font-size="26" class="muted" text-anchor="start">要先讀 RAM[1]，這次是 300</text>
+</svg>

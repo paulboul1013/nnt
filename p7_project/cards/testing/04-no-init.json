@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "工具與測試",
+  "stage": "陷阱",
+  "title": "不設 SP，直接跑會怎樣？",
+  "highlight": "不設 SP",
+  "subtitle": "同一份 SimpleAdd.asm，只差腳本有沒有先設 RAM[0]",
+  "life": {
+    "items": [
+      {
+        "emoji": "🏷️",
+        "name": "有便條",
+        "color": "mint",
+        "line": "從 256 號空位開始放"
+      },
+      {
+        "emoji": "🌀",
+        "name": "沒便條",
+        "color": "apricot",
+        "line": "盤子壓在便條上"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "有設",
+      "color": "mint",
+      "tech": "04a.svg"
+    },
+    {
+      "name": "沒設",
+      "color": "apricot",
+      "tech": "04b.svg"
+    }
+  ],
+  "body": [
+    "SP 是 0 時，`push constant 7` 會把 7 寫進 RAM[0]，也就是**SP 自己的格子**，接著 SP 再加 1 變成 8。",
+    "7 就這樣被蓋掉，後面全部跟著錯。"
+  ],
+  "example": [
+    "接著 push 8：RAM[8] = 8，SP = 9；add 算的是 RAM[7] + 8 = 0 + 8",
+    "自己寫腳本時，第一件事就是 `set RAM[0] 256`"
+  ]
+}

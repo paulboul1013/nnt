@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "工具與測試",
+  "stage": "直覺",
+  "title": "兩台模擬器，分工不同",
+  "highlight": "兩台模擬器",
+  "subtitle": "一台示範正確答案，一台替你的翻譯打分數",
+  "life": {
+    "items": [
+      {
+        "emoji": "👩‍🍳",
+        "name": "主廚示範",
+        "color": "blue",
+        "line": "照菜單口令做一次"
+      },
+      {
+        "emoji": "🧑‍⚖️",
+        "name": "試菜評審",
+        "color": "purple",
+        "line": "照你的譯本做一次"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "VM",
+      "color": "blue",
+      "tech": "01a.svg"
+    },
+    {
+      "name": "CPU",
+      "color": "purple",
+      "tech": "01b.svg"
+    }
+  ],
+  "body": [
+    "**VM 模擬器**不需要你的翻譯器，先用它看懂每條指令怎麼改 RAM。",
+    "**CPU 模擬器**才會執行你翻出來的 `.asm`，它的比對結果就是成績。"
+  ],
+  "example": [
+    "SimpleAdd：VM 模擬器走 3 步 `vmstep`，CPU 模擬器給 60 次 `ticktock`",
+    "兩邊最後都要是 RAM[0] = 257、RAM[256] = 15"
+  ]
+}

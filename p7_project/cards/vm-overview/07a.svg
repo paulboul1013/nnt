@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<line x1="74" y1="18" x2="144" y2="18" class="line" style="stroke-width:6"/><rect x="82" y="18" width="54" height="42" rx="0" class="box f-blue "/><text x="109.0" y="48.1" font-size="26" class="mono b" text-anchor="middle">2</text><rect x="82" y="60" width="54" height="42" rx="0" class="box f-yellow "/><text x="109.0" y="90.1" font-size="26" class="mono b" text-anchor="middle">7</text><rect x="82" y="102" width="54" height="42" rx="0" class="box f-white thin dash"/><rect x="8" y="107.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="35.0" y="130.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M65 114.0 L79 123.0 L65 132.0 Z" class="box f-ink" style="stroke-width:1"/>
+<text x="146" y="48" font-size="26" class="mono b" text-anchor="start">x</text>
+<text x="146" y="90" font-size="26" class="mono b" text-anchor="start">y</text>
+<line x1="172" y1="72" x2="214" y2="72" class="line " marker-end="url(#arrow)"/>
+<rect x="222" y="46" width="150" height="52" rx="10" class="box f-cream "/><text x="297.0" y="81.1" font-size="26" class="mono b" text-anchor="middle">2 - 7</text>
+<line x1="376" y1="72" x2="402" y2="72" class="line " marker-end="url(#arrow)"/>
+<rect x="410" y="46" width="56" height="52" rx="6" class="box f-yellow "/><text x="438.0" y="81.1" font-size="26" class="mono b" text-anchor="middle">-5</text>
+<text x="222" y="136" font-size="26" class="mono" text-anchor="start">x - y</text>
+</svg>

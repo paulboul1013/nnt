@@ -1,0 +1,57 @@
+{
+  "type": "terminal",
+  "section": "工具與測試",
+  "stage": "實戰",
+  "title": "比對失敗時，先看 SP",
+  "highlight": "先看 SP",
+  "subtitle": "兩種故意改壞的翻譯器，各跑一次 SimpleAdd 的真實結果",
+  "command": "tail -n 1 SimpleAdd.cmp push-bug.out pop-bug.out",
+  "output": [
+    "==> SimpleAdd.cmp <==",
+    {
+      "text": "|     257  |      15  |",
+      "mark": 1
+    },
+    "",
+    "==> push-bug.out <==",
+    {
+      "text": "|     255  |       8  |",
+      "mark": 2,
+      "hl": true
+    },
+    "",
+    "==> pop-bug.out <==",
+    {
+      "text": "|     258  |      15  |",
+      "mark": 3,
+      "hl": true
+    }
+  ],
+  "notes": [
+    {
+      "mark": 1,
+      "title": "標準答案",
+      "lines": [
+        "左欄 RAM[0]，右欄 RAM[256]"
+      ]
+    },
+    {
+      "mark": 2,
+      "title": "push 忘記 SP++",
+      "lines": [
+        "推入兩次，SP 少了 2"
+      ]
+    },
+    {
+      "mark": 3,
+      "title": "pop 忘記 SP--",
+      "lines": [
+        "值剛好對，SP 卻多 1"
+      ]
+    }
+  ],
+  "body": [
+    "先看 **RAM[0]**：它差多少，就是 SP 少做或多做了幾次加減。",
+    "SP 正確之後再看值；只看 15 對不對，會漏掉第三種錯。"
+  ]
+}

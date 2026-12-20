@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="168" y="36" font-size="26" class="b" text-anchor="end">十進位</text>
+<text x="204" y="36" font-size="26" class="b" text-anchor="start">16 個位元</text>
+<text x="14" y="85" font-size="26" class="mono b" text-anchor="start"></text>
+<text x="168" y="85" font-size="26" class="mono b" text-anchor="end">57</text>
+<rect x="194" y="52" width="288" height="46" rx="10" class="box f-blue "/><text x="338.0" y="84.1" font-size="26" class="mono" text-anchor="middle">0000000000111001</text>
+<text x="496" y="84" font-size="26" class="" text-anchor="start"></text>
+<text x="14" y="147" font-size="26" class="mono b" text-anchor="start"></text>
+<text x="168" y="147" font-size="26" class="mono b" text-anchor="end">28</text>
+<rect x="194" y="114" width="288" height="46" rx="10" class="box f-blue "/><text x="338.0" y="146.1" font-size="26" class="mono" text-anchor="middle">0000000000011100</text>
+<text x="496" y="146" font-size="26" class="" text-anchor="start"></text>
+<text x="14" y="209" font-size="26" class="mono b" text-anchor="start">and</text>
+<text x="168" y="209" font-size="26" class="mono b" text-anchor="end">24</text>
+<rect x="194" y="176" width="288" height="46" rx="10" class="box f-yellow "/><text x="338.0" y="208.1" font-size="26" class="mono" text-anchor="middle">0000000000011000</text>
+<text x="496" y="208" font-size="26" class="" text-anchor="start">都是 1</text>
+<text x="14" y="271" font-size="26" class="" text-anchor="start">推入</text>
+<text x="168" y="271" font-size="26" class="mono b" text-anchor="end">82</text>
+<rect x="194" y="238" width="288" height="46" rx="10" class="box f-blue "/><text x="338.0" y="270.1" font-size="26" class="mono" text-anchor="middle">0000000001010010</text>
+<text x="496" y="270" font-size="26" class="" text-anchor="start"></text>
+<text x="14" y="333" font-size="26" class="mono b" text-anchor="start">or</text>
+<text x="168" y="333" font-size="26" class="mono b" text-anchor="end">90</text>
+<rect x="194" y="300" width="288" height="46" rx="10" class="box f-yellow "/><text x="338.0" y="332.1" font-size="26" class="mono" text-anchor="middle">0000000001011010</text>
+<text x="496" y="332" font-size="26" class="" text-anchor="start">有 1 就好</text>
+<text x="14" y="395" font-size="26" class="mono b" text-anchor="start">not</text>
+<text x="168" y="395" font-size="26" class="mono b" text-anchor="end">-91</text>
+<rect x="194" y="362" width="288" height="46" rx="10" class="box f-yellow "/><text x="338.0" y="394.1" font-size="26" class="mono" text-anchor="middle">1111111110100101</text>
+<text x="496" y="394" font-size="26" class="" text-anchor="start">全部翻轉</text>
+</svg>

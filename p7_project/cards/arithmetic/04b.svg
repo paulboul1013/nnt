@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190">
+<text x="0" y="48" font-size="26" class="b" text-anchor="start">true</text>
+<rect x="70" y="18" width="282" height="46" rx="10" class="box f-blue "/><text x="211.0" y="50.1" font-size="26" class="mono" text-anchor="middle">1111111111111111</text>
+<text x="364" y="50" font-size="26" class="mono b" text-anchor="start">= -1</text>
+<text x="0" y="104" font-size="22" class="muted sm" text-anchor="start">每一位都反過來</text>
+<line x1="211" y1="68" x2="211" y2="114" class="line " marker-end="url(#arrow)"/>
+<text x="0" y="152" font-size="26" class="mono b" text-anchor="start">not</text>
+<rect x="70" y="122" width="282" height="46" rx="10" class="box f-yellow "/><text x="211.0" y="154.1" font-size="26" class="mono" text-anchor="middle">0000000000000000</text>
+<text x="364" y="154" font-size="26" class="mono b" text-anchor="start">= 0</text>
+<text x="238" y="104" font-size="22" class="b sm" text-anchor="start">剛好是 false</text>
+</svg>

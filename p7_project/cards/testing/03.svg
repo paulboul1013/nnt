@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="6" y="8" width="372" height="50" rx="10" class="box f-purple"/><text x="192.0" y="42.1" font-size="26" class="mono b" text-anchor="middle">load  BasicTest.asm</text>
+<text x="392" y="42" font-size="26" class="" text-anchor="start">載入程式</text>
+<line x1="190" y1="60" x2="190" y2="71" class="line thin"/>
+<rect x="6" y="72" width="372" height="50" rx="10" class="box f-white"/><text x="192.0" y="106.1" font-size="26" class="mono b" text-anchor="middle">output-file  compare-to</text>
+<text x="392" y="106" font-size="26" class="" text-anchor="start">結果檔、標準答案</text>
+<line x1="190" y1="124" x2="190" y2="135" class="line thin"/>
+<rect x="6" y="136" width="372" height="50" rx="10" class="box f-yellow"/><text x="192.0" y="170.1" font-size="26" class="mono b" text-anchor="middle">set RAM[0] 256</text>
+<text x="392" y="170" font-size="26" class="" text-anchor="start">初始化 SP 和基底</text>
+<line x1="190" y1="188" x2="190" y2="199" class="line thin"/>
+<rect x="6" y="200" width="372" height="50" rx="10" class="box f-apricot"/><text x="192.0" y="234.1" font-size="26" class="mono b" text-anchor="middle">repeat 600 {ticktock;}</text>
+<text x="392" y="234" font-size="26" class="" text-anchor="start">固定跑 600 週期</text>
+<line x1="190" y1="252" x2="190" y2="263" class="line thin"/>
+<rect x="6" y="264" width="372" height="50" rx="10" class="box f-white"/><text x="192.0" y="298.1" font-size="26" class="mono b" text-anchor="middle">output-list RAM[256]…</text>
+<text x="392" y="298" font-size="26" class="" text-anchor="start">選出要看的格子</text>
+<line x1="190" y1="316" x2="190" y2="327" class="line thin"/>
+<rect x="6" y="328" width="372" height="50" rx="10" class="box f-mint"/><text x="192.0" y="362.1" font-size="26" class="mono b" text-anchor="middle">output;</text>
+<text x="392" y="362" font-size="26" class="" text-anchor="start">寫一列，立刻比對</text>
+<text x="6" y="424" font-size="26" class="muted" text-anchor="start">VM 模擬器版：載入 .vm，改用 vmstep</text>
+</svg>

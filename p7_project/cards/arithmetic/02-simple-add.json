@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "算術邏輯指令",
+  "stage": "機制",
+  "title": "7 + 8 在 RAM 裡怎麼變",
+  "highlight": "7 + 8",
+  "subtitle": "像拿走盤子時只移動便條，舊盤子沒有特地清走",
+  "life": {
+    "emoji": "🍽️📝",
+    "lines": [
+      "便條夾在下一個空位",
+      "便條上移，就算拿走了",
+      "舊東西等著被蓋掉"
+    ],
+    "lookup": {
+      "title": "判斷的標準",
+      "rows": [
+        "便條之前才算數"
+      ]
+    }
+  },
+  "tech": "02.svg",
+  "body": [
+    "`add` 取出 8 和 7，把 **15 寫回 RAM[256]**，再讓 SP 停在 257。",
+    "彈出不會清除記憶體：某格算不算在堆疊裡，**只看 SP**。"
+  ],
+  "example": [
+    "SimpleAdd.vm：`push constant 7`、`push constant 8`、`add`",
+    "結束時 RAM[0] = 257、RAM[256] = 15，RAM[257] 仍是 8（實測）"
+  ]
+}

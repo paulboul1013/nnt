@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 400">
+<text x="80" y="34" font-size="26" class="b" text-anchor="middle">原本</text>
+<line x1="82" y1="60" x2="174" y2="60" class="line" style="stroke-width:6"/><rect x="90" y="60" width="76" height="40" rx="0" class="box f-blue "/><text x="128.0" y="89.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="90" y="100" width="76" height="40" rx="0" class="box f-yellow "/><text x="128.0" y="129.1" font-size="26" class="mono b" text-anchor="middle">3</text><rect x="90" y="140" width="76" height="40" rx="0" class="box f-white thin dash"/><rect x="16" y="144.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="43.0" y="167.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M73 151.0 L87 160.0 L73 169.0 Z" class="box f-ink" style="stroke-width:1"/>
+<text x="10" y="224" font-size="26" class="mono" text-anchor="start">x = 7</text>
+<text x="10" y="260" font-size="26" class="mono" text-anchor="start">y = 12</text>
+<rect x="218" y="44" width="118" height="48" rx="10" class="box f-white "/><text x="277.0" y="77.1" font-size="26" class="mono b" text-anchor="middle">push x</text>
+<line x1="340" y1="68" x2="408" y2="68" class="line " marker-end="url(#arrow)"/>
+<line x1="478" y1="24" x2="570" y2="24" class="line" style="stroke-width:6"/><rect x="486" y="24" width="76" height="40" rx="0" class="box f-blue "/><text x="524.0" y="53.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="486" y="64" width="76" height="40" rx="0" class="box f-blue "/><text x="524.0" y="93.1" font-size="26" class="mono b" text-anchor="middle">3</text><rect x="486" y="104" width="76" height="40" rx="0" class="box f-yellow "/><text x="524.0" y="133.1" font-size="26" class="mono b" text-anchor="middle">7</text><rect x="486" y="144" width="76" height="40" rx="0" class="box f-white thin dash"/><rect x="412" y="148.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="439.0" y="171.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M469 155.0 L483 164.0 L469 173.0 Z" class="box f-ink" style="stroke-width:1"/>
+<text x="224" y="130" font-size="26" class="" text-anchor="start">7 放進空位</text>
+<text x="224" y="164" font-size="26" class="muted" text-anchor="start">SP 下移一格</text>
+<line x1="200" y1="212" x2="618" y2="212" class="line thin dash"/>
+<rect x="218" y="256" width="118" height="48" rx="10" class="box f-white "/><text x="277.0" y="289.1" font-size="26" class="mono b" text-anchor="middle">pop y</text>
+<line x1="340" y1="280" x2="408" y2="280" class="line " marker-end="url(#arrow)"/>
+<line x1="478" y1="244" x2="570" y2="244" class="line" style="stroke-width:6"/><rect x="486" y="244" width="76" height="40" rx="0" class="box f-yellow "/><text x="524.0" y="273.1" font-size="26" class="mono b" text-anchor="middle">12</text><rect x="486" y="284" width="76" height="40" rx="0" class="box f-white thin dash"/><rect x="412" y="288.0" width="54" height="32" rx="6" class="box f-yellow "/><text x="439.0" y="311.7" font-size="22" class="b sm" text-anchor="middle">SP</text><path d="M469 295.0 L483 304.0 L469 313.0 Z" class="box f-ink" style="stroke-width:1"/>
+<text x="224" y="342" font-size="26" class="" text-anchor="start">3 離開堆疊</text>
+<text x="224" y="376" font-size="26" class="" text-anchor="start">存進 y，y = 3</text>
+<text x="486" y="366" font-size="26" class="" text-anchor="start">頂端剩 12</text>
+<rect x="10" y="320" width="34" height="28" rx="4" class="box f-yellow "/>
+<text x="54" y="343" font-size="22" class="sm" text-anchor="start">頂端</text>
+</svg>

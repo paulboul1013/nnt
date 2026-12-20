@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="117" y="30" font-size="26" class="b" text-anchor="middle">VM 指令</text>
+<text x="378" y="30" font-size="26" class="b" text-anchor="middle">翻成的符號</text>
+<text x="571" y="30" font-size="26" class="b" text-anchor="middle">RAM</text>
+<rect x="4" y="48" width="226" height="52" rx="10" class="box f-apricot"/><text x="117.0" y="83.1" font-size="26" class="mono b" text-anchor="middle">pop static 8</text>
+<line x1="234" y1="74" x2="258" y2="74" class="line thin" marker-end="url(#arrow)"/>
+<rect x="266" y="48" width="224" height="52" rx="10" class="box f-purple"/><text x="378.0" y="83.1" font-size="26" class="mono b" text-anchor="middle">StaticTest.8</text>
+<line x1="494" y1="74" x2="518" y2="74" class="line thin" marker-end="url(#arrow)"/>
+<rect x="526" y="48" width="90" height="52" rx="10" class="box f-yellow"/><text x="571.0" y="83.1" font-size="26" class="mono b" text-anchor="middle">16</text>
+<rect x="4" y="118" width="226" height="52" rx="10" class="box f-apricot"/><text x="117.0" y="153.1" font-size="26" class="mono b" text-anchor="middle">pop static 3</text>
+<line x1="234" y1="144" x2="258" y2="144" class="line thin" marker-end="url(#arrow)"/>
+<rect x="266" y="118" width="224" height="52" rx="10" class="box f-purple"/><text x="378.0" y="153.1" font-size="26" class="mono b" text-anchor="middle">StaticTest.3</text>
+<line x1="494" y1="144" x2="518" y2="144" class="line thin" marker-end="url(#arrow)"/>
+<rect x="526" y="118" width="90" height="52" rx="10" class="box f-yellow"/><text x="571.0" y="153.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<rect x="4" y="188" width="226" height="52" rx="10" class="box f-apricot"/><text x="117.0" y="223.1" font-size="26" class="mono b" text-anchor="middle">pop static 1</text>
+<line x1="234" y1="214" x2="258" y2="214" class="line thin" marker-end="url(#arrow)"/>
+<rect x="266" y="188" width="224" height="52" rx="10" class="box f-purple"/><text x="378.0" y="223.1" font-size="26" class="mono b" text-anchor="middle">StaticTest.1</text>
+<line x1="494" y1="214" x2="518" y2="214" class="line thin" marker-end="url(#arrow)"/>
+<rect x="526" y="188" width="90" height="52" rx="10" class="box f-yellow"/><text x="571.0" y="223.1" font-size="26" class="mono b" text-anchor="middle">18</text>
+<text x="8" y="284" font-size="26" class="b" text-anchor="start">第一次出現的順序決定門牌，跟數字 8、3、1 無關</text>
+<rect x="8" y="308" width="608" height="106" rx="10" class="box f-cream"/>
+<text x="26" y="346" font-size="26" class="b" text-anchor="start">VM 模擬器不同：用 16 + i 放</text>
+<text x="26" y="392" font-size="26" class="" text-anchor="start">static 8 → 24，3 → 19，1 → 17</text>
+</svg>

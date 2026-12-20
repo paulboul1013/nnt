@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="30" font-size="26" class="b" text-anchor="start">改便條</text>
+<text x="300" y="30" font-size="26" class="b" text-anchor="start">this / that 跟著換位置</text>
+<rect x="4" y="50" width="230" height="46" rx="10" class="box f-white"/><text x="119.0" y="82.1" font-size="26" class="mono b" text-anchor="middle">pop pointer 0</text>
+<line x1="108" y1="98" x2="108" y2="128" class="line " marker-end="url(#arrow)"/>
+<rect x="4" y="136" width="230" height="50" rx="10" class="box f-apricot"/><text x="119.0" y="170.1" font-size="26" class="mono b" text-anchor="middle">THIS 3030</text>
+<text x="4" y="216" font-size="26" class="muted" text-anchor="start">住在 RAM[3]</text>
+<rect x="448" y="50" width="60" height="46" rx="0" class="box f-white"/><text x="478.0" y="82.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="438" y="82.0" font-size="26" class="mono muted" text-anchor="end">3030</text>
+<rect x="448" y="96" width="60" height="46" rx="0" class="box f-white"/><text x="478.0" y="128.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="438" y="128.0" font-size="26" class="mono muted" text-anchor="end">…</text>
+<rect x="448" y="142" width="60" height="46" rx="0" class="box f-yellow"/><text x="478.0" y="174.1" font-size="26" class="mono b" text-anchor="middle">32</text>
+<text x="438" y="174.0" font-size="26" class="mono muted" text-anchor="end">3032</text>
+<path d="M238 161 H290 V73 H362" class="line " marker-end="url(#arrow)"/>
+<text x="518" y="83" font-size="26" class="mono" text-anchor="start">this 0</text>
+<text x="518" y="175" font-size="26" class="mono b" text-anchor="start">this 2</text>
+<rect x="4" y="232" width="230" height="46" rx="10" class="box f-white"/><text x="119.0" y="264.1" font-size="26" class="mono b" text-anchor="middle">pop pointer 1</text>
+<line x1="108" y1="280" x2="108" y2="310" class="line " marker-end="url(#arrow)"/>
+<rect x="4" y="318" width="230" height="50" rx="10" class="box f-apricot"/><text x="119.0" y="352.1" font-size="26" class="mono b" text-anchor="middle">THAT 3040</text>
+<text x="4" y="398" font-size="26" class="muted" text-anchor="start">住在 RAM[4]</text>
+<rect x="448" y="232" width="60" height="46" rx="0" class="box f-white"/><text x="478.0" y="264.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="438" y="264.0" font-size="26" class="mono muted" text-anchor="end">3040</text>
+<rect x="448" y="278" width="60" height="46" rx="0" class="box f-white"/><text x="478.0" y="310.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="438" y="310.0" font-size="26" class="mono muted" text-anchor="end">…</text>
+<rect x="448" y="324" width="60" height="46" rx="0" class="box f-yellow"/><text x="478.0" y="356.1" font-size="26" class="mono b" text-anchor="middle">46</text>
+<text x="438" y="356.0" font-size="26" class="mono muted" text-anchor="end">3046</text>
+<path d="M238 343 H290 V255 H362" class="line " marker-end="url(#arrow)"/>
+<text x="518" y="265" font-size="26" class="mono" text-anchor="start">that 0</text>
+<text x="518" y="357" font-size="26" class="mono b" text-anchor="start">that 6</text>
+</svg>

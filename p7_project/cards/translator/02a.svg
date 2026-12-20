@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="6" y="8" width="128" height="46" rx="10" class="box f-purple "/><text x="70.0" y="40.1" font-size="26" class="mono" text-anchor="middle">D=A</text>
+<line x1="138" y1="31" x2="176" y2="31" class="line " marker-end="url(#arrow)"/>
+<rect x="186" y="8" width="278" height="46" rx="10" class="box f-white "/><text x="325.0" y="40.1" font-size="26" class="mono" text-anchor="middle">1110110000010000</text>
+<text x="6" y="98" font-size="26" class="b" text-anchor="start">一條 → 一行</text>
+<text x="6" y="144" font-size="26" class="" text-anchor="start">要掃兩遍，要符號表</text>
+</svg>

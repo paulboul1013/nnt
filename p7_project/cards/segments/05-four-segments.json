@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "標準映射與 push/pop",
+  "stage": "機制",
+  "title": "四個區段，同一份配方",
+  "highlight": "同一份配方",
+  "subtitle": "像四座櫃子各有起始門牌，找第 i 格的方法都一樣",
+  "life": {
+    "emoji": "🗄️🔢",
+    "lines": [
+      "先問這座櫃子",
+      "第一格幾號",
+      "再往後數 i 格"
+    ],
+    "lookup": {
+      "title": "起始門牌抄在",
+      "rows": [
+        "1 到 4 號小格"
+      ]
+    }
+  },
+  "tech": "05.svg",
+  "body": [
+    "`local`、`argument`、`this`、`that` 的資料位置不固定，要先讀 `RAM[1]` 到 `RAM[4]` 拿到**基底位址**，再加位移 i。",
+    "所以翻譯器只要寫一份，把符號換掉就好。"
+  ],
+  "example": [
+    "數值取自官方 BasicTest：`pop argument 2` 把 22 存進 `RAM[402]`",
+    "i 從 0 開始：`local 0` 就是基底那一格 `RAM[300]`"
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="20" y="6" width="270" height="50" rx="10" class="box f-blue "/><text x="155.0" y="40.1" font-size="26" class="b" text-anchor="middle">算出 d = x − y</text>
+<text x="306" y="40" font-size="26" class="muted" text-anchor="start">17 和 16：d = 1</text>
+<line x1="155" y1="58" x2="155" y2="88" class="line " marker-end="url(#arrow)"/>
+<path d="M155 92 L290 147 L155 202 L20 147 Z" class="box f-yellow"/>
+<text x="155" y="156" font-size="26" class="b" text-anchor="middle">條件成立？</text>
+<path d="M292 147 H360 V238" class="line f-none " marker-end="url(#arrow)"/>
+<text x="376" y="212" font-size="26" class="b" text-anchor="start">成立，跳走</text>
+<line x1="155" y1="204" x2="155" y2="238" class="line " marker-end="url(#arrow)"/>
+<rect x="40" y="244" width="230" height="52" rx="10" class="box f-white "/><text x="155.0" y="279.1" font-size="26" class="b" text-anchor="middle">不跳：寫入 0</text>
+<rect x="330" y="244" width="230" height="52" rx="10" class="box f-white "/><text x="445.0" y="279.1" font-size="26" class="b" text-anchor="middle">寫入 −1</text>
+<path d="M155 298 V338" class="line f-none " marker-end="url(#arrow)"/>
+<path d="M445 298 V369 H278" class="line f-none " marker-end="url(#arrow)"/>
+<rect x="40" y="344" width="230" height="50" rx="10" class="box f-purple "/><text x="155.0" y="378.1" font-size="26" class="b" text-anchor="middle">會合，繼續</text>
+<text x="40" y="438" font-size="26" class="muted" text-anchor="start">兩條路都要把 SP 停在同一格</text>
+<text x="440" y="88" font-size="26" class="mono b" text-anchor="start">eq</text>
+<text x="490" y="88" font-size="26" class="" text-anchor="start">d = 0</text>
+<text x="440" y="124" font-size="26" class="mono b" text-anchor="start">gt</text>
+<text x="490" y="124" font-size="26" class="" text-anchor="start">d &gt; 0</text>
+<text x="440" y="160" font-size="26" class="mono b" text-anchor="start">lt</text>
+<text x="490" y="160" font-size="26" class="" text-anchor="start">d &lt; 0</text>
+</svg>

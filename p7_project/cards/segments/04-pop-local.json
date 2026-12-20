@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "標準映射與 push/pop",
+  "stage": "細節",
+  "title": "pop local 2：三個動作",
+  "highlight": "pop local 2",
+  "subtitle": "像拿走最上面的盤子，放進 local 櫃的第 2 格",
+  "life": {
+    "emoji": "🍽️🗄️",
+    "lines": [
+      "算出要放哪一格",
+      "便條往回夾一格",
+      "盤子搬進那一格"
+    ],
+    "lookup": {
+      "title": "門牌怎麼算",
+      "rows": [
+        "櫃子第一格 300",
+        "往後數 2 → 302"
+      ]
+    }
+  },
+  "tech": "04.svg",
+  "body": [
+    "`LCL` 放的是 local 的**基底位址**，也就是第 0 格的門牌；位移 2 就是再往後 2 格。",
+    "SP 指向空位，所以要**先減 1** 才會對到頂端的值。"
+  ],
+  "example": [
+    "接著執行 `push local 0`：讀 `RAM[300+0]` 的 10，放進 `RAM[257]`",
+    "SP 由 257 變回 258，local 的 10 仍在原位（push 是複製）"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "虛擬機與堆疊",
+  "stage": "陷阱",
+  "title": "sub 是誰減誰？",
+  "highlight": "誰減誰",
+  "subtitle": "先推入的是 x，後推入的在頂端，是 y",
+  "life": {
+    "items": [
+      {
+        "emoji": "💰",
+        "name": "有 2 花 7",
+        "color": "apricot",
+        "line": "還欠 5"
+      },
+      {
+        "emoji": "💵",
+        "name": "有 7 花 2",
+        "color": "mint",
+        "line": "還剩 5"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "先推 2",
+      "color": "apricot",
+      "tech": "07a.svg"
+    },
+    {
+      "name": "先推 7",
+      "color": "mint",
+      "tech": "07b.svg"
+    }
+  ],
+  "body": [
+    "規則是 **x op y**，順序和你寫算式時一樣。但**頂端是 y，會先被彈出**，",
+    "直覺寫成「先彈出的減後彈出的」就反了。"
+  ],
+  "example": [
+    "推入 2、7：`sub` 得 -5，`lt` 得 true，`gt` 得 false",
+    "`add`、`eq`、`and`、`or` 對調也一樣，所以測不出這個錯"
+  ]
+}

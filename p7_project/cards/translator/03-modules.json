@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "VM 翻譯器",
+  "stage": "機制",
+  "title": "三個模組，各管一件事",
+  "highlight": "三個模組",
+  "subtitle": "像餐廳的領班、聽單員和寫步驟的人",
+  "life": {
+    "emoji": "👂🤵",
+    "lines": [
+      "聽單員拆解口令",
+      "領班決定交給誰",
+      "寫手寫下動作步驟"
+    ],
+    "lookup": {
+      "title": "互不插手",
+      "rows": [
+        "聽單員不懂做菜"
+      ]
+    }
+  },
+  "tech": "03.svg",
+  "body": [
+    "**Parser** 管輸入，**CodeWriter** 管輸出，兩邊互不認識，由**主程式**居中傳話。",
+    "這樣改輸出時不會弄壞輸入，到 p8 也只要各自加東西。"
+  ],
+  "example": [
+    "主程式問 Parser：類型？區段？位移？得到 `C_PUSH`、`local`、`2`",
+    "再呼叫 CodeWriter：`writePushPop(C_PUSH, \"local\", 2)`"
+  ]
+}

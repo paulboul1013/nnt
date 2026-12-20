@@ -1,0 +1,44 @@
+{
+  "type": "points",
+  "section": "虛擬機與堆疊",
+  "stage": "機制",
+  "title": "VM 指令怎麼真的動起來？",
+  "highlight": "真的動起來",
+  "subtitle": "同一條 add，有三種實作方式",
+  "points": [
+    {
+      "icon": "🔩",
+      "heading": "原生",
+      "color": "apricot",
+      "tech": "03a.svg",
+      "lines": [
+        "擴充硬體與指令集，",
+        "硬體直接執行。"
+      ]
+    },
+    {
+      "icon": "🖥️",
+      "heading": "模擬",
+      "color": "mint",
+      "tech": "03b.svg",
+      "lines": [
+        "用高階語言寫程式，",
+        "逐條執行 VM 指令。"
+      ]
+    },
+    {
+      "icon": "🗣️",
+      "heading": "翻譯",
+      "color": "purple",
+      "tech": "03c.svg",
+      "lines": [
+        "p7 用這種：產生",
+        "目標電腦的指令。"
+      ]
+    }
+  ],
+  "body": [
+    "三種做法算出的結果要一樣，差別在**誰負責把 add 做出來**。",
+    "官方的 VM 模擬器屬於第二種，你要寫的 VM 翻譯器屬於第三種。"
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="14" y="14" width="290" height="52" rx="10" class="box f-blue "/><text x="159.0" y="49.1" font-size="26" class="mono b" text-anchor="middle">32767 - (-1)</text>
+<line x1="308" y1="40" x2="350" y2="40" class="line " marker-end="url(#arrow)"/>
+<text x="362" y="49" font-size="26" class="b" text-anchor="start">應該是 32768</text>
+<line x1="40" y1="200" x2="540" y2="200" class="line"/>
+<line x1="40" y1="188" x2="40" y2="212" class="line"/>
+<text x="14" y="244" font-size="26" class="mono b" text-anchor="start">-32768</text>
+<line x1="290" y1="188" x2="290" y2="212" class="line"/>
+<text x="290" y="244" font-size="26" class="mono b" text-anchor="middle">0</text>
+<line x1="540" y1="188" x2="540" y2="212" class="line"/>
+<text x="540" y="244" font-size="26" class="mono b" text-anchor="middle">32767</text>
+<circle cx="590" cy="200" r="13" class="line dash f-white"/>
+<text x="570" y="166" font-size="26" class="b" text-anchor="end">放不下</text>
+<path d="M590 184 V112 H40 V180" class="line f-none " marker-end="url(#arrow)"/>
+<text x="290" y="102" font-size="26" class="b" text-anchor="middle">多出的 1 繞回最左邊</text>
+<circle cx="40" cy="200" r="13" class="box f-yellow"/>
+<rect x="14" y="284" width="270" height="52" rx="10" class="box f-yellow "/><text x="149.0" y="319.1" font-size="26" class="b" text-anchor="middle">得到 -32768</text>
+<line x1="288" y1="310" x2="330" y2="310" class="line " marker-end="url(#arrow)"/>
+<text x="342" y="319" font-size="26" class="b" text-anchor="start">看起來小於 0</text>
+<text x="14" y="384" font-size="26" class="b" text-anchor="start">於是判定「32767 &gt; −1 不成立」</text>
+<text x="14" y="424" font-size="26" class="muted" text-anchor="start">VM 模擬器的 gt 卻回答 −1（成立）</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="20" y="8" width="588" height="48" rx="10" class="box f-purple"/><text x="314.0" y="41.1" font-size="26" class="b" text-anchor="middle">addr ← 基底指標 + i</text>
+<text x="96" y="92" font-size="26" class="b" text-anchor="middle">指令</text>
+<text x="318" y="92" font-size="26" class="b" text-anchor="middle">基底指標</text>
+<text x="546" y="92" font-size="26" class="b" text-anchor="middle">位址</text>
+<rect x="4" y="108" width="184" height="52" rx="10" class="box f-mint"/><text x="96.0" y="143.1" font-size="26" class="mono b" text-anchor="middle">local 0</text>
+<line x1="192" y1="134" x2="224" y2="134" class="line thin" marker-end="url(#arrow)"/>
+<rect x="232" y="108" width="176" height="52" rx="10" class="box f-white"/><text x="320.0" y="143.1" font-size="26" class="mono b" text-anchor="middle">LCL 300</text>
+<text x="418" y="143" font-size="26" class="mono" text-anchor="start">+0</text>
+<line x1="462" y1="134" x2="492" y2="134" class="line thin" marker-end="url(#arrow)"/>
+<rect x="502" y="108" width="94" height="52" rx="10" class="box f-yellow"/><text x="549.0" y="143.1" font-size="26" class="mono b" text-anchor="middle">300</text>
+<rect x="4" y="180" width="184" height="52" rx="10" class="box f-mint"/><text x="96.0" y="215.1" font-size="26" class="mono b" text-anchor="middle">argument 2</text>
+<line x1="192" y1="206" x2="224" y2="206" class="line thin" marker-end="url(#arrow)"/>
+<rect x="232" y="180" width="176" height="52" rx="10" class="box f-white"/><text x="320.0" y="215.1" font-size="26" class="mono b" text-anchor="middle">ARG 400</text>
+<text x="418" y="215" font-size="26" class="mono" text-anchor="start">+2</text>
+<line x1="462" y1="206" x2="492" y2="206" class="line thin" marker-end="url(#arrow)"/>
+<rect x="502" y="180" width="94" height="52" rx="10" class="box f-yellow"/><text x="549.0" y="215.1" font-size="26" class="mono b" text-anchor="middle">402</text>
+<rect x="4" y="252" width="184" height="52" rx="10" class="box f-mint"/><text x="96.0" y="287.1" font-size="26" class="mono b" text-anchor="middle">this 6</text>
+<line x1="192" y1="278" x2="224" y2="278" class="line thin" marker-end="url(#arrow)"/>
+<rect x="232" y="252" width="176" height="52" rx="10" class="box f-white"/><text x="320.0" y="287.1" font-size="26" class="mono b" text-anchor="middle">THIS 3000</text>
+<text x="418" y="287" font-size="26" class="mono" text-anchor="start">+6</text>
+<line x1="462" y1="278" x2="492" y2="278" class="line thin" marker-end="url(#arrow)"/>
+<rect x="502" y="252" width="94" height="52" rx="10" class="box f-yellow"/><text x="549.0" y="287.1" font-size="26" class="mono b" text-anchor="middle">3006</text>
+<rect x="4" y="324" width="184" height="52" rx="10" class="box f-mint"/><text x="96.0" y="359.1" font-size="26" class="mono b" text-anchor="middle">that 5</text>
+<line x1="192" y1="350" x2="224" y2="350" class="line thin" marker-end="url(#arrow)"/>
+<rect x="232" y="324" width="176" height="52" rx="10" class="box f-white"/><text x="320.0" y="359.1" font-size="26" class="mono b" text-anchor="middle">THAT 3010</text>
+<text x="418" y="359" font-size="26" class="mono" text-anchor="start">+5</text>
+<line x1="462" y1="350" x2="492" y2="350" class="line thin" marker-end="url(#arrow)"/>
+<rect x="502" y="324" width="94" height="52" rx="10" class="box f-yellow"/><text x="549.0" y="359.1" font-size="26" class="mono b" text-anchor="middle">3015</text>
+<text x="20" y="428" font-size="26" class="muted" text-anchor="start">換區段只是換第二欄，其餘步驟一模一樣</text>
+</svg>

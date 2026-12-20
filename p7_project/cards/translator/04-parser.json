@@ -1,0 +1,33 @@
+{
+  "type": "concept",
+  "section": "VM 翻譯器",
+  "stage": "細節",
+  "title": "Parser：只拆字，不管意思",
+  "highlight": "只拆字",
+  "subtitle": "像聽單員把口令拆成三格，不必會做菜",
+  "life": {
+    "emoji": "👂📝",
+    "lines": [
+      "口令夾著雜談",
+      "先劃掉雜談",
+      "剩下的填進三格"
+    ],
+    "lookup": {
+      "title": "單子上的三格",
+      "rows": [
+        "動作",
+        "哪一櫃",
+        "第幾格"
+      ]
+    }
+  },
+  "tech": "04.svg",
+  "body": [
+    "Parser 先清掉註解和空白，再把一行拆成最多三個詞，由三個函式分別回答。",
+    "它只管**語法**；意思（語意）交給 CodeWriter。"
+  ],
+  "example": [
+    "`add` 只有一個詞：類型是 `C_ARITHMETIC`，`arg1` 就回傳 `\"add\"`",
+    "`add` 沒有第二個參數，所以不可以呼叫 `arg2`"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "標準映射與 push/pop",
+  "stage": "機制",
+  "title": "temp 固定，local 會搬家",
+  "highlight": "固定",
+  "subtitle": "差別在：第一格的門牌是寫死的，還是要先去查",
+  "life": {
+    "items": [
+      {
+        "emoji": "📌",
+        "name": "釘死的櫃子",
+        "color": "apricot",
+        "line": "永遠從 5 號開始"
+      },
+      {
+        "emoji": "🛒",
+        "name": "會搬的櫃子",
+        "color": "mint",
+        "line": "先查它現在在哪"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "temp",
+      "color": "apricot",
+      "tech": "07a.svg"
+    },
+    {
+      "name": "local",
+      "color": "mint",
+      "tech": "07b.svg"
+    }
+  ],
+  "body": [
+    "`temp` 固定住在 `RAM[5]` 到 `RAM[12]`，位址直接就是 **5 + i**。",
+    "`local` 的基底放在 LCL 裡，執行時才查得到，所以要多走一趟指標。"
+  ],
+  "example": [
+    "BasicTest 的 `pop temp 6` 把 510 存進 `RAM[11]`（官方比對檔可見）",
+    "常見錯誤：把 5 當指標，去讀 `RAM[5]` 的內容再加 6"
+  ]
+}
