@@ -1,0 +1,17 @@
+桌面版模擬器 2.7（零件使用 chips/ 內自製晶片）
+2026-12-19 20:47:49
+PASS  Not        End of script - Comparison ended successfully
+PASS  And        End of script - Comparison ended successfully
+PASS  Or         End of script - Comparison ended successfully
+PASS  Xor        End of script - Comparison ended successfully
+PASS  Mux        End of script - Comparison ended successfully
+PASS  DMux       End of script - Comparison ended successfully
+PASS  Not16      End of script - Comparison ended successfully
+PASS  And16      End of script - Comparison ended successfully
+PASS  Or16       End of script - Comparison ended successfully
+PASS  Mux16      End of script - Comparison ended successfully
+PASS  Or8Way     End of script - Comparison ended successfully
+PASS  Mux4Way16  End of script - Comparison ended successfully
+PASS  Mux8Way16  End of script - Comparison ended successfully
+PASS  DMux4Way   End of script - Comparison ended successfully
+PASS  DMux8Way   End of script - Comparison ended successfully

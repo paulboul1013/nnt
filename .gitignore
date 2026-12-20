@@ -1,0 +1,4 @@
+# 第三方下載檔（官方 nand2tetris 套件、web-ide 原始碼），可從 https://www.nand2tetris.org/software 重新取得
+# run_tests.sh 需要 p1_project/downloads/nand2tetris/tools
+p1_project/downloads/
+__pycache__/
