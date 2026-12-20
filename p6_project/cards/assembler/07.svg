@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="20" y="34" font-size="26" class="b" text-anchor="start">讀到</text>
+<text x="160" y="34" font-size="26" class="b" text-anchor="start">查符號表</text>
+<text x="478" y="34" font-size="26" class="b" text-anchor="start">下個空位</text>
+<rect x="14" y="50" width="124" height="48" rx="10" class="box f-blue "/><text x="76.0" y="83.1" font-size="26" class="mono b" text-anchor="middle">@3</text>
+<line x1="142" y1="74" x2="178" y2="74" class="line thin" marker-end="url(#arrow)"/>
+
+<text x="204" y="83" font-size="26" class="" text-anchor="start">是數字，不必查</text>
+<rect x="490" y="50" width="80" height="48" rx="10" class="box f-white "/><text x="530.0" y="83.1" font-size="26" class="mono b" text-anchor="middle">16</text>
+<rect x="14" y="112" width="124" height="48" rx="10" class="box f-mint "/><text x="76.0" y="145.1" font-size="26" class="mono b" text-anchor="middle">@n</text>
+<line x1="142" y1="136" x2="178" y2="136" class="line thin" marker-end="url(#arrow)"/>
+<rect x="190" y="112" width="258" height="48" rx="10" class="box f-mint "/>
+<text x="204" y="145" font-size="26" class="b" text-anchor="start">沒有！新增 n = 16</text>
+<rect x="490" y="112" width="80" height="48" rx="10" class="box f-mint "/><text x="530.0" y="145.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<rect x="14" y="174" width="124" height="48" rx="10" class="box f-blue "/><text x="76.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">@n</text>
+<line x1="142" y1="198" x2="178" y2="198" class="line thin" marker-end="url(#arrow)"/>
+
+<text x="204" y="207" font-size="26" class="" text-anchor="start">有，n = 16</text>
+<rect x="490" y="174" width="80" height="48" rx="10" class="box f-white "/><text x="530.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<rect x="14" y="236" width="124" height="48" rx="10" class="box f-blue "/><text x="76.0" y="269.1" font-size="26" class="mono b" text-anchor="middle">@END</text>
+<line x1="142" y1="260" x2="178" y2="260" class="line thin" marker-end="url(#arrow)"/>
+
+<text x="204" y="269" font-size="26" class="" text-anchor="start">有，END = 10</text>
+<rect x="490" y="236" width="80" height="48" rx="10" class="box f-white "/><text x="530.0" y="269.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<rect x="14" y="298" width="124" height="48" rx="10" class="box f-blue "/><text x="76.0" y="331.1" font-size="26" class="mono b" text-anchor="middle">@LOOP</text>
+<line x1="142" y1="322" x2="178" y2="322" class="line thin" marker-end="url(#arrow)"/>
+
+<text x="204" y="331" font-size="26" class="" text-anchor="start">有，LOOP = 4</text>
+<rect x="490" y="298" width="80" height="48" rx="10" class="box f-white "/><text x="530.0" y="331.1" font-size="26" class="mono b" text-anchor="middle">17</text>
+<text x="20" y="390" font-size="26" class="" text-anchor="start">查完就輸出一行；C 指令不查這張表，直接翻</text>
+<text x="20" y="428" font-size="26" class="muted" text-anchor="start">讀到 (LOOP)、(END) 就略過，不輸出</text>
+</svg>

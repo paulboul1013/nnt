@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="20" y="34" font-size="26" class="b" text-anchor="start">原始檔</text>
+<text x="366" y="34" font-size="26" class="b" text-anchor="middle">位址</text>
+<text x="420" y="34" font-size="26" class="b" text-anchor="start">留下的指令</text>
+<rect x="14" y="50" width="250" height="38" rx="6" class="box f-cream thin"/>
+<text x="26" y="78" font-size="26" class="muted" text-anchor="start">// 從 3 數到 0</text>
+<text x="420" y="78" font-size="26" class="faint" text-anchor="start">不編號</text>
+<text xml:space="preserve" x="26" y="121" font-size="26" class="mono" text-anchor="start">  @3</text>
+<line x1="220" y1="112" x2="326" y2="112" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="93" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="121.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="420" y="121" font-size="26" class="mono" text-anchor="start">@3</text>
+<text xml:space="preserve" x="26" y="164" font-size="26" class="mono" text-anchor="start">  D=A</text>
+<line x1="220" y1="155" x2="326" y2="155" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="136" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="164.1" font-size="26" class="mono b" text-anchor="middle">1</text>
+<text x="420" y="164" font-size="26" class="mono" text-anchor="start">D=A</text>
+<text xml:space="preserve" x="26" y="207" font-size="26" class="mono" text-anchor="start">  @n</text>
+<line x1="220" y1="198" x2="326" y2="198" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="179" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">2</text>
+<text x="420" y="207" font-size="26" class="mono" text-anchor="start">@n</text>
+<text xml:space="preserve" x="26" y="250" font-size="26" class="mono" text-anchor="start">  M=D</text>
+<line x1="220" y1="241" x2="326" y2="241" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="222" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="250.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="420" y="250" font-size="26" class="mono" text-anchor="start">M=D</text>
+<rect x="14" y="265" width="250" height="38" rx="6" class="box f-yellow thin"/>
+<text x="26" y="293" font-size="26" class="mono b" text-anchor="start">(LOOP)</text>
+<text x="420" y="293" font-size="26" class="faint" text-anchor="start">不編號</text>
+<text xml:space="preserve" x="26" y="336" font-size="26" class="mono" text-anchor="start">  @n</text>
+<line x1="220" y1="327" x2="326" y2="327" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="308" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="336.1" font-size="26" class="mono b" text-anchor="middle">4</text>
+<text x="420" y="336" font-size="26" class="mono" text-anchor="start">@n</text>
+<text xml:space="preserve" x="26" y="379" font-size="26" class="mono" text-anchor="start">  MD=M-1</text>
+<line x1="220" y1="370" x2="326" y2="370" class="line thin" marker-end="url(#arrow)"/>
+<rect x="342" y="351" width="48" height="38" rx="10" class="box f-mint "/><text x="366.0" y="379.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<text x="420" y="379" font-size="26" class="mono" text-anchor="start">MD=M-1</text>
+<text x="20" y="428" font-size="26" class="muted" text-anchor="start">註解、空行、標籤都不佔位址</text>
+</svg>

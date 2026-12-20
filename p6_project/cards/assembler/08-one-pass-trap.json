@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "組譯器 Assembler",
+  "stage": "陷阱",
+  "title": "掃一遍不就好了？",
+  "highlight": "一遍",
+  "subtitle": "問題在於：標籤可以先使用，後面才宣告",
+  "life": {
+    "items": [
+      {
+        "emoji": "😵",
+        "name": "只掃一遍",
+        "color": "apricot",
+        "line": "「見結局章」在哪？"
+      },
+      {
+        "emoji": "🧭",
+        "name": "掃兩遍",
+        "color": "mint",
+        "line": "目錄寫著第 10 句"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "一遍",
+      "color": "apricot",
+      "tech": "08a.svg"
+    },
+    {
+      "name": "兩遍",
+      "color": "mint",
+      "tech": "08b.svg"
+    }
+  ],
+  "body": [
+    "`@END` 在位址 6 就用到，`(END)` 卻在更後面。只掃一遍時，組譯器分不出 END 是標籤還是變數，猜錯就跳錯地方。",
+    "先掃一遍找齊標籤，就不用猜了。"
+  ],
+  "example": [
+    "Count.asm 的指令只到位址 11，ROM[17] 沒有程式",
+    "`n` 已經用掉 16，所以被誤認的 END 會配到 17"
+  ]
+}

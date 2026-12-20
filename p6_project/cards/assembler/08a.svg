@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+<rect x="8" y="14" width="92" height="46" rx="10" class="box f-blue "/><text x="54.0" y="46.1" font-size="26" class="mono b" text-anchor="middle">@END</text>
+<line x1="104" y1="37" x2="140" y2="37" class="line " marker-end="url(#arrow)"/>
+<text x="150" y="46" font-size="26" class="" text-anchor="start">沒看過，當成變數 17</text>
+<line x1="54" y1="64" x2="54" y2="96" class="line " marker-end="url(#arrow)"/>
+<rect x="8" y="104" width="92" height="46" rx="10" class="box f-apricot "/><text x="54.0" y="136.1" font-size="26" class="mono b" text-anchor="middle">@17</text>
+<text x="116" y="136" font-size="26" class="b" text-anchor="start">跳到 ROM[17]，那裡沒程式</text>
+</svg>

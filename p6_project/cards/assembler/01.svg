@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="120" y="34" font-size="26" class="b mono" text-anchor="middle">Count.asm</text>
+<text x="474" y="34" font-size="26" class="b mono" text-anchor="middle">Count.hack</text>
+<rect x="20" y="56" width="200" height="52" rx="10" class="box f-blue "/><text x="120.0" y="91.1" font-size="26" class="mono" text-anchor="middle">@3</text>
+<line x1="226" y1="82" x2="318" y2="82" class="line " marker-end="url(#arrow)"/>
+<rect x="328" y="56" width="292" height="52" rx="10" class="box f-blue "/><text x="474.0" y="91.1" font-size="26" class="mono" text-anchor="middle">0000000000000011</text>
+<rect x="20" y="128" width="200" height="52" rx="10" class="box f-apricot "/><text x="120.0" y="163.1" font-size="26" class="mono" text-anchor="middle">D=A</text>
+<line x1="226" y1="154" x2="318" y2="154" class="line " marker-end="url(#arrow)"/>
+<rect x="328" y="128" width="292" height="52" rx="10" class="box f-apricot "/><text x="474.0" y="163.1" font-size="26" class="mono" text-anchor="middle">1110110000010000</text>
+<rect x="20" y="200" width="200" height="52" rx="10" class="box f-blue "/><text x="120.0" y="235.1" font-size="26" class="mono" text-anchor="middle">@n</text>
+<line x1="226" y1="226" x2="318" y2="226" class="line " marker-end="url(#arrow)"/>
+<rect x="328" y="200" width="292" height="52" rx="10" class="box f-blue "/><text x="474.0" y="235.1" font-size="26" class="mono" text-anchor="middle">0000000000010000</text>
+<rect x="20" y="272" width="200" height="52" rx="10" class="box f-apricot "/><text x="120.0" y="307.1" font-size="26" class="mono" text-anchor="middle">M=D</text>
+<line x1="226" y1="298" x2="318" y2="298" class="line " marker-end="url(#arrow)"/>
+<rect x="328" y="272" width="292" height="52" rx="10" class="box f-apricot "/><text x="474.0" y="307.1" font-size="26" class="mono" text-anchor="middle">1110001100001000</text>
+<text x="20" y="384" font-size="26" class="b" text-anchor="start">人寫的文字</text>
+<text x="328" y="384" font-size="26" class="b" text-anchor="start">CPU 讀的 0 和 1</text>
+<text x="20" y="424" font-size="26" class="muted" text-anchor="start">一條指令，剛好翻成一行 16 個字元</text>
+</svg>

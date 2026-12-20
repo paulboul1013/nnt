@@ -1,0 +1,12 @@
+PASS  Add         網頁版 6 行，逐行相同；網頁顯示「Comparison successful」
+PASS  MaxL        網頁版 16 行，逐行相同；網頁顯示「Comparison successful」
+PASS  RectL       網頁版 25 行，逐行相同；網頁顯示「Comparison successful」
+PASS  PongL       網頁版 27483 行，逐行相同；網頁顯示「Comparison successful」
+PASS  Max         網頁版 16 行，逐行相同；網頁顯示「Comparison successful」
+PASS  Rect        網頁版 25 行，逐行相同；網頁顯示「Comparison successful」
+PASS  Pong        網頁版 27483 行，逐行相同；網頁顯示「Comparison successful」
+PASS  AllC        網頁版 1792 行，逐行相同；網頁顯示「Comparison successful」
+PASS  Predefined  網頁版 23 行，逐行相同；網頁顯示「Comparison successful」
+PASS  AllC-DM     網頁版 448 行，逐行相同；網頁顯示「Comparison successful」
+PASS  對照組         網頁版 25 行，不同的行：[16]，行數 25／25；網頁顯示「Comparison failure: Line 16」
+-- 11/11 符合預期（對照組的預期是比對失敗）

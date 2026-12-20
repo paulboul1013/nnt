@@ -1,0 +1,68 @@
+{
+  "type": "flow",
+  "section": "組譯器 Assembler",
+  "stage": "總覽",
+  "title": "組譯器如何運作？",
+  "highlight": "如何運作",
+  "subtitle": "以 Count.asm 為例，從文字檔走到 0 和 1",
+  "steps": [
+    {
+      "icon": "📇",
+      "action": "準備符號表",
+      "result": "R0、KBD 等",
+      "color": "purple"
+    },
+    {
+      "icon": "🧹",
+      "action": "去掉雜訊",
+      "result": "去註解空白",
+      "color": "white"
+    },
+    {
+      "icon": "👀",
+      "action": "第一遍",
+      "result": "記下標籤",
+      "color": "yellow"
+    },
+    {
+      "icon": "📖",
+      "action": "讀一條指令",
+      "result": "第二遍開始",
+      "color": "white"
+    },
+    {
+      "icon": "🔍",
+      "action": "若是 A 指令",
+      "result": "查符號表",
+      "color": "blue",
+      "note": "沒有就新增"
+    },
+    {
+      "icon": "✂️",
+      "action": "若是 C 指令",
+      "result": "拆三欄查表",
+      "color": "apricot"
+    },
+    {
+      "icon": "✍️",
+      "action": "寫出一行",
+      "result": "16 個字元",
+      "color": "mint",
+      "note": "還有 → 回 4"
+    },
+    {
+      "icon": "💾",
+      "action": "完成",
+      "result": "12 行 Count.hack",
+      "color": "mint"
+    }
+  ],
+  "body": [
+    "**第一遍解決「標籤在哪」，第二遍才真正翻譯**。",
+    "每條指令只走 5 或 6 其中一步，翻完就輸出一行。"
+  ],
+  "example": [
+    "16 行原始檔 → 12 條指令 → 12 行輸出",
+    "放進 CPU 執行：RAM[16] 依序是 3、2、1、0，最後停在 END"
+  ]
+}
