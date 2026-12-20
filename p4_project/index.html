@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>Hack 機器語言速學</title>
+<meta name="claude:search" content="nand2tetris Project 4 機器語言的互動學習網頁，繁體中文。內含可單步執行的 Hack CPU 模擬器、C 指令組合器、螢幕像素與位址換算、作業規格、常見陷阱和八題測驗。淺藍與黑白像素風格。也可稱為 Hack 組合語言教學、CPU emulator 練習頁。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1418);--ink:light-dark(#10171c,#eef4f6);--sky:light-dark(#86d9ea,#0f4552);--panel:light-dark(#fff,#162027);--soft:light-dark(#e8f6f9,#1a2a32);--line:light-dark(#10171c,#47606b);--mute:light-dark(#4a5a63,#a9bac2);--hot:light-dark(#c9134f,#ff6f9b);--on:light-dark(#fff,#1a0510);--a:light-dark(#1747b8,#8fb2ff);--d:light-dark(#8a4b00,#ffbf69);--m:light-dark(#00695c,#62d9c5);--mono:"JetBrains Mono",Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,50px);font-weight:900}h2{font-size:clamp(26px,3.6vw,38px);font-weight:900;margin-bottom:10px}h3{font-size:19px}
+p{margin:0 0 14px;max-width:44em}code,pre,.mono{font-family:var(--mono)}code{font-size:.92em;overflow-wrap:anywhere;background:var(--soft);padding:1px 5px}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}.sky{background:var(--sky)}.soft{background:var(--soft)}.soft code{background:var(--bg)}
+button,select,textarea,input{font:inherit;color:inherit}
+button,select{min-height:44px;border:2px solid var(--line);background:var(--panel);padding:6px 14px;cursor:pointer;font-weight:700;border-radius:0}
+button:hover{background:var(--soft)}button.go,button[aria-pressed=true]{background:var(--hot);color:var(--on);border-color:var(--hot)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);overflow-x:auto;display:flex;padding:0 max(5vw,8px)}
+nav a{flex:none;color:var(--bg);text-decoration:none;padding:12px;font-size:15px}nav a:hover{text-decoration:underline}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lead{font-size:18px;margin:12px 0 20px}
+/* simulator */
+#sim{border:3px solid var(--line);background:var(--panel)}
+#sim>.row{padding:10px;border-bottom:2px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+#code{height:430px;overflow:auto;border-right:2px solid var(--line);font:14px/1.75 var(--mono);padding:6px 0;position:relative}
+#code div{padding:0 10px;display:flex;gap:10px;white-space:pre}#code i{font-style:normal;color:var(--mute);width:2.2em;text-align:right;flex:none}
+#code .lab{color:var(--hot);font-weight:700}#code .now{background:var(--hot);color:var(--on)}#code .now i{color:inherit}
+.side{padding:12px;display:flex;flex-direction:column;gap:12px}
+.regs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.regs div{border:2px solid currentColor;padding:4px 8px}.regs b{font-size:clamp(17px,2.4vw,25px);display:block;font-family:var(--mono);line-height:1.3;color:var(--ink)}.regs span{font-size:13px;font-weight:700}
+.ra{color:var(--a)}.rd{color:var(--d)}.rm{color:var(--m)}
+#say{background:var(--soft);padding:10px 12px;min-height:82px;margin:0;max-width:none}
+#ram{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}
+#ram div{border:1px solid var(--line);padding:3px 7px;font:13px/1.45 var(--mono);overflow:hidden}#ram b{display:block;font-size:17px}#ram .sel{background:var(--m);color:var(--bg);border-color:var(--m)}
+#scr{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px}canvas{display:block;width:100%;border:2px solid var(--line);image-rendering:pixelated;background:#fff}
+[hidden]{display:none!important}
+textarea{width:100%;height:300px;font:14px/1.6 var(--mono);background:var(--bg);border:2px solid var(--line);padding:10px;resize:vertical}
+#edit{padding:12px;border-top:2px solid var(--line)}#err{color:var(--hot);font-weight:700;margin:6px 0}
+/* journey */
+.path{display:grid;grid-template-columns:3fr 2.4fr 2fr 2fr;margin-top:22px}.path div{border:2px solid var(--line);margin-left:-2px;padding:14px}.path .me{background:var(--hot);color:var(--on)}.path b{display:block;font-size:24px;font-weight:900}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;padding:0;margin:22px 0 0;list-style:none}.keys li{border-top:2px solid var(--line);padding:12px 0}.keys b{display:block;font-size:18px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{border:2px solid var(--line);background:var(--panel);padding:16px}.card pre{font-size:19px;margin:0 0 10px;line-height:1.5}.card p:last-child{margin:0}.card strong.big{display:block;font:700 22px/1.4 var(--mono)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{border-bottom-width:3px}
+#idiom .two>div:last-child td:first-child{white-space:nowrap}h3+table{margin-top:8px}
+.bits{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;font:700 clamp(17px,2.6vw,27px)/1 var(--mono)}.bits span{border-bottom:5px solid;padding:0 2px 8px;letter-spacing:.14em}.bits small{display:block;font:13px "Noto Sans TC",sans-serif;letter-spacing:0;margin-bottom:8px}
+label{font-weight:700;display:block}label select{display:block;width:100%;font-family:var(--mono)}
+.warn{color:var(--hot);font-weight:700}
+#px{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));border:2px solid #10171c;margin:12px 0 6px}#px button{min-height:0;aspect-ratio:1;padding:0;border:1px solid #9fb0b8;background:#fff}#px button[aria-pressed=true]{background:#10171c}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.val{font:700 clamp(30px,5vw,46px)/1.2 var(--mono)}
+input[type=range]{width:100%;height:44px;accent-color:var(--hot)}
+#map{position:relative;aspect-ratio:2;border:3px solid var(--line);background:#fff;overflow:hidden}#map i{position:absolute;background:#c9134f;height:3px}#map u{position:absolute;left:0;right:0;border-top:1px dashed #7c8d95}
+.q{border-top:2px solid var(--line);padding:16px 0}.q .row{margin-top:8px}.q button{font-weight:400;text-align:left}.q button.ok{background:var(--m);color:var(--bg);border-color:var(--m)}.q button.no{text-decoration:line-through;opacity:.7}.q p{margin:10px 0 0}
+ul.plain{padding-left:1.2em;margin:8px 0}li{margin:4px 0}.copy{float:right}pre.cmd{overflow-x:auto;background:var(--soft);padding:14px;font-size:14px}a{color:inherit}
+@media(max-width:820px){.three,.two,.keys{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:1fr 1fr}.path div{margin-top:-2px}}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}#code{height:230px;border-right:0;border-bottom:2px solid var(--line)}.regs{gap:5px}.regs div{padding:3px 5px}.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band sky"><div class="in">
+<h1>造電腦之前，先學會它的語言</h1>
+<p class="lead">Project 4 要你用 Hack 組合語言寫兩個程式：Mult（乘法）和 Fill（用鍵盤塗滿螢幕）。按「單步」，看每條指令如何改變 A、D、M。</p>
+<div id="sim">
+ <div class="row" id="progs" role="group" aria-label="選擇程式"></div>
+ <div class="cols">
+  <div id="code" tabindex="0" aria-label="程式碼"></div>
+  <div class="side">
+   <div class="regs"><div class="ra"><span>A 位址或資料</span><b id="rA"></b></div><div class="rd"><span>D 資料</span><b id="rD"></b></div><div class="rm"><span>M＝RAM[A]</span><b id="rM"></b></div><div><span>PC 下一條</span><b id="rP"></b></div></div>
+   <p id="say" aria-live="polite"></p>
+   <div id="ram"></div>
+   <div id="scr" hidden><div>整個螢幕<canvas id="full" width="512" height="256"></canvas></div><div>左上角放大 8 倍<canvas id="zoom" width="64" height="32"></canvas></div><button id="key">按住這裡模擬按鍵 K</button></div>
+  </div>
+ </div>
+ <div class="row" style="border-top:2px solid var(--line);border-bottom:0"><button class="go" id="step">單步</button><button id="back">上一步</button><button id="run">執行</button><button id="reset">重設</button>
+ <select id="speed" aria-label="執行速度"><option value="4">慢速</option><option value="40">中速</option><option value="900000">全速</option></select><button id="eb" aria-expanded="false">自己寫程式</button></div>
+ <div id="edit" hidden><label for="src">改這裡的程式，再按載入。可以拿來練習 Mult。</label><textarea id="src" spellcheck="false"></textarea><p id="err" role="alert"></p>
+ <div class="row"><button class="go" id="load">載入</button><label for="r0" class="row">R0 <input id="r0" type="number" value="6" style="width:90px;min-height:44px"></label><label for="r1" class="row">R1 <input id="r1" type="number" value="7" style="width:90px;min-height:44px"></label></div></div>
+</div></div></header>
+<nav aria-label="章節"><a href="#why">目的</a><a href="#keys">十個重點</a><a href="#a">A 的三種角色</a><a href="#c">C 指令</a><a href="#idiom">常用句型</a><a href="#io">螢幕與鍵盤</a><a href="#work">兩個作業</a><a href="#test">測試與陷阱</a><a href="#quiz">測驗</a></nav>
+
+<section class="band" id="why"><div class="in"><h2>p4 讓你從造零件的人，變成用電腦的人</h2>
+<p>電腦要到 p5 才造好，所以程式先在 CPU 模擬器上執行。你交付的是 <code>.asm</code> 程式，不是 <code>.hdl</code>。先知道指令怎麼用，才會明白 p5 的硬體為什麼那樣設計。</p>
+<div class="path"><div><b>p1–p3</b>做出 ALU、RAM、PC 等零件</div><div class="me"><b>p4</b>學會指揮這些零件的語言</div><div><b>p5</b>組出能執行它的電腦</div><div><b>p6</b>自己寫組譯器來翻譯它</div></div></div></section>
+
+<section class="band soft" id="keys"><div class="in"><h2>只記十件事也夠開工</h2><ol class="keys" id="kl"></ol></div></section>
+
+<section class="band" id="a"><div class="in"><h2>同一個 @100，意思由下一條指令決定</h2>
+<p><code>@100</code> 只做一件事：把 100 放進 A。這是 p4 最容易弄錯的地方。假設 RAM[100] 裡放著 42：</p>
+<div class="three"><div class="card"><pre>@100
+D=A</pre><strong class="big rd">D = 100</strong><p>100 是<b>數字</b></p></div><div class="card"><pre>@100
+D=M</pre><strong class="big rm">D = 42</strong><p>100 是 <b>RAM 位址</b>，取的是內容</p></div><div class="card"><pre>@100
+0;JMP</pre><strong class="big ra">PC = 100</strong><p>100 是 <b>ROM 位址</b>，跳去執行那一條</p></div></div>
+<p style="margin-top:20px">為什麼要拆成兩條？指令只有 16 位元，位址就要 15 位元，塞不下「做什麼」加上「對哪一格做」。所以先選位置，再操作。A 只有一個，搬資料時要靠 D 中轉。</p></div></section>
+
+<section class="band soft" id="c"><div class="in"><h2>C 指令：算什麼、存哪裡、跳不跳</h2>
+<p>只有 28 種計算可以用。選選看，同時觀察它翻成的 16 個位元。這些位元 p4 不必背，p5、p6 才會用到。</p>
+<div class="three"><label for="dest">存哪裡 dest<select id="dest"></select></label><label for="comp">算什麼 comp（必填）<select id="comp"></select></label><label for="jump">跳不跳 jump<select id="jump"></select></label></div>
+<div class="bits" id="bits"></div><p id="mean" aria-live="polite"></p>
+<p>中間六個位元就是 p2 那顆 ALU 的控制位元 <code>zx nx zy ny f no</code>。A 和 M 共用 ALU 的同一個輸入，所以沒有 <code>A+M</code>。<code>D=5</code>、<code>D=D+2</code> 也不合法：常數只能直接寫 0、1、-1。</p></div></section>
+
+<section class="band" id="idiom"><div class="in"><h2>程式由這些句型拼成</h2><div class="two"><div><table><thead><tr><th>想做的事</th><th>寫法</th></tr></thead><tbody id="idi"></tbody></table></div>
+<div><h3>符號代表位址</h3><table><thead><tr><th>寫法</th><th>代表什麼</th></tr></thead><tbody><tr><td><code>@sum</code></td><td>變數，RAM 位址，從 16 起依序分配。不會自動歸零</td></tr><tr><td><code>(LOOP)</code></td><td>標籤，下一條指令的 ROM 位址。本身不佔 ROM</td></tr><tr><td><code>R0</code>–<code>R15</code></td><td>0 到 15，RAM 最前面 16 格</td></tr><tr><td><code>SCREEN</code></td><td>16384</td></tr><tr><td><code>KBD</code></td><td>24576</td></tr></tbody></table>
+<h3 style="margin-top:26px">跳躍永遠和 0 比</h3><p>要比較兩個數，先相減再看正負。迴圈的條件要反過來寫成「何時離開」。上方模擬器的「迴圈加總」就是這樣做的。</p>
+<h3>指標就是 A=M</h3><p>把算出來的位址放進 A，M 就變成那一格。上方的「指標」程式可以看到 M 換格的瞬間。</p></div></div></div></section>
+
+<section class="band sky" id="io"><div class="in"><h2>寫記憶體就是畫圖，讀記憶體就是看鍵盤</h2><div class="two">
+<div><h3>一格 RAM 管 16 個像素</h3><p style="margin-top:6px">點下面的格子。1 是黑，0 是白。</p><div id="px"></div><div class="ends"><span>左邊是第 0 位元</span><span>右邊是第 15 位元</span></div>
+<p class="val" id="pv"></p><p class="mono" id="pb"></p><div class="row"><button data-v="-1">寫入 -1</button><button data-v="1">寫入 1</button><button data-v="0">寫入 0</button></div><p style="margin-top:12px">二進位寫法的最右邊，對應畫面的最左邊，兩者方向相反。</p></div>
+<div><h3>從座標找位址</h3><label for="rw" style="margin-top:8px">列 <span id="rwv"></span></label><input type="range" id="rw" max="255" value="10"><label for="cl">欄 <span id="clv"></span></label><input type="range" id="cl" max="511" value="100"><div id="map"><u></u><i></i></div><p class="mono" id="ad" style="margin-top:12px"></p><p>螢幕有 256 列、512 欄，用掉 8192 格：RAM[16384] 到 RAM[24575]。</p></div></div>
+<h3 style="margin-top:20px">鍵盤只有一格：RAM[24576]</h3><p>按住鍵時是該鍵的代碼，沒按時是 0。程式要在迴圈裡反覆讀取。它緊接在螢幕之後，所以螢幕多寫一格就會寫到鍵盤，而且桌面版模擬器不會擋。</p></div></section>
+
+<section class="band" id="work"><div class="in"><h2>兩個作業要做到什麼</h2><div class="two">
+<div class="card"><h3>Mult：R2 = R0 × R1</h3><ul class="plain"><li>可以假設 R0、R1 都 ≥ 0，乘積 &lt; 32768</li><li><b>不可改變 R0 和 R1</b></li><li>Hack 沒有乘法，最簡單是重複加法</li></ul><p><b>動手前先想：</b>R2 的初值由誰設定？R1 是 0 時會加幾次？計數器放哪裡才不會動到 R0、R1？</p></div>
+<div class="card"><h3>Fill：按鍵變黑，放開變白</h3><ul class="plain"><li>無窮迴圈，持續監聽鍵盤</li><li>任何鍵都要有反應，塗色順序不限</li><li>按夠久要全黑，放夠久要全白</li></ul><p><b>拆成三塊：</b>讀鍵盤決定顏色、用指標填滿 8192 格、外層無窮迴圈。先做到「執行後全黑」，再加鍵盤判斷。每次重畫，指標都要回到 SCREEN。</p></div></div>
+<h3 style="margin:28px 0 8px">先讀這三個範例</h3><p>在 <code>projects/6/</code>。<b>Add</b>：A 當數字和當位址的差別。<b>Max</b>：條件跳躍。<b>Rect</b>：迴圈加指標，和 Fill 最接近。另外還有 Pong，玩玩看就好。</p></div></section>
+
+<section class="band soft" id="test"><div class="in"><h2>通過官方測試，不等於做對</h2>
+<p>以下錯誤都能通過桌面版的官方測試，要自己補測。</p>
+<table class="stack"><thead><tr><th>測試</th><th>抓不到的錯誤</th><th>自己補測</th></tr></thead><tbody><tr><td>Mult.tst</td><td>改壞 R0、R1，因為輸出前腳本會把它們設回原值</td><td>手動執行，確認 R0、R1 不變</td></tr><tr><td>Mult.tst</td><td>沒有結尾的無窮迴圈</td><td>單步執行，看 PC 是否停在迴圈裡</td></tr><tr><td>FillAutomatic.tst</td><td>只檢查 8192 格中的 9 格</td><td>目視整個螢幕</td></tr><tr><td>FillAutomatic.tst</td><td>只認得代碼 1 的按鍵</td><td>多按幾種鍵</td></tr></tbody></table>
+<p style="margin-top:14px"><code>Fill.tst</code> 不會自動比對，而且載入的是 <code>Fill.hack</code>。改完 <code>.asm</code> 要重新組譯，否則會跑到舊版。</p>
+<div class="two" style="margin-top:26px"><div><h3>桌面版組譯器不會警告的錯誤</h3><ul class="plain"><li>標籤拼錯或大小寫不同：變成新變數，跳到莫名的位置</li><li>小寫的 <code>@r0</code>、<code>@kbd</code>：當成一般變數</li><li><code>@32768</code>：當成變數名稱</li><li><code>@-1</code>：變成一條 C 指令</li></ul></div>
+<div><h3>寫法統一，少踩雷</h3><ul class="plain"><li>寫 <code>MD</code>、<code>AMD</code>，不要照投影片寫 <code>DM</code>、<code>ADM</code></li><li>寫 <code>M=1</code>，中間不留空格</li><li>同一條指令不要又用 M 又跳躍</li><li>標籤大寫，變數小寫</li></ul></div></div>
+<h3 style="margin-top:26px">執行方式</h3><p>網頁版：在<a href="https://nand2tetris.github.io/web-ide/asm">組譯器</a>編輯並翻譯，按 Load 送到 <a href="https://nand2tetris.github.io/web-ide/cpu/">CPU 模擬器</a>。測 Fill 要按 Enable Keyboard 並調快速度。桌面版可以跑自動測試：</p>
+<button class="copy" id="cp">複製</button><pre class="cmd" id="cmd">sh &lt;nand2tetris&gt;/tools/CPUEmulator.sh &lt;你的資料夾&gt;/Mult.tst</pre></div></section>
+
+<section class="band" id="quiz"><div class="in"><h2>八題確認自己懂了</h2><p id="score" aria-live="polite"></p><div id="qs"></div></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const C={'0':'101010','1':'111111','-1':'111010','D':'001100','A':'110000','!D':'001101','!A':'110001','-D':'001111','-A':'110011','D+1':'011111','A+1':'110111','D-1':'001110','A-1':'110010','D+A':'000010','D-A':'010011','A-D':'000111','D&A':'000000','D|A':'010101'};
+const J=['','JGT','JEQ','JGE','JLT','JNE','JLE','JMP'],DS=['','M','D','MD','A','AM','AD','AMD'];
+const JT=['','> 0','= 0','≥ 0','< 0','≠ 0','≤ 0'];
+const bin=n=>(n&65535).toString(2).padStart(16,'0'),s16=n=>(n<<16)>>16;
+const alu=(x,y,b)=>{const[zx,nx,zy,ny,f,no]=[...b].map(Number);if(zx)x=0;if(nx)x=~x;if(zy)y=0;if(ny)y=~y;let o=f?x+y:x&y;if(no)o=~o;return s16(o)};
+function asm(text){
+ const sym={SP:0,LCL:1,ARG:2,THIS:3,THAT:4,SCREEN:16384,KBD:24576};for(let i=0;i<16;i++)sym['R'+i]=i;
+ const lines=[],ops=[],bad=(n,m)=>{throw Error(`第 ${n+1} 行：${m}`)},lab={};
+ text.split('\n').forEach((raw,n)=>{const s=raw.split('//')[0].replace(/\s/g,'');if(!s)return;
+  if(s[0]=='('){const k=s.slice(1,-1);if(s.at(-1)!=')'||!/^[A-Za-z_.$:][\w.$:]*$/.test(k))bad(n,'標籤格式不對');if(Object.hasOwn(lab,k)||Object.hasOwn(sym,k))bad(n,`標籤 ${k} 重複`);lab[k]=ops.length;lines.push({t:s,lab:1})}
+  else{lines.push({t:s,rom:ops.length});ops.push({t:s,n})}});
+ Object.assign(sym,lab);let next=16;const vars={};
+ const code=ops.map(({t,n})=>{
+  if(t[0]=='@'){const k=t.slice(1);let v;if(/^\d+$/.test(k)){v=+k;if(v>32767)bad(n,'數字最大是 32767')}else{if(!/^[A-Za-z_.$:][\w.$:]*$/.test(k))bad(n,`不能寫 ${t}，@ 後面要接非負整數或符號`);if(!Object.hasOwn(sym,k)){sym[k]=next;vars[k]=next++}v=sym[k]}return{t,a:v,k,bits:bin(v)}}
+  const m=t.match(/^(?:([^=;]+)=)?([^=;]+)(?:;(.+))?$/);if(!m)bad(n,`看不懂 ${t}`);
+  const d=DS.indexOf(m[1]||''),j=J.indexOf(m[3]||'');if(d<0)bad(n,`存放位置 ${m[1]} 不合法，可用 M D MD A AM AD AMD`);if(j<0)bad(n,`跳躍 ${m[3]} 不合法`);
+  let c=m[2].replace(/^([AM])([+&|])D$/,'D$2$1');const um=c.includes('M'),key=c.replace('M','A');if(!Object.hasOwn(C,key)||c=='M+A')bad(n,`沒有 ${m[2]} 這種計算`);
+  return{t,d,j,c,um,b:C[key],bits:'111'+(um?1:0)+C[key]+d.toString(2).padStart(3,0)+j.toString(2).padStart(3,0)}});
+ return{lines,code,vars}}
+window.hackAsm=asm;
+const P=[
+{n:'搬一個數',init:{},watch:[17,100],s:`@17     // 17 當數字
+D=A
+@100    // 100 當位址
+M=D
+(END)
+@END
+0;JMP`},
+{n:'迴圈加總',init:{0:3},watch:[0,1],s:`// R1 = 1 + 2 + ... + R0
+@i
+M=1
+@sum
+M=0
+(LOOP)
+@i
+D=M
+@R0
+D=D-M
+@STOP
+D;JGT
+@sum
+D=M
+@i
+D=D+M
+@sum
+M=D
+@i
+M=M+1
+@LOOP
+0;JMP
+(STOP)
+@sum
+D=M
+@R1
+M=D
+(END)
+@END
+0;JMP`},
+{n:'指標',init:{0:300,1:4},watch:[0,1,300,301,302,303],s:`// 從 R0 開始的 R1 格都寫入 -1
+@i
+M=0
+(LOOP)
+@i
+D=M
+@R1
+D=D-M
+@END
+D;JEQ
+@R0
+D=M
+@i
+A=D+M
+M=-1
+@i
+M=M+1
+@LOOP
+0;JMP
+(END)
+@END
+0;JMP`},
+{n:'鍵盤到螢幕',init:{},watch:[16384,24576],s:`// 把按鍵代碼直接寫到螢幕左上角
+(LOOP)
+@KBD
+D=M
+@SCREEN
+M=D
+@LOOP
+0;JMP`}];
+let prog,A,D,PC,R,hist,touched,timer=0,last=0,carry=0,cur=1,done,scrDirty;
+const names={};
+function boot(p){stop();prog={...asm(p.s),...p};for(const k in names)delete names[k];for(let i=0;i<16;i++)names[i]='R'+i;names[16384]='SCREEN';names[24576]='KBD';for(const k in prog.vars)names[prog.vars[k]]=k;
+ $('code').innerHTML=prog.lines.map(l=>l.lab?`<div class="lab"><i></i>${esc(l.t)}</div>`:`<div data-r="${l.rom}"><i>${l.rom}</i>${esc(l.t)}</div>`).join('');
+ $('scr').hidden=!/SCREEN|KBD/.test(p.s);reset()}
+function reset(){stop();A=D=PC=0;R=new Int16Array(24577);for(const k in prog.init)R[k]=prog.init[k];hist=[];touched=[];done=false;$('say').textContent='準備好了。紅色那一條是接下來要執行的指令。';draw()}
+const cell=a=>a<=24576?`RAM[${a}]`:`位址 ${a}（超出記憶體）`;
+function exec(){const i=prog.code[PC];if(!i){done=true;return'已經走到程式最後面。真的電腦不會停，會繼續執行後面殘留的內容，所以結尾要加無窮迴圈。'}
+ const h={A,D,PC,w:-1};let msg;
+ if('a'in i){A=i.a;PC++;msg=`${i.t}：把 ${A} 放進 A。M 現在是 ${cell(A)}${A<=24576?`，內容是 ${R[A]}`:''}。`}
+ else{const wm=i.d&1;if((i.um||wm)&&A>24576){done=true;return`${i.t}：A 是 ${A}，超出記憶體範圍，程式中止。`}
+  const v=alu(D,i.um?R[A]:A,i.b),a=A,to=[];if(wm){h.w=a;h.o=R[a];R[a]=v;to.push(cell(a));touched=[a,...touched.filter(x=>x!=a)].slice(0,12);if(a>=16384)scrDirty=1}if(i.d&2){D=v;to.push('D')}if(i.d&4){A=v&32767;to.push('A')}
+  const ju=i.j&&((i.j&4&&v<0)||(i.j&2&&v==0)||(i.j&1&&v>0));
+  msg=`${i.t}：`+(i.j==7?'':`算出 ${v}`)+(to.length?`，存到 ${to.join('、')}`:'')+(i.j==7?`無條件跳到第 ${a} 條。`:i.j?`，${v} ${ju?'符合':'不符合'}「${JT[i.j]}」，${ju?`跳到第 ${a} 條`:'不跳，往下走'}。`:'。')+(i.d&4?` M 換成 ${cell(A)}。`:'');
+  if(ju){if(i.j==7&&a==PC-1&&prog.code[a]?.a==a&&!$('run').dataset.k){done=true;msg+=' 程式停在結尾的無窮迴圈，執行完畢。'}PC=a}else PC++}
+ hist.push(h);if(hist.length>5000)hist.shift();return msg}
+function draw(){$('rA').textContent=A;$('rD').textContent=D;$('rM').textContent=A<=24576?R[A]:'—';$('rP').textContent=PC;
+ const box=$('code');box.querySelector('.now')?.classList.remove('now');const el=box.querySelector(`[data-r="${PC}"]`);if(el){el.classList.add('now');const y=el.offsetTop;if(y<box.scrollTop+20||y>box.scrollTop+box.clientHeight-50)box.scrollTop=y-box.clientHeight/2}
+ const set=[...new Set([...(prog.watch||[0,1,2]),...Object.values(prog.vars).slice(0,8),...touched,...(A<=24576?[A]:[])])].sort((x,y)=>x-y);
+ $('ram').innerHTML=set.map(a=>`<div class="${a==A?'sel':''}">RAM[${a}]${names[a]?' '+esc(names[a]):''}<b>${R[a]}</b></div>`).join('');
+ $('back').disabled=!hist.length;$('step').disabled=$('run').disabled=done;
+ if(!$('scr').hidden)paint()}
+function paint(){for(const[id,w,h]of[['full',512,256],['zoom',64,32]]){const x=$(id).getContext('2d'),im=x.createImageData(w,h);for(let y=0;y<h;y++)for(let c=0;c<w;c++){const on=R[16384+y*32+(c>>4)]>>(c&15)&1,k=(y*w+c)*4;im.data[k]=im.data[k+1]=im.data[k+2]=on?0:255;im.data[k+3]=255}x.putImageData(im,0,0)}}
+function stop(){cancelAnimationFrame(timer);timer=0;$('run').textContent='執行'}
+function tick(t){const dt=Math.min(t-last,100);last=t;carry+=dt/1000*$('speed').value;let n=Math.floor(carry),m;carry-=n;while(n-->0&&!done)m=exec();if(m)$('say').textContent=m;if(m||scrDirty)draw();scrDirty=0;if(done){stop();return}timer=requestAnimationFrame(tick)}
+$('step').onclick=()=>{stop();$('say').textContent=exec();draw()};
+$('back').onclick=()=>{stop();const h=hist.pop();if(!h)return;({A,D,PC}=h);if(h.w>=0)R[h.w]=h.o;done=false;$('say').textContent='退回一步。';draw()};
+$('run').onclick=()=>{if(timer)return stop();last=performance.now();carry=1;$('run').textContent='暫停';timer=requestAnimationFrame(tick)};
+$('reset').onclick=reset;
+const pick=i=>{cur=i;[...$('progs').children].forEach((b,k)=>b.setAttribute('aria-pressed',k==i));boot(P[i])};
+$('progs').innerHTML=P.map((p,i)=>`<button data-i="${i}">${p.n}</button>`).join('');$('progs').onclick=e=>{if(e.target.dataset.i)pick(+e.target.dataset.i)};
+const kd=v=>{R[24576]=v;draw()},kb=$('key');kb.onpointerdown=e=>{kb.setPointerCapture(e.pointerId);kd(75)};kb.onpointerup=kb.onpointercancel=kb.onblur=()=>kd(0);kb.onkeydown=e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();kd(75)}};kb.onkeyup=()=>kd(0);
+let saved;try{saved=localStorage.getItem('hack-src')}catch{}
+$('src').value=saved||`// 練習：讓 R2 = R0 + R1，再想想怎麼改成乘法\n@R0\nD=M\n@R1\nD=D+M\n@R2\nM=D\n(END)\n@END\n0;JMP\n`;
+$('src').oninput=()=>{try{localStorage.setItem('hack-src',$('src').value)}catch{}};
+$('eb').onclick=()=>{const o=$('edit').hidden=!$('edit').hidden;$('eb').setAttribute('aria-expanded',!o)};
+$('load').onclick=()=>{$('err').textContent='';try{boot({s:$('src').value,init:{0:+$('r0').value,1:+$('r1').value},watch:[0,1,2]});[...$('progs').children].forEach(b=>b.setAttribute('aria-pressed',false));$('sim').scrollIntoView({block:'start'})}catch(e){$('err').textContent=e.message}};
+pick(1);for(let i=0;i<6;i++)$('say').textContent=exec();draw();
+
+$('kl').innerHTML=[['程式可以換','同一套硬體能做不同的事，因為程式也是記憶體裡的位元。'],['兩塊記憶體','ROM 放程式，RAM 放資料，編號各自獨立。'],['三個名字','D 放資料，A 放資料或位址，M 是 A 所指的那格 RAM。'],['兩種指令','A 指令設定 A，C 指令負責計算、儲存和跳躍。'],['操作記憶體要兩步','先用 @ 選位置，再操作 M。'],['跳躍也要兩步','先用 @ 選目的地，再跳。條件永遠和 0 比。'],['沒有 if、while、乘法','全部用加減和跳躍組出來。'],['指標就是改 A','把算好的位址放進 A，M 就換成那一格。'],['螢幕、鍵盤都是記憶體','寫特定位址能畫圖，讀特定位址能知道按了什麼。'],['用無窮迴圈結尾','Hack 沒有停機指令，不加就會繼續往後執行。']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
+$('idi').innerHTML=[['x = 512','@512 D=A @x M=D'],['x = 0','@x M=0'],['x = x + 1','@x M=M+1'],['x = y','@y D=M @x M=D'],['x = x + y','@y D=M @x M=D+M'],['跳到 LOOP','@LOOP 0;JMP'],['x 是 0 就跳到 END','@x D=M @END D;JEQ'],['x < 100 就跳到 NEXT','@x D=M @100 D=D-A @NEXT D;JLT'],['寫入 addr 指向的那格','@addr A=M M=-1'],['正常結束','(END) @END 0;JMP']].map(([a,b])=>`<tr><td>${esc(a)}</td><td>${b.split(' ').map(c=>`<code>${c}</code>`).join(' ')}</td></tr>`).join('');
+
+const comps=Object.keys(C).flatMap(k=>k.includes('A')?[k,k.replace('A','M')]:[k]);
+$('dest').innerHTML=DS.map(d=>`<option value="${d}">${d||'不存'}</option>`).join('');$('comp').innerHTML=comps.map(c=>`<option>${esc(c)}</option>`).join('');$('jump').innerHTML=J.map((j,i)=>`<option value="${j}">${j?j+(i<7?'　'+JT[i]:'　一定跳'):'不跳'}</option>`).join('');
+$('dest').value='D';$('comp').value='D+M';
+function build(){const d=$('dest').value,c=$('comp').value,j=$('jump').value,t=(d?d+'=':'')+c+(j?';'+j:''),b=asm(t).code[0].bits,ji=J.indexOf(j);
+ $('bits').innerHTML=[['C 指令',b.slice(0,3),'--ink'],['A 或 M',b[3],'--m'],['ALU 控制',b.slice(4,10),'--hot'],['存 A D M',b.slice(10,13),'--a'],['跳躍',b.slice(13),'--d']].map(([n,v,k])=>`<span style="color:var(${k})"><small>${n}</small>${v}</span>`).join('');
+ const um=/M/.test(c)||/M/.test(d),act=[d?`算 ${c}，存到 ${d.split('').map(x=>x=='M'?'RAM[A]':x).join('、')}`:`算 ${c}，結果不存`,ji==7?'然後一定跳到第 A 條指令':ji?`結果 ${JT[ji]} 就跳到第 A 條指令`:''].filter(Boolean).join('；');
+ $('mean').innerHTML=`<code>${esc(t)}</code> ${esc(act)}。`+(um&&j?' <span class="warn">不建議：同時用 M 又跳躍，A 既是資料位址又是目的地。</span>':'')+(!d&&!j?' <span class="warn">合法，但不存也不跳，等於沒作用。</span>':'')}
+for(const i of['dest','comp','jump'])$(i).onchange=build;build();
+
+let w=0b0100000000001011;$('px').innerHTML=Array.from({length:16},(_,i)=>`<button data-b="${i}" aria-label="第 ${i} 位元"></button>`).join('');
+const pix=()=>{[...$('px').children].forEach((b,i)=>b.setAttribute('aria-pressed',!!(w>>i&1)));$('pv').textContent=s16(w);$('pb').textContent='二進位 '+bin(w)};
+$('px').onclick=e=>{if(e.target.dataset.b){w^=1<<e.target.dataset.b;pix()}};document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{w=+b.dataset.v&65535;pix()});pix();
+const loc=()=>{const r=+$('rw').value,c=+$('cl').value,q=c>>4;$('rwv').textContent=r;$('clv').textContent=c;$('ad').innerHTML=`16384 + 32 × ${r} + ${q}<br><b>= RAM[${16384+32*r+q}]，第 ${c%16} 位元</b>`;const m=$('map');m.children[0].style.top=r/256*100+'%';Object.assign(m.children[1].style,{top:`calc(${r/256*100}% - 1px)`,left:q/32*100+'%',width:100/32+'%'})};
+$('rw').oninput=$('cl').oninput=loc;loc();
+$('cp').onclick=()=>navigator.clipboard.writeText($('cmd').textContent).then(()=>$('cp').textContent='已複製',()=>$('cp').textContent='請手動選取');
+
+const Q=[['執行 @5 再 D=M，D 會是什麼？',['5','RAM[5] 的內容','第 5 條指令'],1,'D=A 才會得到 5。M 是 A 所指那一格的內容。'],['想讓 D 加 2，哪個寫法合法？',['D=D+2','@2 D=D+M','@2 D=D+A'],2,'常數只能直接寫 0、1、-1。先把 2 放進 A，再加 A；用 M 會加到 RAM[2] 的內容。'],['怎麼判斷 RAM[0] 大於 RAM[1]？',['算 RAM[0] − RAM[1]，再用 JGT','直接用 JGT 比較兩格','用 JNE'],0,'跳躍只能和 0 比，所以先相減。'],['RAM[0] 是 500。執行 @R0、A=M、M=0 之後？',['RAM[0] 變成 0','RAM[500] 變成 0','兩格都變成 0'],1,'A=M 讓 A 變成 500，所以 M 換成 RAM[500]。RAM[0] 仍是 500。'],['標籤 (LOOP) 和變數 @i 分別是哪裡的位址？',['ROM、RAM','RAM、ROM','都是 RAM'],0,'標籤是下一條指令的 ROM 位址，變數是 RAM 位址。'],['螢幕第 3 列最左邊那格的位址是？（從 0 算起）',['16387','16432','16480'],2,'每列用 32 格：16384 + 32 × 3 = 16480。'],['把 1 寫到 RAM[16384]，螢幕會出現什麼？',['左上角一個黑點','左上角 16 個黑點','第 15 欄一個黑點'],0,'1 只有第 0 位元是 1，對應最左邊的像素。16 個全黑要寫 -1。'],['Mult 通過了 Mult.tst，還要檢查什麼？',['不用了','R0、R1 沒被改變，且結尾有無窮迴圈','R2 有沒有先歸零'],1,'這兩項測試都抓不到。R2 沒歸零則會在第 1 組就失敗。']];
+let ok=0,n=0;const sc=()=>$('score').textContent=n?`已答 ${n} 題，第一次就答對 ${ok} 題。`:'選一個答案，馬上看解說。';
+$('qs').innerHTML=Q.map((q,i)=>`<div class="q"><h3>${q[0]}</h3><div class="row">${q[1].map((o,k)=>`<button data-q="${i}" data-k="${k}">${o}</button>`).join('')}</div><p hidden></p></div>`).join('');
+$('qs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=Q[b.dataset.q],box=b.closest('.q'),p=box.querySelector('p');if(!p.hidden)return;n++;const hit=b.dataset.k==q[2];if(hit)ok++;else b.classList.add('no');box.querySelectorAll('button')[q[2]].classList.add('ok');p.textContent=(hit?'答對了。':'再看一次。')+q[3];p.hidden=false;sc()};sc();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+PASS  mult/Mult          End of script - Comparison ended successfully
+PASS  mult/Mult-hold     End of script - Comparison ended successfully
+PASS  fill/FillAutomatic End of script - Comparison ended successfully
+-- Fill 全螢幕補測
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+按鍵代碼  75 -> 應為全黑，不符的格數：0/8192
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+按鍵代碼  32 -> 應為全黑，不符的格數：0/8192
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+按鍵代碼 128 -> 應為全黑，不符的格數：0/8192
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+按鍵代碼 130 -> 應為全黑，不符的格數：0/8192
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+按鍵代碼 152 -> 應為全黑，不符的格數：0/8192
+按鍵代碼   0 -> 應為全白，不符的格數：0/8192
+寫到不該寫的位址： 無
+PASS
