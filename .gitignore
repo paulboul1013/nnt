@@ -2,3 +2,4 @@
 # run_tests.sh 需要 p1_project/downloads/nand2tetris/tools
 p1_project/downloads/
 __pycache__/
+p4_project/index.html
