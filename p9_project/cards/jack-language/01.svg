@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="20" width="180" height="60" rx="10" class="box f-purple"/><text x="98.0" y="59.1" font-size="26" class="mono b" text-anchor="middle">Main.jack</text>
+<text x="98" y="116" font-size="26" class="muted" text-anchor="middle">你寫的</text>
+<line x1="194" y1="50" x2="238" y2="50" class="line " marker-end="url(#arrow)"/>
+<rect x="246" y="20" width="136" height="60" rx="10" class="box f-yellow"/><text x="314.0" y="59.1" font-size="26" class="b" text-anchor="middle">編譯器</text>
+<text x="314" y="116" font-size="26" class="muted" text-anchor="middle">先用官方的</text>
+<line x1="388" y1="50" x2="432" y2="50" class="line " marker-end="url(#arrow)"/>
+<rect x="440" y="20" width="180" height="60" rx="10" class="box f-blue"/><text x="530.0" y="59.1" font-size="26" class="mono b" text-anchor="middle">Main.vm</text>
+<text x="530" y="116" font-size="26" class="muted" text-anchor="middle">一個類別一個</text>
+<line x1="530" y1="132" x2="530" y2="182" class="line " marker-end="url(#arrow)"/>
+<rect x="400" y="190" width="220" height="60" rx="10" class="box f-mint"/><text x="510.0" y="229.1" font-size="26" class="b" text-anchor="middle">VM 模擬器</text>
+<line x1="394" y1="220" x2="342" y2="220" class="line " marker-end="url(#arrow)"/>
+<rect x="104" y="166" width="230" height="108" rx="10" class="box f-white"/><text x="219.0" y="229.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="219" y="212" font-size="26" class="mono b" text-anchor="middle">Hello world!</text>
+<text x="219" y="254" font-size="26" class="muted" text-anchor="middle">畫面</text>
+<line x1="8" y1="304" x2="620" y2="304" class="line thin dash"/>
+<text x="8" y="346" font-size="26" class="b" text-anchor="start">接下來</text>
+<text x="110" y="346" font-size="26" class="" text-anchor="start">p10、p11 自己寫這個編譯器</text>
+<text x="110" y="388" font-size="26" class="" text-anchor="start">p12 用 Jack 自己寫作業系統</text>
+<text x="8" y="430" font-size="26" class="muted" text-anchor="start">所以 p9 是先當使用者，之後才當作者</text>
+</svg>

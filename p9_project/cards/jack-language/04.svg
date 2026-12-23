@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="14" width="330" height="50" rx="10" class="box f-purple"/><text x="173.0" y="48.1" font-size="26" class="mono b" text-anchor="middle">Point.new(1, 2)</text>
+<rect x="8" y="88" width="330" height="74" rx="10" class="box f-mint"/>
+<text x="22" y="120" font-size="26" class="b" text-anchor="start">1 跟 OS 要 2 格</text>
+<text x="50" y="152" font-size="26" class="mono" text-anchor="start">Memory.alloc(2)</text>
+<rect x="8" y="172" width="330" height="74" rx="10" class="box f-yellow"/>
+<text x="22" y="204" font-size="26" class="b" text-anchor="start">2 記住起點</text>
+<text x="50" y="236" font-size="26" class="mono" text-anchor="start">this = 4872</text>
+<rect x="8" y="256" width="330" height="74" rx="10" class="box f-blue"/>
+<text x="22" y="288" font-size="26" class="b" text-anchor="start">3 填入資料</text>
+<text x="50" y="320" font-size="26" class="" text-anchor="start">x = 1，y = 2</text>
+<rect x="8" y="340" width="330" height="74" rx="10" class="box f-yellow"/>
+<text x="22" y="372" font-size="26" class="b" text-anchor="start">4 交出地址</text>
+<text x="50" y="404" font-size="26" class="mono" text-anchor="start">return this</text>
+<text x="520" y="40" font-size="26" class="b" text-anchor="middle">heap</text>
+<rect x="470" y="100" width="96" height="56" rx="0" class="box f-blue"/><text x="518.0" y="137.1" font-size="26" class="mono b" text-anchor="middle">1</text>
+<text x="460" y="137.0" font-size="26" class="mono muted" text-anchor="end">4872</text>
+<rect x="470" y="156" width="96" height="56" rx="0" class="box f-blue"/><text x="518.0" y="193.1" font-size="26" class="mono b" text-anchor="middle">2</text>
+<text x="460" y="193.0" font-size="26" class="mono muted" text-anchor="end">4873</text>
+<rect x="470" y="212" width="96" height="56" rx="0" class="box f-white"/><text x="518.0" y="249.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="460" y="249.0" font-size="26" class="mono muted" text-anchor="end">4874</text>
+<path d="M 344 292 H 364 V 128 H 386" class="line thin" marker-end="url(#arrow)"/>
+<rect x="470" y="344" width="96" height="56" rx="0" class="box f-blue"/><text x="518.0" y="381.1" font-size="26" class="mono b" text-anchor="middle">4872</text>
+<text x="460" y="381" font-size="26" class="mono b" text-anchor="end">p1</text>
+<line x1="344" y1="377" x2="414" y2="377" class="line " marker-end="url(#arrow)"/>
+<text x="518" y="432" font-size="26" class="muted" text-anchor="middle">收到地址</text>
+</svg>

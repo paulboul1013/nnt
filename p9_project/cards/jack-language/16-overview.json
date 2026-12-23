@@ -1,0 +1,67 @@
+{
+  "type": "flow",
+  "section": "Jack 語言",
+  "stage": "總覽",
+  "title": "一個 Jack 小遊戲怎麼做出來？",
+  "highlight": "怎麼做出來",
+  "subtitle": "以官方範例 Square 為例，從想法走到收工",
+  "steps": [
+    {
+      "icon": "🧇",
+      "action": "拆成類別",
+      "result": "共三個類別",
+      "color": "purple"
+    },
+    {
+      "icon": "📝",
+      "action": "寫 .jack",
+      "result": "一類別一檔",
+      "color": "purple"
+    },
+    {
+      "icon": "🔄",
+      "action": "編譯",
+      "result": "得到同名 .vm",
+      "color": "yellow",
+      "note": "有錯 → 回到 2"
+    },
+    {
+      "icon": "🎫",
+      "action": "建立物件",
+      "result": "new 給地址",
+      "color": "blue"
+    },
+    {
+      "icon": "🛎️",
+      "action": "讀鍵盤",
+      "result": "keyPressed",
+      "color": "mint"
+    },
+    {
+      "icon": "🐛",
+      "action": "更新畫面",
+      "result": "擦一條畫一條",
+      "color": "mint"
+    },
+    {
+      "icon": "⏱️",
+      "action": "等一下",
+      "result": "再回到 5",
+      "color": "mint"
+    },
+    {
+      "icon": "🔑",
+      "action": "歸還記憶體",
+      "result": "dispose",
+      "color": "apricot"
+    }
+  ],
+  "body": [
+    "1–3 是你坐在桌前做的事，4–8 是**程式執行時**發生的事。",
+    "5–7 就是遊戲迴圈，一直轉到按下 q 為止；轉得夠快，看起來就像動畫。"
+  ],
+  "example": [
+    "官方 Square 共三個類別，204 行，含註解",
+    "建議第一版只做「會動的方塊」，再慢慢加碰撞、計分和結束畫面"
+  ]
+}

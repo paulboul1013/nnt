@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "Jack 語言",
+  "stage": "機制",
+  "title": "new 背後做了四件事",
+  "highlight": "四件事",
+  "subtitle": "像租置物櫃：找空櫃、放東西、把號碼牌給你",
+  "life": {
+    "emoji": "🗄️🎫",
+    "lines": [
+      "櫃台找到兩格空櫃",
+      "把東西放進去",
+      "號碼牌交給你"
+    ],
+    "lookup": {
+      "title": "你只說一句",
+      "rows": [
+        "「寄放 1 和 2」"
+      ]
+    }
+  },
+  "tech": "04.svg",
+  "body": [
+    "**constructor** 是專門建立物件的子程式，照慣例叫 `new`。",
+    "1 和 2 由編譯器自動加上，你只要寫 3，最後一定要 `return this;`。"
+  ],
+  "example": [
+    "編譯結果：`push constant 2`、`call Memory.alloc 1`…",
+    "2 是因為 Point 有兩個 field；接著 `pop pointer 0` 設定 this"
+  ]
+}

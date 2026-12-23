@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="130" y="32" font-size="26" class="b" text-anchor="middle">你寫的呼叫</text>
+<text x="470" y="32" font-size="26" class="b" text-anchor="middle">看點的前面</text>
+<rect x="8" y="68" width="260" height="56" rx="10" class="box f-purple"/><text x="138.0" y="105.1" font-size="26" class="mono b" text-anchor="middle">Point.new(1,2)</text>
+<line x1="274" y1="96" x2="312" y2="96" class="line " marker-end="url(#arrow)"/>
+<rect x="320" y="56" width="300" height="84" rx="10" class="box f-white"/>
+<text x="336" y="90" font-size="26" class="b" text-anchor="start">類別名</text>
+<text x="336" y="126" font-size="26" class="" text-anchor="start">new 或 function</text>
+<rect x="8" y="172" width="260" height="56" rx="10" class="box f-blue"/><text x="138.0" y="209.1" font-size="26" class="mono b" text-anchor="middle">p1.distance(p3)</text>
+<line x1="274" y1="200" x2="312" y2="200" class="line " marker-end="url(#arrow)"/>
+<rect x="320" y="160" width="300" height="84" rx="10" class="box f-white"/>
+<text x="336" y="194" font-size="26" class="b" text-anchor="start">物件變數</text>
+<text x="336" y="230" font-size="26" class="" text-anchor="start">method，this = p1</text>
+<rect x="8" y="276" width="260" height="56" rx="10" class="box f-mint"/><text x="138.0" y="313.1" font-size="26" class="mono b" text-anchor="middle">draw()</text>
+<line x1="274" y1="304" x2="312" y2="304" class="line " marker-end="url(#arrow)"/>
+<rect x="320" y="264" width="300" height="84" rx="10" class="box f-white"/>
+<text x="336" y="298" font-size="26" class="b" text-anchor="start">沒有點</text>
+<text x="336" y="334" font-size="26" class="" text-anchor="start">method，對象是自己</text>
+<text x="8" y="392" font-size="26" class="mono" text-anchor="start">p1.distance(p3)</text>
+<text x="260" y="392" font-size="26" class="" text-anchor="start">實際上傳了 2 個引數：p1、p3</text>
+<text x="8" y="430" font-size="26" class="muted" text-anchor="start">點前面的物件，被偷偷當成第 0 個引數</text>
+</svg>

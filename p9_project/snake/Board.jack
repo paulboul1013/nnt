@@ -1,0 +1,27 @@
+/** 棋盤：把螢幕切成 32 x 16 格，每格 16 x 16 像素。第 0 列留給分數。
+    格子用一個數字表示：cell = 列 * 32 + 行。 */
+class Board {
+
+   /** 在一格畫圖。每列 16 像素剛好是一個字，所以直接寫螢幕記憶體。
+       edge 是最上和最下那幾列，middle 是中間。 */
+   function void paint(int cell, int edge, int middle) {
+      var int address, i;
+      // 螢幕起點 + 列 * 16 條線 * 每條 32 個字 + 行
+      let address = 16384 + ((cell / 32) * 512) + (cell & 31);
+      let i = 0;
+      while (i < 16) {
+         if ((i = 0) | (i = 15)) { do Memory.poke(address, 0); }
+         else {
+            if ((i < 4) | (i > 11)) { do Memory.poke(address, edge); }
+            else { do Memory.poke(address, middle); }
+         }
+         let address = address + 32;
+         let i = i + 1;
+      }
+      return;
+   }
+
+   function void drawBody(int cell) { do Board.paint(cell, 32766, 32766); return; }
+   function void drawFood(int cell) { do Board.paint(cell, 2016, 8184); return; }
+   function void erase(int cell)    { do Board.paint(cell, 0, 0); return; }
+}

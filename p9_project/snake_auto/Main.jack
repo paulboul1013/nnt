@@ -1,0 +1,17 @@
+/** 全自動貪食蛇：不用按任何鍵，一局結束就自動開始下一局。 */
+class Main {
+   function void main() {
+      var SnakeGame game;
+      var Pilot pilot;
+      var int number, best;
+      do Random.start(2026);
+      let pilot = Pilot.new();
+      while (true) {
+         let number = number + 1;
+         let game = SnakeGame.new(pilot, number, best);
+         let best = Math.max(best, game.run());
+         do game.dispose();
+      }
+      return;
+   }
+}

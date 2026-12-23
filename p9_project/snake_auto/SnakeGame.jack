@@ -1,0 +1,96 @@
+/** 一局全自動貪食蛇。 */
+class SnakeGame {
+   field Snake snake;
+   field Pilot pilot;       // 由 Main 建立，每一局共用，所以這裡不歸還
+   field int food;          // 食物在哪一格
+   field int score;
+
+   constructor SnakeGame new(Pilot p, int number, int best) {
+      do Screen.clearScreen();
+      do Screen.setColor(true);
+      do Screen.drawLine(0, 14, 511, 14);
+      do SnakeGame.say(0, 0, "Score:");
+      do SnakeGame.say(0, 22, "Best:");
+      do Output.moveCursor(0, 28);
+      do Output.printInt(best);
+      do SnakeGame.say(0, 42, "Game:");
+      do Output.moveCursor(0, 48);
+      do Output.printInt(number);
+      let pilot = p;
+      let snake = Snake.new();
+      let score = 0;
+      do showScore();
+      do placeFood();
+      return this;
+   }
+
+   method void dispose() {
+      do snake.dispose();
+      do Memory.deAlloc(this);
+      return;
+   }
+
+   /** 印字後立刻歸還字串，因為每個字串常數都會佔用記憶體。 */
+   function void say(int row, int column, String text) {
+      do Output.moveCursor(row, column);
+      do Output.printString(text);
+      do text.dispose();
+      return;
+   }
+
+   method void showScore() {
+      do Output.moveCursor(0, 7);
+      do Output.printInt(score);
+      return;
+   }
+
+   /** 隨機挑一格放食物；被蛇佔住就往後找第一個空格，快填滿時才不會一直重抽。 */
+   method void placeFood() {
+      let food = 32 + Random.below(480);
+      while (snake.covers(food)) {
+         let food = food + 1;
+         if (food > 511) { let food = 32; }
+      }
+      do Board.drawFood(food);
+      return;
+   }
+
+   method Snake getSnake() { return snake; }
+   method int getScore()   { return score; }
+
+   /** 蛇是否已經填滿整個棋盤。 */
+   method boolean isFull() { return snake.getLength() = 480; }
+
+   /** 走一步。撞到自己就傳回 false。 */
+   method boolean step() {
+      var int cell;
+      let cell = pilot.choose(snake.getHead(), snake.getTail(), food);
+      if (cell = food) {
+         do snake.grow(cell);
+         let score = score + 1;
+         do showScore();
+         if (~isFull()) { do placeFood(); }
+         return true;
+      }
+      // 尾巴先收走，才能走進它剛離開的那一格
+      do snake.shrink();
+      if (snake.covers(cell)) { return false; }
+      do snake.grow(cell);
+      return true;
+   }
+
+   /** 玩完一局，傳回分數。 */
+   method int run() {
+      var boolean alive;
+      let alive = true;
+      while (alive & (~isFull())) {
+         let alive = step();
+         // 蛇越長，繞的路越遠，所以走快一點
+         do Sys.wait(Math.max(4, 30 - (score / 4)));
+      }
+      if (alive) { do SnakeGame.say(0, 57, "FULL!"); }
+      else       { do SnakeGame.say(0, 57, "CRASH"); }
+      do Sys.wait(3000);
+      return score;
+   }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="120" y="32" font-size="26" class="b" text-anchor="middle">類別 Point</text>
+<rect x="8" y="48" width="224" height="214" rx="10" class="box f-purple"/>
+<text x="26" y="90" font-size="26" class="mono b" text-anchor="start">x、y</text>
+<text x="170" y="90" font-size="26" class="muted" text-anchor="start">資料</text>
+<text x="26" y="138" font-size="26" class="mono b" text-anchor="start">new</text>
+<text x="26" y="180" font-size="26" class="mono b" text-anchor="start">plus</text>
+<text x="26" y="222" font-size="26" class="mono b" text-anchor="start">distance</text>
+<text x="170" y="180" font-size="26" class="muted" text-anchor="start">動作</text>
+<text x="120" y="298" font-size="26" class="muted" text-anchor="middle">只寫一次</text>
+<text x="490" y="32" font-size="26" class="b" text-anchor="middle">物件</text>
+<line x1="240" y1="155" x2="336" y2="84" class="line thin" marker-end="url(#arrow)"/>
+<text x="350" y="93" font-size="26" class="mono b" text-anchor="start">p1</text>
+<rect x="400" y="52" width="100" height="60" rx="0" class="box f-blue"/><text x="450.0" y="91.1" font-size="26" class="mono b" text-anchor="middle">x=1</text>
+<rect x="500" y="52" width="100" height="60" rx="0" class="box f-blue"/><text x="550.0" y="91.1" font-size="26" class="mono b" text-anchor="middle">y=2</text>
+<line x1="240" y1="155" x2="336" y2="174" class="line thin" marker-end="url(#arrow)"/>
+<text x="350" y="183" font-size="26" class="mono b" text-anchor="start">p2</text>
+<rect x="400" y="142" width="100" height="60" rx="0" class="box f-apricot"/><text x="450.0" y="181.1" font-size="26" class="mono b" text-anchor="middle">x=3</text>
+<rect x="500" y="142" width="100" height="60" rx="0" class="box f-apricot"/><text x="550.0" y="181.1" font-size="26" class="mono b" text-anchor="middle">y=4</text>
+<line x1="240" y1="155" x2="336" y2="264" class="line thin" marker-end="url(#arrow)"/>
+<text x="350" y="273" font-size="26" class="mono b" text-anchor="start">p3</text>
+<rect x="400" y="232" width="100" height="60" rx="0" class="box f-mint"/><text x="450.0" y="271.1" font-size="26" class="mono b" text-anchor="middle">x=4</text>
+<rect x="500" y="232" width="100" height="60" rx="0" class="box f-mint"/><text x="550.0" y="271.1" font-size="26" class="mono b" text-anchor="middle">y=6</text>
+<text x="490" y="346" font-size="26" class="muted" text-anchor="middle">各有自己的 x 和 y</text>
+<rect x="8" y="336" width="224" height="48" rx="10" class="box f-yellow"/><text x="120.0" y="369.1" font-size="26" class="mono b" text-anchor="middle">pointCount=3</text>
+<text x="8" y="424" font-size="26" class="muted" text-anchor="start">這是 static：全班共用一個，不跟著物件跑</text>
+</svg>

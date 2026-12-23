@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "Jack 語言",
+  "stage": "陷阱",
+  "title": "用完要還：dispose",
+  "highlight": "dispose",
+  "subtitle": "同樣在迴圈裡一直 new，差在有沒有歸還",
+  "life": {
+    "items": [
+      {
+        "emoji": "🗄️",
+        "name": "不還",
+        "color": "apricot",
+        "line": "櫃子一個個被佔滿"
+      },
+      {
+        "emoji": "🔑",
+        "name": "有還",
+        "color": "mint",
+        "line": "空出來給下一位"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "不還",
+      "color": "apricot",
+      "tech": "07a.svg"
+    },
+    {
+      "name": "有還",
+      "color": "mint",
+      "tech": "07b.svg"
+    }
+  ],
+  "body": [
+    "Jack **不會自動回收**記憶體；寫了 constructor，就該一起寫 `dispose`。",
+    "還掉之後變數裡仍是舊地址，但那格已經不歸你管，不能再用。"
+  ],
+  "example": [
+    "dispose 的主體只有兩句：`do Memory.deAlloc(this);`、`return;`",
+    "實測條件：2 個 field 的物件，官方 .vm 版 OS，桌面版模擬器"
+  ]
+}

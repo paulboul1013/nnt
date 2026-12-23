@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="48" width="612" height="300" rx="10" class="box f-cream"/>
+<text x="8" y="32" font-size="26" class="b" text-anchor="start">外圈：一次完整的按鍵</text>
+<rect x="24" y="72" width="250" height="100" rx="10" class="box f-blue"/><text x="149.0" y="131.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="149" y="112" font-size="26" class="b" text-anchor="middle">A 等按下</text>
+<text x="149" y="150" font-size="26" class="" text-anchor="middle">方塊照走</text>
+<rect x="354" y="72" width="250" height="100" rx="10" class="box f-yellow"/><text x="479.0" y="131.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="479" y="112" font-size="26" class="b" text-anchor="middle">處理一次</text>
+<text x="479" y="150" font-size="26" class="" text-anchor="middle">改方向或大小</text>
+<rect x="354" y="226" width="250" height="100" rx="10" class="box f-mint"/><text x="479.0" y="285.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="479" y="266" font-size="26" class="b" text-anchor="middle">B 等放開</text>
+<text x="479" y="304" font-size="26" class="" text-anchor="middle">方塊照走</text>
+<line x1="280" y1="122" x2="346" y2="122" class="line " marker-end="url(#arrow)"/>
+<line x1="479" y1="178" x2="479" y2="218" class="line " marker-end="url(#arrow)"/>
+<path d="M 348 276 H 149 V 180" class="line " marker-end="url(#arrow)"/>
+<text x="170" y="226" font-size="26" class="mono" text-anchor="start">key = 0</text>
+<text x="8" y="390" font-size="26" class="" text-anchor="start">A、B 每轉一次：讀鍵盤 → 走 2 像素 → 等 5 毫秒</text>
+<text x="8" y="430" font-size="26" class="muted" text-anchor="start">按 q 時，等放開後才離開外圈</text>
+</svg>

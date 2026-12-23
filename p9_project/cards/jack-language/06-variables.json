@@ -1,0 +1,54 @@
+{
+  "type": "points",
+  "section": "Jack 語言",
+  "stage": "細節",
+  "title": "四種變數：誰能用、活多久",
+  "highlight": "四種變數",
+  "subtitle": "像公布欄、個人置物櫃、便條紙、別人遞來的紙條",
+  "points": [
+    {
+      "icon": "📌",
+      "heading": "static：全班一份",
+      "color": "yellow",
+      "tech": "06a.svg",
+      "lines": [
+        "所有物件共用，",
+        "程式結束才消失。"
+      ]
+    },
+    {
+      "icon": "🗄️",
+      "heading": "field：一個物件一份",
+      "color": "blue",
+      "tech": "06b.svg",
+      "lines": [
+        "跟著物件，dispose 前都在，",
+        "function 裡不能用。"
+      ]
+    },
+    {
+      "icon": "📝",
+      "heading": "local：臨時便條",
+      "color": "mint",
+      "tech": "06c.svg",
+      "lines": [
+        "用 `var` 宣告，一開始是 0，",
+        "子程式結束就丟掉。"
+      ]
+    },
+    {
+      "icon": "📨",
+      "heading": "parameter：遞進來的",
+      "color": "apricot",
+      "tech": "06d.svg",
+      "lines": [
+        "呼叫的人給初值，",
+        "用起來和 local 一樣。"
+      ]
+    }
+  ],
+  "body": [
+    "前兩種寫在**類別**最上面，整個類別都看得到；後兩種只屬於**一個子程式**。",
+    "遊戲裡，球的位置要跨很多圈記住，用 field；迴圈計數 i 用 local。"
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 142">
+<text x="8" y="36" font-size="26" class="mono b" text-anchor="start">Point.new(1, 2)</text>
+<line x1="172" y1="48" x2="120" y2="80" class="line " marker-end="url(#arrow)"/>
+<line x1="214" y1="48" x2="270" y2="80" class="line " marker-end="url(#arrow)"/>
+<rect x="50" y="86" width="120" height="50" rx="10" class="box f-apricot"/><text x="110.0" y="120.1" font-size="26" class="mono b" text-anchor="middle">ax=1</text>
+<rect x="240" y="86" width="120" height="50" rx="10" class="box f-apricot"/><text x="300.0" y="120.1" font-size="26" class="mono b" text-anchor="middle">ay=2</text>
+</svg>

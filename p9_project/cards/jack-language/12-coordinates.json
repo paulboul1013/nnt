@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "Jack 語言",
+  "stage": "陷阱",
+  "title": "兩套座標，順序相反",
+  "highlight": "順序相反",
+  "subtitle": "畫圖用像素，印字用格子，原點都在左上角",
+  "life": {
+    "items": [
+      {
+        "emoji": "📐",
+        "name": "量尺寸",
+        "color": "blue",
+        "line": "先說左右，再說上下"
+      },
+      {
+        "emoji": "🎭",
+        "name": "找座位",
+        "color": "apricot",
+        "line": "先說第幾排，再說幾號"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "Screen",
+      "color": "blue",
+      "tech": "12a.svg"
+    },
+    {
+      "name": "Output",
+      "color": "apricot",
+      "tech": "12b.svg"
+    }
+  ],
+  "body": [
+    "**Screen** 的 y 往下變大，範圍是 x 0–511、y 0–255。",
+    "**moveCursor** 先給列再給行；一個字佔寬 8、高 11 像素。"
+  ],
+  "example": [
+    "`Screen.drawPixel(100, 50)`、`Output.moveCursor(5, 10)`",
+    "第 5 列、第 10 行的字，大約在像素 x = 80、y = 55"
+  ]
+}

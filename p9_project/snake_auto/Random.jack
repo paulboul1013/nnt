@@ -1,0 +1,18 @@
+/** 簡單的亂數：Jack OS 沒有提供，所以自己算。 */
+class Random {
+   static int seed;
+
+   /** 設定起點。用玩家按鍵前數到的數字，每次才會不同。 */
+   function void start(int s) {
+      let seed = s;
+      return;
+   }
+
+   /** 傳回 0 到 n-1 之間的數。 */
+   function int below(int n) {
+      var int r;
+      let seed = (seed * 25173) + 13849;   // 超過 16 位元會自動繞回來
+      let r = (seed & 32767) / 32;         // 去掉負號，並丟掉規律明顯的低位元
+      return r - ((r / n) * n);
+   }
+}

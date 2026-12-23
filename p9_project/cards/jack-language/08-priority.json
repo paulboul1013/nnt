@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "Jack 語言",
+  "stage": "陷阱",
+  "title": "沒有先乘除後加減",
+  "highlight": "沒有",
+  "subtitle": "同一串數字，有沒有括號，答案就不同",
+  "life": {
+    "items": [
+      {
+        "emoji": "🧾",
+        "name": "照念的順序",
+        "color": "apricot",
+        "line": "念到什麼就按什麼"
+      },
+      {
+        "emoji": "🧮",
+        "name": "先圈起來",
+        "color": "mint",
+        "line": "圈起來的先算好"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "沒括號",
+      "color": "apricot",
+      "tech": "08a.svg"
+    },
+    {
+      "name": "有括號",
+      "color": "mint",
+      "tech": "08b.svg"
+    }
+  ],
+  "body": [
+    "Jack 規格**不保證**運算子的優先順序，這是為了讓編譯器好寫。",
+    "混用兩種以上的運算子時，**一律加括號**，不要靠記憶判斷。"
+  ],
+  "example": [
+    "實測官方編譯器：`5 + 3 * 2` → 16，`5 + (3 * 2)` → 11",
+    "邊界檢查也一樣：`if ((x + size) < 510)`"
+  ]
+}

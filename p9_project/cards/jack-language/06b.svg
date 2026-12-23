@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 142">
+<text x="72" y="34" font-size="26" class="mono b" text-anchor="middle">p1</text>
+<rect x="14" y="50" width="116" height="60" rx="10" class="box f-blue"/><text x="72.0" y="89.1" font-size="26" class="mono b" text-anchor="middle">1, 2</text>
+<text x="218" y="34" font-size="26" class="mono b" text-anchor="middle">p2</text>
+<rect x="160" y="50" width="116" height="60" rx="10" class="box f-apricot"/><text x="218.0" y="89.1" font-size="26" class="mono b" text-anchor="middle">3, 4</text>
+<text x="364" y="34" font-size="26" class="mono b" text-anchor="middle">p3</text>
+<rect x="306" y="50" width="116" height="60" rx="10" class="box f-mint"/><text x="364.0" y="89.1" font-size="26" class="mono b" text-anchor="middle">4, 6</text>
+</svg>

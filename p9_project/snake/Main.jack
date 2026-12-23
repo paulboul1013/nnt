@@ -1,0 +1,16 @@
+/** 貪食蛇的入口：一局結束後，可以再玩一局。 */
+class Main {
+   function void main() {
+      var SnakeGame game;
+      var boolean again;
+      let again = true;
+      do Random.start(SnakeGame.title());
+      while (again) {
+         let game = SnakeGame.new();
+         let again = game.run();
+         do game.dispose();
+      }
+      do Screen.clearScreen();
+      return;
+   }
+}

@@ -1,0 +1,147 @@
+/** 一局貪食蛇：讀鍵盤、移動、判斷吃到和撞到、計分。 */
+class SnakeGame {
+   field Snake snake;
+   field int food;          // 食物在哪一格
+   field int direction;     // 上一步走的方向：1 上、2 下、3 左、4 右
+   field int next;          // 玩家要求的方向，下一步生效
+   field int score;
+   field boolean quit;
+
+   constructor SnakeGame new() {
+      do Screen.clearScreen();
+      do Screen.setColor(true);
+      do Screen.drawLine(0, 14, 511, 14);
+      do SnakeGame.say(0, 0, "Score:");
+      let snake = Snake.new();
+      let direction = 4;
+      let next = 4;
+      let score = 0;
+      let quit = false;
+      do showScore();
+      do placeFood();
+      return this;
+   }
+
+   method void dispose() {
+      do snake.dispose();
+      do Memory.deAlloc(this);
+      return;
+   }
+
+   /** 開始畫面。傳回等待期間數到的數字，拿來當亂數起點。 */
+   function int title() {
+      var int count;
+      do SnakeGame.say(8, 29, "SNAKE");
+      do SnakeGame.say(11, 17, "Arrow keys: move    Q: quit");
+      do SnakeGame.say(13, 20, "Press any key to start");
+      while (Keyboard.keyPressed() = 0) { let count = count + 1; }
+      while (~(Keyboard.keyPressed() = 0)) { let count = count + 1; }
+      return count;
+   }
+
+   /** 印字後立刻歸還字串，因為每個字串常數都會佔用記憶體。 */
+   function void say(int row, int column, String text) {
+      do Output.moveCursor(row, column);
+      do Output.printString(text);
+      do text.dispose();
+      return;
+   }
+
+   method void showScore() {
+      do Output.moveCursor(0, 7);
+      do Output.printInt(score);
+      return;
+   }
+
+   /** 把食物放到沒有被蛇佔住的格子。第 0 列不能放。 */
+   method void placeFood() {
+      let food = ((Random.below(15) + 1) * 32) + Random.below(32);
+      while (snake.covers(food)) {
+         let food = ((Random.below(15) + 1) * 32) + Random.below(32);
+      }
+      do Board.drawFood(food);
+      return;
+   }
+
+   method int getFood()    { return food; }
+   method int getScore()   { return score; }
+   method Snake getSnake() { return snake; }
+
+   /** 要求轉向。不能直接回頭，否則會咬到自己的脖子。 */
+   method void turn(int d) {
+      if ((d = 1) & (~(direction = 2))) { let next = 1; }
+      if ((d = 2) & (~(direction = 1))) { let next = 2; }
+      if ((d = 3) & (~(direction = 4))) { let next = 3; }
+      if ((d = 4) & (~(direction = 3))) { let next = 4; }
+      return;
+   }
+
+   /** 走一步。撞到牆或自己就傳回 false。 */
+   method boolean step() {
+      var int cell, row, column;
+      let direction = next;
+      let cell = snake.getHead();
+      let row = cell / 32;
+      let column = cell & 31;
+      if (direction = 1) { let row = row - 1; }
+      if (direction = 2) { let row = row + 1; }
+      if (direction = 3) { let column = column - 1; }
+      if (direction = 4) { let column = column + 1; }
+      if ((row < 1) | (row > 15) | (column < 0) | (column > 31)) { return false; }
+
+      let cell = (row * 32) + column;
+      if (cell = food) {
+         do snake.grow(cell);
+         let score = score + 1;
+         do showScore();
+         if (snake.getLength() < 480) { do placeFood(); }
+         else { let food = -1; }       // 填滿整個棋盤了
+         return true;
+      }
+      // 尾巴先收走，才能走進它剛離開的那一格
+      do snake.shrink();
+      if (snake.covers(cell)) { return false; }
+      do snake.grow(cell);
+      return true;
+   }
+
+   /** 讀一次鍵盤。 */
+   method void readKey() {
+      var int key;
+      let key = Keyboard.keyPressed();
+      if (key = 131) { do turn(1); }
+      if (key = 133) { do turn(2); }
+      if (key = 130) { do turn(3); }
+      if (key = 132) { do turn(4); }
+      if ((key = 81) | (key = 113)) { let quit = true; }
+      return;
+   }
+
+   /** 玩一局。想再玩就傳回 true。 */
+   method boolean run() {
+      var int i, polls, key;
+      var boolean alive;
+      let alive = true;
+      while (alive & (~quit)) {
+         // 分很多小段等待，中間一直讀鍵盤，才不會漏掉按鍵
+         let polls = Math.max(5, 12 - (score / 5));
+         let i = 0;
+         while (i < polls) {
+            do readKey();
+            do Sys.wait(10);
+            let i = i + 1;
+         }
+         if (~quit) { let alive = step(); }
+      }
+      if (quit) { return false; }
+
+      do SnakeGame.say(10, 27, "GAME OVER");
+      do SnakeGame.say(12, 17, "Enter: play again   Q: quit");
+      while (true) {
+         let key = Keyboard.keyPressed();
+         if (key = 128) { return true; }
+         if ((key = 81) | (key = 113)) { return false; }
+      }
+      return false;
+   }
+}

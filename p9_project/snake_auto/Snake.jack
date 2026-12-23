@@ -1,0 +1,56 @@
+/** 蛇：用環狀陣列記住每一節在哪一格。 */
+class Snake {
+   field Array cells;       // 每一節的格子，頭尾相接重複使用
+   field Array used;        // used[格子] = true 表示被蛇佔住
+   field int head, tail;    // 頭和尾在 cells 裡的位置
+   field int length;
+
+   /** 建立三節長、朝右的蛇。 */
+   constructor Snake new() {
+      var int i;
+      let cells = Array.new(512);
+      let used = Array.new(512);
+      let i = 0;
+      while (i < 512) { let used[i] = false; let i = i + 1; }
+      let head = 511;
+      let tail = 0;
+      let length = 0;
+      do grow((8 * 32) + 8);
+      do grow((8 * 32) + 9);
+      do grow((8 * 32) + 10);
+      return this;
+   }
+
+   method void dispose() {
+      do cells.dispose();
+      do used.dispose();
+      do Memory.deAlloc(this);
+      return;
+   }
+
+   method int getLength() { return length; }
+   method int getHead()   { return cells[head]; }
+   method int getTail()   { return cells[tail]; }
+   method boolean covers(int cell) { return used[cell]; }
+
+   /** 頭往前伸一格。 */
+   method void grow(int cell) {
+      let head = (head + 1) & 511;     // 走到 511 之後回到 0
+      let cells[head] = cell;
+      let used[cell] = true;
+      let length = length + 1;
+      do Board.drawBody(cell);
+      return;
+   }
+
+   /** 尾巴收一格。 */
+   method void shrink() {
+      var int cell;
+      let cell = cells[tail];
+      let used[cell] = false;
+      let tail = (tail + 1) & 511;
+      let length = length - 1;
+      do Board.erase(cell);
+      return;
+   }
+}

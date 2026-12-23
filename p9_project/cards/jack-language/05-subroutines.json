@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "Jack 語言",
+  "stage": "機制",
+  "title": "三種子程式，看點的前面",
+  "highlight": "點的前面",
+  "subtitle": "像打電話：打給總機，還是打給某一位同事？",
+  "life": {
+    "emoji": "☎️🏢",
+    "lines": [
+      "打總機：問公司的事",
+      "打分機：找某個人",
+      "自言自語：找自己"
+    ],
+    "lookup": {
+      "title": "先看找誰",
+      "rows": [
+        "再看要做什麼"
+      ]
+    }
+  },
+  "tech": "05.svg",
+  "body": [
+    "**constructor** 建立物件，**method** 對某個物件做事，**function** 不需要物件。",
+    "所以 function 裡沒有 this，也碰不到 field；`main` 就是一個 function。"
+  ],
+  "example": [
+    "`p1.distance(p3)`：點 (1,2) 到 (4,6)，實測得到 5",
+    "同類別的 function 也要寫全名，例如 `Fraction.gcd(4, 6)`"
+  ]
+}

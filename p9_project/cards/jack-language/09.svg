@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start">看起來是一串</text>
+<text x="8" y="92" font-size="26" class="mono b" text-anchor="start">v</text>
+<line x1="30" y1="83" x2="64" y2="83" class="line " marker-end="url(#arrow)"/>
+<rect x="72" y="56" width="56" height="54" rx="0" class="box f-blue"/><text x="100.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">2</text>
+<rect x="128" y="56" width="84" height="54" rx="0" class="box f-white"/><text x="170.0" y="92.1" font-size="26" class="mono" text-anchor="middle">●</text>
+<line x1="216" y1="83" x2="246" y2="83" class="line " marker-end="url(#arrow)"/>
+<rect x="252" y="56" width="56" height="54" rx="0" class="box f-apricot"/><text x="280.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<rect x="308" y="56" width="84" height="54" rx="0" class="box f-white"/><text x="350.0" y="92.1" font-size="26" class="mono" text-anchor="middle">●</text>
+<line x1="396" y1="83" x2="426" y2="83" class="line " marker-end="url(#arrow)"/>
+<rect x="432" y="56" width="56" height="54" rx="0" class="box f-mint"/><text x="460.0" y="92.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<rect x="488" y="56" width="84" height="54" rx="0" class="box f-white"/><text x="530.0" y="92.1" font-size="26" class="mono" text-anchor="middle">null</text>
+<line x1="8" y1="138" x2="620" y2="138" class="line thin dash"/>
+<text x="8" y="178" font-size="26" class="b" text-anchor="start">RAM 裡其實是地址</text>
+<text x="360" y="178" font-size="26" class="mono b" text-anchor="start">v = 4880</text>
+<text x="127" y="226" font-size="26" class="mono muted" text-anchor="middle">4880</text>
+<rect x="72" y="238" width="110" height="50" rx="0" class="box f-blue"/><text x="127.0" y="272.1" font-size="26" class="mono b" text-anchor="middle">2</text>
+<rect x="72" y="288" width="110" height="50" rx="0" class="box f-blue"/><text x="127.0" y="322.1" font-size="26" class="mono b" text-anchor="middle">4876</text>
+<path d="M 188 313 H 226 V 263 H 260" class="line " marker-end="url(#arrow)"/>
+<text x="323" y="226" font-size="26" class="mono muted" text-anchor="middle">4876</text>
+<rect x="268" y="238" width="110" height="50" rx="0" class="box f-apricot"/><text x="323.0" y="272.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<rect x="268" y="288" width="110" height="50" rx="0" class="box f-apricot"/><text x="323.0" y="322.1" font-size="26" class="mono b" text-anchor="middle">4872</text>
+<path d="M 384 313 H 422 V 263 H 456" class="line " marker-end="url(#arrow)"/>
+<text x="519" y="226" font-size="26" class="mono muted" text-anchor="middle">4872</text>
+<rect x="464" y="238" width="110" height="50" rx="0" class="box f-mint"/><text x="519.0" y="272.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<rect x="464" y="288" width="110" height="50" rx="0" class="box f-mint"/><text x="519.0" y="322.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="6" y="272" font-size="26" class="" text-anchor="start">data</text>
+<text x="6" y="322" font-size="26" class="" text-anchor="start">next</text>
+<text x="8" y="384" font-size="26" class="" text-anchor="start">next 存下一個物件的起點</text>
+<text x="8" y="424" font-size="26" class="muted" text-anchor="start">null 就是 0，代表到底了</text>
+</svg>

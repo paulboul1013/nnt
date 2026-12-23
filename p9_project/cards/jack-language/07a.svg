@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<text x="8" y="30" font-size="26" class="b" text-anchor="start">每圈多佔 4 格</text>
+<rect x="8" y="44" width="68" height="50" rx="10" class="box f-apricot"/><text x="42.0" y="78.1" font-size="26" class="" text-anchor="middle">佔</text>
+<rect x="86" y="44" width="68" height="50" rx="10" class="box f-apricot"/><text x="120.0" y="78.1" font-size="26" class="" text-anchor="middle">佔</text>
+<rect x="164" y="44" width="68" height="50" rx="10" class="box f-apricot"/><text x="198.0" y="78.1" font-size="26" class="" text-anchor="middle">佔</text>
+<rect x="242" y="44" width="68" height="50" rx="10" class="box f-apricot"/><text x="276.0" y="78.1" font-size="26" class="" text-anchor="middle">佔</text>
+<rect x="324" y="44" width="110" height="50" rx="10" class="box f-yellow"/><text x="379.0" y="78.1" font-size="26" class="b" text-anchor="middle">滿了</text>
+<text x="8" y="134" font-size="26" class="muted" text-anchor="start">建立約 2,800 個就當掉</text>
+</svg>

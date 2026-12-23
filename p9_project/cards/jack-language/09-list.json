@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "Jack 語言",
+  "stage": "細節",
+  "title": "串列：物件指著物件",
+  "highlight": "指著",
+  "subtitle": "像尋寶紙條，每張寫一個數字和下一張在哪",
+  "life": {
+    "emoji": "🗺️📜",
+    "lines": [
+      "第一張：2，去 A 櫃",
+      "第二張：3，去 B 櫃",
+      "第三張：5，沒有了"
+    ],
+    "lookup": {
+      "title": "你手上",
+      "rows": [
+        "只有第一張在哪"
+      ]
+    }
+  },
+  "tech": "09.svg",
+  "body": [
+    "**串列**是 null，或「一個值，後面再接一個串列」。",
+    "不必先決定長度：要加一個值，就多建一個物件接在最前面。"
+  ],
+  "example": [
+    "`let v = List.new(5, null);` 先蓋最後一個",
+    "`let v = List.new(2, List.new(3, v));` 再往前接 3 和 2"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "Jack 語言",
+  "stage": "直覺",
+  "title": "Jack：給人讀的程式語言",
+  "highlight": "Jack",
+  "subtitle": "像寫一張食譜，再交給翻譯換成廚房的操作單",
+  "life": {
+    "emoji": "📝👩‍🍳",
+    "lines": [
+      "你寫：「煮三碗麵」",
+      "翻譯拆成小動作",
+      "廚房照單一步步做"
+    ],
+    "lookup": {
+      "title": "寫食譜的人",
+      "rows": [
+        "不用管鍋子在哪"
+      ]
+    }
+  },
+  "tech": "01.svg",
+  "body": [
+    "**Jack** 是長得像 Java 的簡單語言，編譯器把它翻成 p7、p8 的 VM 指令。",
+    "p9 要用它寫一個小遊戲，先熟悉語言，之後才寫得出它的編譯器。"
+  ],
+  "example": [
+    "`do Output.printString(\"Hello world!\");` 一行就能印字",
+    "整個程式從 `Main` 類別的 `main` 函式開始執行"
+  ]
+}

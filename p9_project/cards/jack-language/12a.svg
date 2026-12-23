@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 154">
+<rect x="8" y="8" width="200" height="104" rx="0" class="box f-white"/>
+<line x1="78" y1="10" x2="78" y2="52" class="line thin dash"/>
+<line x1="10" y1="52" x2="78" y2="52" class="line thin dash"/>
+<circle cx="78" cy="52" r="8" class="box f-blue"/>
+<text x="8" y="142" font-size="24" class="muted sm" text-anchor="start">512 × 256 像素</text>
+<text x="228" y="40" font-size="26" class="mono b" text-anchor="start">(x, y)</text>
+<text x="228" y="80" font-size="26" class="" text-anchor="start">先往右 100</text>
+<text x="228" y="120" font-size="26" class="" text-anchor="start">再往下 50</text>
+</svg>

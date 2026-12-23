@@ -1,0 +1,69 @@
+/** 自動駕駛：決定蛇的下一步。
+
+    先準備一條走遍全部 480 格、最後回到起點的環狀路線：
+      第 1 列是回程，由右往左；其餘各行一行往下、一行往上，像蛇行。
+    order[格子] 是那一格在路線上的編號，0 到 479。
+
+    只要蛇身一直保持「從尾到頭，編號依序往前」，頭的前方到尾巴之間就一定是空的，
+    所以可以往前跳號抄近路，只要不超過尾巴，就不會撞到自己。 */
+class Pilot {
+   field Array order;
+
+   constructor Pilot new() {
+      var int row, column, cell;
+      let order = Array.new(512);
+      let row = 1;
+      while (row < 16) {
+         let column = 0;
+         while (column < 32) {
+            let cell = (row * 32) + column;
+            if (row = 1) { let order[cell] = 448 + (31 - column); }
+            else {
+               if ((column & 1) = 0) { let order[cell] = (column * 14) + (row - 2); }  // 偶數行往下
+               else { let order[cell] = (column * 14) + (15 - row); }                  // 奇數行往上
+            }
+            let column = column + 1;
+         }
+         let row = row + 1;
+      }
+      return this;
+   }
+
+   method void dispose() {
+      do order.dispose();
+      do Memory.deAlloc(this);
+      return;
+   }
+
+   /** 沿著路線，從 a 往前走到 b 要幾步。 */
+   method int ahead(int a, int b) {
+      var int d;
+      let d = order[b] - order[a];
+      if (d < 0) { let d = d + 480; }
+      return d;
+   }
+
+   /** 傳回下一步要走的格子：四個鄰居中，安全又往前最多的那格。 */
+   method int choose(int head, int tail, int food) {
+      var int column, limit, best, bestAhead, cell, i, d;
+      let limit = Math.min(ahead(head, food), ahead(head, tail) - 1);   // 不超過食物，也不碰到尾巴
+      let column = head & 31;
+      let i = 0;
+      while (i < 4) {
+         let cell = 0;                                       // 0 代表這個方向出界
+         if ((i = 0) & (head > 63))     { let cell = head - 32; }
+         if ((i = 1) & (head < 480))    { let cell = head + 32; }
+         if ((i = 2) & (column > 0))    { let cell = head - 1; }
+         if ((i = 3) & (column < 31))   { let cell = head + 1; }
+         if (cell > 0) {
+            let d = ahead(head, cell);
+            // 往前 1 號一定安全：不是空格，就是正要離開的尾巴
+            if ((d = 1) | (~(d > limit))) {
+               if (d > bestAhead) { let best = cell; let bestAhead = d; }
+            }
+         }
+         let i = i + 1;
+      }
+      return best;
+   }
+}

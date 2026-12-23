@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start">往右走 2 像素（只畫出上面幾列）</text>
+<text x="8" y="96" font-size="26" class="b" text-anchor="start">之前</text>
+<rect x="74" y="60" width="434" height="60" rx="0" class="box f-blue"/>
+<text x="291" y="99" font-size="26" class="" text-anchor="middle">x = 0 到 30</text>
+<text x="8" y="206" font-size="26" class="b" text-anchor="start">動作</text>
+<rect x="74" y="170" width="28" height="60" rx="0" class="box f-white"/>
+<rect x="102" y="170" width="406" height="60" rx="0" class="box f-cream"/>
+<rect x="508" y="170" width="28" height="60" rx="0" class="box f-ink"/>
+<text x="304" y="209" font-size="26" class="" text-anchor="middle">中間 29 行不碰</text>
+<text x="74" y="266" font-size="26" class="" text-anchor="start">擦 0–1</text>
+<text x="536" y="266" font-size="26" class="" text-anchor="end">畫 31–32</text>
+<text x="8" y="336" font-size="26" class="b" text-anchor="start">之後</text>
+<rect x="102" y="300" width="434" height="60" rx="0" class="box f-blue"/>
+<text x="319" y="339" font-size="26" class="" text-anchor="middle">x = 2 到 32</text>
+<text x="8" y="410" font-size="26" class="muted" text-anchor="start">這一步改了 124 像素；整塊擦掉重畫要 1,922</text>
+</svg>
