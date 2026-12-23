@@ -1,0 +1,30 @@
+{
+  "type": "concept",
+  "section": "語法分析",
+  "stage": "實戰",
+  "title": "同一句話，兩份輸出",
+  "highlight": "兩份輸出",
+  "subtitle": "先交一排單字卡，再交一張句子結構圖",
+  "life": {
+    "emoji": "🗂️🪆",
+    "lines": [
+      "單字卡：排成一排",
+      "結構圖：盒中有盒"
+    ],
+    "lookup": {
+      "title": "字一樣多",
+      "rows": [
+        "只是多了盒子"
+      ]
+    }
+  },
+  "tech": "10.svg",
+  "body": [
+    "Tokenizer 的 `T.xml` 是**平的**；parser 的 `.xml` 多了一層層的規則標籤。",
+    "token 的內容和順序都一樣，差別只在有沒有標出「誰包著誰」。"
+  ],
+  "example": [
+    "原始碼：`let count = count + 1;`，兩份都有 7 個 token",
+    "先把 `T.xml` 做對，後面出錯時就知道問題出在 parser"
+  ]
+}

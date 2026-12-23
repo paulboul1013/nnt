@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "語法分析",
+  "stage": "直覺",
+  "title": "Token：切到不能再切的字",
+  "highlight": "Token",
+  "subtitle": "像讀中文時，先在心裡把字詞斷開",
+  "life": {
+    "emoji": "✂️📜",
+    "lines": [
+      "「我明天去學校」",
+      "切成四塊：",
+      "我／明天／去／學校"
+    ],
+    "lookup": {
+      "title": "空白和眉批",
+      "rows": [
+        "不算字，丟掉"
+      ]
+    }
+  },
+  "tech": "02.svg",
+  "body": [
+    "**Tokenizer** 把一長串字元切成 token，一次交出一個，並說明它是哪一類。",
+    "後面的步驟只跟 token 打交道，再也不用煩惱空白、換行和註解。"
+  ],
+  "example": [
+    "`count` 是一個 token，不是五個字母",
+    "`count+1` 沒有空白，也要切成三個：`count`、`+`、`1`"
+  ]
+}

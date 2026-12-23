@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "語法分析",
+  "stage": "陷阱",
+  "title": "文法裡沒有先乘除後加減",
+  "highlight": "沒有",
+  "subtitle": "同一串數字，有沒有括號，解析樹的形狀就不同",
+  "life": {
+    "items": [
+      {
+        "emoji": "📏",
+        "name": "沒括號",
+        "color": "apricot",
+        "line": "排成一排，不分大小"
+      },
+      {
+        "emoji": "🎁",
+        "name": "有括號",
+        "color": "mint",
+        "line": "先包成一包再排"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "沒括號",
+      "color": "apricot",
+      "tech": "13a.svg"
+    },
+    {
+      "name": "有括號",
+      "color": "mint",
+      "tech": "13b.svg"
+    }
+  ],
+  "body": [
+    "`expression` 的規則只說「一個 term，後面可接很多組**運算子＋term**」。",
+    "所以寫 p10 時不必處理優先順序，照順序讀、照順序印就好。"
+  ],
+  "example": [
+    "規則：`term (op term)*`，用一個迴圈就能寫完",
+    "官方測試檔沒有一層裡連用兩個運算子的例子，要自己補測"
+  ]
+}

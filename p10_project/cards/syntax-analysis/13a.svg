@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<text x="8" y="30" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">1 + 2 * 3</text>
+<rect x="8" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="34.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">1</text>
+<text x="78" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+</text>
+<rect x="96" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="122.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">2</text>
+<text x="166" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">*</text>
+<rect x="184" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="210.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">3</text>
+<text x="8" y="136" font-size="26" class="muted" text-anchor="start" xml:space="preserve">三個 term 平平排開，看不出誰該先算</text>
+</svg>

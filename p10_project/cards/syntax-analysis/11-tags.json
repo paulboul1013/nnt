@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "語法分析",
+  "stage": "陷阱",
+  "title": "不是每條規則都有標籤",
+  "highlight": "標籤",
+  "subtitle": "同樣是文法規則，有的要印外框，有的不印",
+  "life": {
+    "items": [
+      {
+        "emoji": "📁",
+        "name": "有標籤",
+        "color": "mint",
+        "line": "資料夾：要貼名稱"
+      },
+      {
+        "emoji": "🏷️",
+        "name": "沒標籤",
+        "color": "apricot",
+        "line": "只是口頭的叫法"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "有標籤",
+      "color": "mint",
+      "tech": "11a.svg"
+    },
+    {
+      "name": "沒標籤",
+      "color": "apricot",
+      "tech": "11b.svg"
+    }
+  ],
+  "body": [
+    "簡單的判斷：**有自己的 compile 方法，就有標籤**，剛好 15 對 15。",
+    "多印或少印一個標籤，比對就會失敗；拿不準時直接翻官方的 `.xml`。"
+  ],
+  "example": [
+    "`do game.run();` 不會出現 `<subroutineCall>`",
+    "`compileSubroutine` 印的標籤是 `<subroutineDec>`，名字不同"
+  ]
+}

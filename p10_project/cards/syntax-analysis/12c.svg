@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 142">
+<text x="100" y="36" font-size="26" class="" text-anchor="middle" xml:space="preserve">原始碼</text>
+<text x="337" y="36" font-size="22" class="mono sm" text-anchor="middle" xml:space="preserve">stringConstant</text>
+<rect x="20" y="56" width="160" height="66" rx="10" class="box f-white"/><text x="100.0" y="98.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&quot;yes &quot;</text>
+<line x1="190" y1="89" x2="250" y2="89" class="line " marker-end="url(#arrow)"/>
+<rect x="262" y="56" width="150" height="66" rx="10" class="box f-white"/><text x="337.0" y="98.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">yes␣</text>
+</svg>

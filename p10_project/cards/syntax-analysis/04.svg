@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start" xml:space="preserve">規則 letStatement</text>
+<rect x="16" y="48" width="104" height="52" rx="10" class="box f-cream"/><text x="68.0" y="83.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">&#x27;let&#x27;</text>
+<line x1="68.0" y1="104" x2="68.0" y2="146" class="line thin" marker-end="url(#arrow)"/>
+<rect x="16" y="154" width="104" height="52" rx="10" class="box f-purple"/><text x="68.0" y="189.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let</text>
+<rect x="16" y="266" width="104" height="52" rx="10" class="box f-purple"/><text x="68.0" y="301.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let</text>
+<rect x="130" y="48" width="134" height="52" rx="10" class="box f-cream"/><text x="197.0" y="83.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">varName</text>
+<line x1="197.0" y1="104" x2="197.0" y2="146" class="line thin" marker-end="url(#arrow)"/>
+<rect x="130" y="154" width="134" height="52" rx="10" class="box f-blue"/><text x="197.0" y="189.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="130" y="266" width="134" height="52" rx="10" class="box f-yellow"/><text x="197.0" y="301.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="274" y="48" width="70" height="52" rx="10" class="box f-cream"/><text x="309.0" y="83.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">&#x27;=&#x27;</text>
+<line x1="309.0" y1="104" x2="309.0" y2="146" class="line thin" marker-end="url(#arrow)"/>
+<rect x="274" y="154" width="70" height="52" rx="10" class="box f-white"/><text x="309.0" y="189.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">=</text>
+<rect x="274" y="266" width="70" height="52" rx="10" class="box f-white"/><text x="309.0" y="301.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">=</text>
+<rect x="354" y="48" width="184" height="52" rx="10" class="box f-cream"/><text x="446.0" y="83.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">expression</text>
+<line x1="446.0" y1="104" x2="446.0" y2="146" class="line thin" marker-end="url(#arrow)"/>
+<rect x="354" y="154" width="184" height="52" rx="10" class="box f-cream"/><text x="446.0" y="189.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count + 1</text>
+<rect x="354" y="266" width="184" height="52" rx="10" class="box f-blue"/><text x="446.0" y="301.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="548" y="48" width="70" height="52" rx="10" class="box f-cream"/><text x="583.0" y="83.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">&#x27;;&#x27;</text>
+<line x1="583.0" y1="104" x2="583.0" y2="146" class="line thin" marker-end="url(#arrow)"/>
+<rect x="548" y="154" width="70" height="52" rx="10" class="box f-white"/><text x="583.0" y="189.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">;</text>
+<rect x="548" y="266" width="70" height="52" rx="10" class="box f-white"/><text x="583.0" y="301.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">;</text>
+<text x="16" y="240" font-size="26" class="b" text-anchor="start" xml:space="preserve">✓ 每格都對得上</text>
+<text x="16" y="354" font-size="26" class="b" text-anchor="start" xml:space="preserve">✗ 5 是數字，不是名字</text>
+<line x1="8" y1="376" x2="620" y2="376" class="line thin dash"/>
+<text x="16" y="422" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">x*</text>
+<text x="56" y="422" font-size="26" class="muted" text-anchor="start" xml:space="preserve">可重複</text>
+<text x="178" y="422" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">x?</text>
+<text x="218" y="422" font-size="26" class="muted" text-anchor="start" xml:space="preserve">可省略</text>
+<text x="340" y="422" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">x | y</text>
+<text x="428" y="422" font-size="26" class="muted" text-anchor="start" xml:space="preserve">二選一</text>
+</svg>

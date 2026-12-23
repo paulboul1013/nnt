@@ -1,0 +1,68 @@
+{
+  "type": "flow",
+  "section": "語法分析",
+  "stage": "總覽",
+  "title": "語法分析器要怎麼一步步做？",
+  "highlight": "一步步做",
+  "subtitle": "先切字，再看結構，最後補上最難的運算式",
+  "steps": [
+    {
+      "icon": "✂️",
+      "action": "寫 tokenizer",
+      "result": "切出五種 token",
+      "color": "yellow"
+    },
+    {
+      "icon": "🔍",
+      "action": "比對 T.xml",
+      "result": "全部都測",
+      "color": "yellow",
+      "note": "不合 → 回 1"
+    },
+    {
+      "icon": "📋",
+      "action": "寫句子結構",
+      "result": "先不管運算式",
+      "color": "blue"
+    },
+    {
+      "icon": "🔍",
+      "action": "測簡化版",
+      "result": "Expressionless",
+      "color": "blue",
+      "note": "不合 → 回 3"
+    },
+    {
+      "icon": "🧮",
+      "action": "加上運算式",
+      "result": "term 多看一個",
+      "color": "mint"
+    },
+    {
+      "icon": "🗄️",
+      "action": "加上陣列",
+      "result": "多看有沒有 [",
+      "color": "mint"
+    },
+    {
+      "icon": "🔍",
+      "action": "測完整版",
+      "result": "Square",
+      "color": "apricot",
+      "note": "不合 → 回 5"
+    },
+    {
+      "icon": "🏁",
+      "action": "測陣列版",
+      "result": "ArrayTest",
+      "color": "apricot"
+    }
+  ],
+  "body": [
+    "每加一種能力，就馬上跟**官方答案**比對，壞了就知道是剛加的那段。",
+    "簡化版的運算式全換成單一變數，程式沒意義，但很適合先練結構。"
+  ],
+  "example": [
+    "`Square/Main.jack` 也用到陣列，所以第 6 步要在測 Square 之前"
+  ]
+}

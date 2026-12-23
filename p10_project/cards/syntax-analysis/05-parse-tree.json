@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "語法分析",
+  "stage": "機制",
+  "title": "解析樹：畫出誰包著誰",
+  "highlight": "解析樹",
+  "subtitle": "像國文課的句子結構圖，一層拆成一層",
+  "life": {
+    "emoji": "🌳🔎",
+    "lines": [
+      "整句拆成",
+      "主詞＋述語",
+      "述語再拆成",
+      "動詞＋受詞"
+    ],
+    "lookup": {
+      "title": "拆到最底",
+      "rows": [
+        "就是一個個的字"
+      ]
+    }
+  },
+  "tech": "05.svg",
+  "body": [
+    "**Parsing** 就是檢查 token 合不合文法，同時找出這棵**解析樹**（parse tree）。",
+    "樹的最底層由左讀到右，正好就是原本的 token，順序完全沒變。"
+  ],
+  "example": [
+    "原始碼：`while (count < 100) { let count = count + 1; }`",
+    "為了好讀，圖中省略 statement 和 term 這兩層"
+  ]
+}

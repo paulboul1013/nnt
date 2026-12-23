@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<text x="8" y="30" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">1 + (2 * 3)</text>
+<rect x="8" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="34.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">1</text>
+<text x="78" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+</text>
+<rect x="100" y="44" width="236" height="56" rx="10" class="box f-yellow"/>
+<text x="120" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="142" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="168.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">2</text>
+<text x="212" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">*</text>
+<rect x="230" y="48" width="52" height="48" rx="10" class="box f-mint"/><text x="256.0" y="81.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">3</text>
+<text x="312" y="81" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">)</text>
+<text x="8" y="136" font-size="26" class="muted" text-anchor="start" xml:space="preserve">括號整包算一個 term</text>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "type": "points",
+  "section": "語法分析",
+  "stage": "陷阱",
+  "title": "四個最容易錯的格式",
+  "highlight": "最容易錯",
+  "subtitle": "程式邏輯都對，比對還是不過，先查這四個",
+  "points": [
+    {
+      "icon": "🔣",
+      "heading": "特殊符號要換寫",
+      "color": "yellow",
+      "tech": "12a.svg",
+      "lines": [
+        "`<` `>` `&` 在 XML 另有用途，",
+        "`&` 要最先換，才不會換兩次。"
+      ]
+    },
+    {
+      "icon": "📭",
+      "heading": "空的也要印",
+      "color": "blue",
+      "tech": "12b.svg",
+      "lines": [
+        "沒有參數，標籤還是要有，",
+        "而且頭尾分成兩行。"
+      ]
+    },
+    {
+      "icon": "💬",
+      "heading": "字串去掉引號",
+      "color": "apricot",
+      "tech": "12c.svg",
+      "lines": [
+        "只拿掉外面的雙引號，",
+        "裡面的空白（␣）要留著。"
+      ]
+    },
+    {
+      "icon": "➖",
+      "heading": "負號是分開的",
+      "color": "purple",
+      "tech": "12d.svg",
+      "lines": [
+        "`-2` 是兩個 token：",
+        "先是符號，再接一個 term。"
+      ]
+    }
+  ],
+  "body": [
+    "前三項是**輸出格式**，最後一項是**切字規則**，官方答案裡都找得到例子。",
+    "小括號印在 `parameterList` 標籤的**外面**，也很常放錯位置。"
+  ]
+}

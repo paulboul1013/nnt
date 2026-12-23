@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="6" width="208" height="50" rx="10" class="box f-cream"/><text x="112.0" y="40.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileWhile</text>
+<text x="230" y="40" font-size="26" class="" text-anchor="start" xml:space="preserve">整個 while 句子</text>
+<rect x="48" y="80" width="287" height="50" rx="10" class="box f-blue"/><text x="191.5" y="114.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileExpression</text>
+<text x="349" y="114" font-size="26" class="mono" text-anchor="start" xml:space="preserve">count &lt; 100</text>
+<path d="M 26 56 V 105 H 42" class="line thin"/>
+<rect x="88" y="154" width="240" height="50" rx="10" class="box f-mint"/><text x="208.0" y="188.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileTerm ×2</text>
+<text x="342" y="188" font-size="26" class="" text-anchor="start" xml:space="preserve">count、100</text>
+<path d="M 66 130 V 179 H 82" class="line thin"/>
+<rect x="48" y="228" width="287" height="50" rx="10" class="box f-blue"/><text x="191.5" y="262.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileStatements</text>
+<text x="349" y="262" font-size="26" class="" text-anchor="start" xml:space="preserve">大括號裡的句子</text>
+<path d="M 26 56 V 253 H 42" class="line thin"/>
+<rect x="88" y="302" width="177" height="50" rx="10" class="box f-mint"/><text x="176.5" y="336.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileLet</text>
+<text x="279" y="336" font-size="26" class="mono" text-anchor="start" xml:space="preserve">let count = count + 1;</text>
+<path d="M 66 278 V 327 H 82" class="line thin"/>
+<rect x="128" y="376" width="287" height="50" rx="10" class="box f-yellow"/><text x="271.5" y="410.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">compileExpression</text>
+<text x="429" y="410" font-size="26" class="mono" text-anchor="start" xml:space="preserve">count + 1</text>
+<path d="M 106 352 V 401 H 122" class="line thin"/>
+</svg>

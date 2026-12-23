@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 142">
+<rect x="20" y="10" width="90" height="52" rx="10" class="box f-white"/><text x="65.0" y="45.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&lt;</text>
+<line x1="120" y1="36" x2="200" y2="36" class="line " marker-end="url(#arrow)"/>
+<rect x="212" y="10" width="200" height="52" rx="10" class="box f-white"/><text x="312.0" y="45.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&amp;lt;</text>
+<rect x="20" y="80" width="90" height="52" rx="10" class="box f-white"/><text x="65.0" y="115.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&amp;</text>
+<line x1="120" y1="106" x2="200" y2="106" class="line " marker-end="url(#arrow)"/>
+<rect x="212" y="80" width="200" height="52" rx="10" class="box f-white"/><text x="312.0" y="115.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&amp;amp;</text>
+</svg>

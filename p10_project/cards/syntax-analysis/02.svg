@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start" xml:space="preserve">原始碼：一長串字元</text>
+<rect x="8" y="48" width="612" height="54" rx="10" class="box f-cream"/>
+<text x="26" y="84" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">let count = count + 1;</text>
+<text x="392" y="84" font-size="26" class="mono faint" text-anchor="start" xml:space="preserve">// 加一</text>
+<line x1="314" y1="108" x2="314" y2="164" class="line " marker-end="url(#arrow)"/>
+<text x="332" y="146" font-size="26" class="muted" text-anchor="start" xml:space="preserve">切開，丟掉空白和註解</text>
+<rect x="56" y="176" width="69" height="46" rx="6" class="box f-purple"/><text x="90.5" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let</text>
+<rect x="133" y="176" width="100" height="46" rx="6" class="box f-blue"/><text x="183.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="241" y="176" width="40" height="46" rx="6" class="box f-white"/><text x="261.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">=</text>
+<rect x="289" y="176" width="100" height="46" rx="6" class="box f-blue"/><text x="339.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="397" y="176" width="40" height="46" rx="6" class="box f-white"/><text x="417.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+</text>
+<rect x="445" y="176" width="40" height="46" rx="6" class="box f-mint"/><text x="465.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="493" y="176" width="40" height="46" rx="6" class="box f-white"/><text x="513.0" y="208.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">;</text>
+<text x="8" y="278" font-size="26" class="b" text-anchor="start" xml:space="preserve">輸出：一個 token 一行</text>
+<text x="26" y="322" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;keyword&gt; let &lt;/keyword&gt;</text>
+<text x="26" y="360" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;identifier&gt; count &lt;/identifier&gt;</text>
+<text x="26" y="398" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;symbol&gt; = &lt;/symbol&gt;</text>
+<text x="26" y="432" font-size="26" class="muted" text-anchor="start" xml:space="preserve">…共 7 行</text>
+</svg>

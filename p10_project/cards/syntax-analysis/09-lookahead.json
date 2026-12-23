@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "語法分析",
+  "stage": "細節",
+  "title": "term 要多看一個 token",
+  "highlight": "多看一個",
+  "subtitle": "像看到「長」字：後面接「大」或「度」，念法不同",
+  "life": {
+    "emoji": "👀➡️",
+    "lines": [
+      "看到「長」先別念",
+      "偷看下一個字",
+      "長大？長度？"
+    ],
+    "lookup": {
+      "title": "看一個就夠",
+      "rows": [
+        "不必讀完整句"
+      ]
+    }
+  },
+  "tech": "09.svg",
+  "body": [
+    "其他地方看**目前的** token 就知道走哪條規則，這種文法叫 **LL(1)**。",
+    "只有 term 以名字開頭時例外：先記住這個名字，再看下一個 token。"
+  ],
+  "example": [
+    "`y + arr[5] - p.get(row) * count()` 裡，四種情況都有",
+    "`p.get` 和 `Math.sqrt` 走同一條路，這裡不必分辨物件或類別"
+  ]
+}

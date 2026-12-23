@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">print(&quot;&lt;whileStatement&gt;&quot;)</text>
+<rect x="8" y="46" width="100" height="44" rx="6" class="box f-yellow"/><text x="58.0" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">while</text>
+<rect x="116" y="46" width="40" height="44" rx="6" class="box f-white"/><text x="136.0" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="164" y="46" width="100" height="44" rx="6" class="box f-white"/><text x="214.0" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="272" y="46" width="40" height="44" rx="6" class="box f-white"/><text x="292.0" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&lt;</text>
+<rect x="320" y="46" width="69" height="44" rx="6" class="box f-white"/><text x="354.5" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="397" y="46" width="40" height="44" rx="6" class="box f-white"/><text x="417.0" y="77.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">)</text>
+<text x="456" y="77" font-size="26" class="b" text-anchor="start" xml:space="preserve">指標不動</text>
+<text x="8" y="124" font-size="26" class="muted" text-anchor="start" xml:space="preserve">印出</text>
+<text x="74" y="124" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;whileStatement&gt;</text>
+<line x1="8" y1="142" x2="620" y2="142" class="line thin dash"/>
+<text x="8" y="180" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">process(&quot;while&quot;)</text>
+<rect x="8" y="194" width="100" height="44" rx="6" class="box f-mint"/><text x="58.0" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">while</text>
+<rect x="116" y="194" width="40" height="44" rx="6" class="box f-yellow"/><text x="136.0" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="164" y="194" width="100" height="44" rx="6" class="box f-white"/><text x="214.0" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="272" y="194" width="40" height="44" rx="6" class="box f-white"/><text x="292.0" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&lt;</text>
+<rect x="320" y="194" width="69" height="44" rx="6" class="box f-white"/><text x="354.5" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="397" y="194" width="40" height="44" rx="6" class="box f-white"/><text x="417.0" y="225.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">)</text>
+<text x="456" y="225" font-size="26" class="b" text-anchor="start" xml:space="preserve">前進一格</text>
+<text x="8" y="272" font-size="26" class="muted" text-anchor="start" xml:space="preserve">印出</text>
+<text x="74" y="272" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;keyword&gt; while &lt;/keyword&gt;</text>
+<line x1="8" y1="290" x2="620" y2="290" class="line thin dash"/>
+<text x="8" y="328" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">process(&quot;(&quot;)</text>
+<rect x="8" y="342" width="100" height="44" rx="6" class="box f-mint"/><text x="58.0" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">while</text>
+<rect x="116" y="342" width="40" height="44" rx="6" class="box f-mint"/><text x="136.0" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="164" y="342" width="100" height="44" rx="6" class="box f-yellow"/><text x="214.0" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="272" y="342" width="40" height="44" rx="6" class="box f-white"/><text x="292.0" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&lt;</text>
+<rect x="320" y="342" width="69" height="44" rx="6" class="box f-white"/><text x="354.5" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="397" y="342" width="40" height="44" rx="6" class="box f-white"/><text x="417.0" y="373.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">)</text>
+<text x="456" y="373" font-size="26" class="b" text-anchor="start" xml:space="preserve">前進一格</text>
+<text x="8" y="420" font-size="26" class="muted" text-anchor="start" xml:space="preserve">印出</text>
+<text x="74" y="420" font-size="26" class="mono" text-anchor="start" xml:space="preserve">&lt;symbol&gt; ( &lt;/symbol&gt;</text>
+</svg>

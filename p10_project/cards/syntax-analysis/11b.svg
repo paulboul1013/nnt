@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<rect x="8" y="8" width="87" height="42" rx="10" class="box f-apricot"/><text x="51.5" y="38.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">type</text>
+<rect x="105" y="8" width="134" height="42" rx="10" class="box f-apricot"/><text x="172.0" y="38.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">varName</text>
+<rect x="249" y="8" width="165" height="42" rx="10" class="box f-apricot"/><text x="331.5" y="38.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">statement</text>
+<rect x="8" y="60" width="244" height="42" rx="10" class="box f-apricot"/><text x="130.0" y="90.1" font-size="26" class="mono" text-anchor="middle" xml:space="preserve">subroutineCall</text>
+<text x="8" y="140" font-size="26" class="muted" text-anchor="start" xml:space="preserve">只印裡面的 token，不加外框</text>
+</svg>

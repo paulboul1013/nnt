@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="14" width="262" height="56" rx="10" class="box f-purple"/><text x="139.0" y="51.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">keyword</text>
+<text x="290" y="36" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">let  while  class</text>
+<text x="290" y="72" font-size="26" class="muted" text-anchor="start" xml:space="preserve">固定 21 個，查表就知道</text>
+<line x1="8" y1="86" x2="620" y2="86" class="line thin dash"/>
+<rect x="8" y="102" width="262" height="56" rx="10" class="box f-white"/><text x="139.0" y="139.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">symbol</text>
+<text x="290" y="124" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">{ } ( ) = + &lt; ;</text>
+<text x="290" y="160" font-size="26" class="muted" text-anchor="start" xml:space="preserve">固定 19 個，都是一個字元</text>
+<line x1="8" y1="174" x2="620" y2="174" class="line thin dash"/>
+<rect x="8" y="190" width="262" height="56" rx="10" class="box f-mint"/><text x="139.0" y="227.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">integerConstant</text>
+<text x="290" y="212" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">0  100  32767</text>
+<text x="290" y="248" font-size="26" class="muted" text-anchor="start" xml:space="preserve">全是數字，沒有負數</text>
+<line x1="8" y1="262" x2="620" y2="262" class="line thin dash"/>
+<rect x="8" y="278" width="262" height="56" rx="10" class="box f-apricot"/><text x="139.0" y="315.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">stringConstant</text>
+<text x="290" y="300" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">&quot;negative&quot;</text>
+<text x="290" y="336" font-size="26" class="muted" text-anchor="start" xml:space="preserve">雙引號包住，不能換行</text>
+<line x1="8" y1="350" x2="620" y2="350" class="line thin dash"/>
+<rect x="8" y="366" width="262" height="56" rx="10" class="box f-blue"/><text x="139.0" y="403.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">identifier</text>
+<text x="290" y="388" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">count  Main  x1</text>
+<text x="290" y="424" font-size="26" class="muted" text-anchor="start" xml:space="preserve">自己取的名字，不能數字開頭</text>
+</svg>
