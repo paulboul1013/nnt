@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "VM 程式控制",
+  "stage": "陷阱",
+  "title": "返回位址要先抄下來",
+  "highlight": "先抄下來",
+  "subtitle": "沒有引數時，答案會剛好蓋在返回位址上",
+  "life": {
+    "items": [
+      {
+        "emoji": "😵",
+        "name": "先蓋答案",
+        "color": "apricot",
+        "line": "回家地址不見了"
+      },
+      {
+        "emoji": "📝",
+        "name": "先抄地址",
+        "color": "mint",
+        "line": "抄在手上再蓋"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "錯的",
+      "color": "apricot",
+      "tech": "09a.svg"
+    },
+    {
+      "name": "對的",
+      "color": "mint",
+      "tech": "09b.svg"
+    }
+  ],
+  "body": [
+    "nArgs = 0 時，ARG = SP − 5，**指的正是存返回位址的那一格**。",
+    "所以 return 要先把返回位址存進暫存（例如 R14），再寫回傳值。"
+  ],
+  "example": [
+    "`call Foo.bar 0` 回傳 43：ARG = 261，`RAM[261]` 原本放返回位址",
+    "FibonacciElement 抓不到這個錯，NestedCall 和 StaticsTest 才會（實測）"
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="20" y="34" font-size="26" class="b" text-anchor="start">SP = 256，再 call Sys.init 0</text>
+<rect x="84" y="52" width="104" height="46" rx="0" class="box f-purple"/><text x="136.0" y="84.1" font-size="26" class="mono b" text-anchor="middle">ret</text>
+<text x="74" y="84.0" font-size="26" class="mono muted" text-anchor="end">256</text>
+<rect x="84" y="98" width="104" height="46" rx="0" class="box f-purple"/><text x="136.0" y="130.1" font-size="26" class="mono b" text-anchor="middle">LCL</text>
+<text x="74" y="130.0" font-size="26" class="mono muted" text-anchor="end">257</text>
+<rect x="84" y="144" width="104" height="46" rx="0" class="box f-purple"/><text x="136.0" y="176.1" font-size="26" class="mono b" text-anchor="middle">ARG</text>
+<text x="74" y="176.0" font-size="26" class="mono muted" text-anchor="end">258</text>
+<rect x="84" y="190" width="104" height="46" rx="0" class="box f-purple"/><text x="136.0" y="222.1" font-size="26" class="mono b" text-anchor="middle">THIS</text>
+<text x="74" y="222.0" font-size="26" class="mono muted" text-anchor="end">259</text>
+<rect x="84" y="236" width="104" height="46" rx="0" class="box f-purple"/><text x="136.0" y="268.1" font-size="26" class="mono b" text-anchor="middle">THAT</text>
+<text x="74" y="268.0" font-size="26" class="mono muted" text-anchor="end">260</text>
+<rect x="84" y="282" width="104" height="46" rx="0" class="box f-white"/><text x="136.0" y="314.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="74" y="314.0" font-size="26" class="mono muted" text-anchor="end">261</text>
+<line x1="232" y1="305" x2="194" y2="305" class="line " marker-end="url(#arrow)"/>
+<text x="242" y="314" font-size="26" class="b" text-anchor="start">SP = 261</text>
+<rect x="400" y="58" width="200" height="46" rx="10" class="box f-white"/><text x="500.0" y="90.1" font-size="26" class="b" text-anchor="middle">電腦開機</text>
+<line x1="500" y1="106" x2="500" y2="136" class="line " marker-end="url(#arrow)"/>
+<rect x="400" y="140" width="200" height="46" rx="10" class="box f-yellow"/><text x="500.0" y="172.1" font-size="26" class="mono b" text-anchor="middle">bootstrap</text>
+<line x1="500" y1="188" x2="500" y2="218" class="line " marker-end="url(#arrow)"/>
+<rect x="400" y="222" width="200" height="46" rx="10" class="box f-mint"/><text x="500.0" y="254.1" font-size="26" class="mono b" text-anchor="middle">Sys.init</text>
+<line x1="500" y1="270" x2="500" y2="300" class="line " marker-end="url(#arrow)"/>
+<rect x="400" y="304" width="200" height="46" rx="10" class="box f-blue"/><text x="500.0" y="336.1" font-size="26" class="b" text-anchor="middle">你的程式</text>
+<text x="490" y="384" font-size="26" class="muted" text-anchor="middle">啟動順序</text>
+<text x="20" y="384" font-size="26" class="muted" text-anchor="start">這 5 格沒人會來領</text>
+<text x="20" y="424" font-size="26" class="muted" text-anchor="start">但格式要和其他呼叫一樣，位址才對得上</text>
+</svg>

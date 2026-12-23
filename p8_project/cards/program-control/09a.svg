@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 170">
+<rect x="4" y="4" width="296" height="44" rx="10" class="box f-apricot"/><text x="152.0" y="35.1" font-size="26" class="b" text-anchor="middle">先寫答案到 *ARG</text>
+<rect x="4" y="74" width="296" height="44" rx="10" class="box f-white"/><text x="152.0" y="105.1" font-size="26" class="b" text-anchor="middle">再讀返回位址</text>
+<line x1="150" y1="50" x2="150" y2="72" class="line thin" marker-end="url(#arrow)"/>
+<text x="318" y="35" font-size="26" class="" text-anchor="start">蓋掉 ret</text>
+<text x="318" y="105" font-size="26" class="b" text-anchor="start">讀到 43</text>
+<text x="4" y="158" font-size="26" class="muted" text-anchor="start">接著跳到 ROM[43]，程式亂跑</text>
+</svg>

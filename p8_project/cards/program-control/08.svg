@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="128" y="32" font-size="26" class="b" text-anchor="middle">return 前</text>
+<text x="552" y="32" font-size="26" class="b" text-anchor="middle">return 後</text>
+<rect x="80" y="46" width="96" height="44" rx="0" class="box f-blue"/><text x="128.0" y="77.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="70" y="77.0" font-size="26" class="mono muted" text-anchor="end">270</text>
+<rect x="80" y="90" width="96" height="44" rx="0" class="box f-apricot"/><text x="128.0" y="121.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<text x="70" y="121.0" font-size="26" class="mono muted" text-anchor="end">271</text>
+<rect x="80" y="134" width="96" height="44" rx="0" class="box f-apricot"/><text x="128.0" y="165.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<text x="70" y="165.0" font-size="26" class="mono muted" text-anchor="end">272</text>
+<rect x="80" y="178" width="96" height="44" rx="0" class="box f-purple"/><text x="128.0" y="209.1" font-size="26" class="mono b" text-anchor="middle">5 格</text>
+<text x="70" y="209.0" font-size="26" class="mono muted" text-anchor="end">273</text>
+<rect x="80" y="222" width="96" height="44" rx="0" class="box f-mint"/><text x="128.0" y="253.1" font-size="26" class="mono b" text-anchor="middle">40</text>
+<text x="70" y="253.0" font-size="26" class="mono muted" text-anchor="end">278</text>
+<rect x="80" y="266" width="96" height="44" rx="0" class="box f-mint"/><text x="128.0" y="297.1" font-size="26" class="mono b" text-anchor="middle">6</text>
+<text x="70" y="297.0" font-size="26" class="mono muted" text-anchor="end">279</text>
+<rect x="80" y="310" width="96" height="44" rx="0" class="box f-yellow"/><text x="128.0" y="341.1" font-size="26" class="mono b" text-anchor="middle">40</text>
+<text x="70" y="341.0" font-size="26" class="mono muted" text-anchor="end">280</text>
+<rect x="526" y="46" width="96" height="44" rx="0" class="box f-blue"/><text x="574.0" y="77.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="516" y="77.0" font-size="26" class="mono muted" text-anchor="end">270</text>
+<rect x="526" y="90" width="96" height="44" rx="0" class="box f-yellow"/><text x="574.0" y="121.1" font-size="26" class="mono b" text-anchor="middle">40</text>
+<text x="516" y="121.0" font-size="26" class="mono muted" text-anchor="end">271</text>
+<rect x="526" y="134" width="96" height="44" rx="0" class="box f-white"/><text x="574.0" y="165.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="516" y="165.0" font-size="26" class="mono muted" text-anchor="end">272</text>
+<path d="M 180 332 H 206 V 112 H 462" class="line " marker-end="url(#arrow)"/>
+<rect x="222" y="150" width="230" height="44" rx="10" class="box f-purple"/><text x="337.0" y="181.1" font-size="26" class="b" text-anchor="middle">1 答案放到 ARG</text>
+<text x="337" y="224" font-size="26" class="" text-anchor="middle">RAM[271] ← 40</text>
+<rect x="222" y="236" width="230" height="44" rx="10" class="box f-purple"/><text x="337.0" y="267.1" font-size="26" class="b" text-anchor="middle">2 SP = ARG + 1</text>
+<text x="337" y="310" font-size="26" class="" text-anchor="middle">SP = 272</text>
+<rect x="222" y="322" width="230" height="44" rx="10" class="box f-purple"/><text x="337.0" y="353.1" font-size="26" class="b" text-anchor="middle">3 還原四個指標</text>
+<text x="337" y="396" font-size="26" class="" text-anchor="middle">再跳回 ret.1</text>
+<text x="480" y="236" font-size="26" class="" text-anchor="start">LCL → 266</text>
+<text x="480" y="272" font-size="26" class="" text-anchor="start">ARG → 261</text>
+<text x="20" y="428" font-size="26" class="muted" text-anchor="start">272 以後的舊值還留在 RAM，但已不算堆疊內容</text>
+</svg>

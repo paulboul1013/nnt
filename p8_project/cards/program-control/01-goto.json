@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "直覺",
+  "title": "分支：label 和 goto",
+  "highlight": "分支",
+  "subtitle": "像在路邊插一塊路牌，走到別處再折回來",
+  "life": {
+    "emoji": "🪧🚶",
+    "lines": [
+      "路邊插牌「LOOP」",
+      "走到岔路看到指示",
+      "折回牌子再走一次"
+    ],
+    "lookup": {
+      "title": "路牌本身",
+      "rows": [
+        "只標位置",
+        "不做任何事"
+      ]
+    }
+  },
+  "tech": "01.svg",
+  "body": [
+    "**`label`** 替程式裡的一個位置取名字，**`goto`** 直接跳到那裡繼續執行。",
+    "p7 的程式只能從頭走到尾；有了跳躍，才做得出迴圈和 if。"
+  ],
+  "example": [
+    "`label LOOP` 翻成 Hack 的 `(LOOP)`，本身不佔任何一條指令",
+    "`goto LOOP` 翻成 `@LOOP` 和 `0;JMP` 兩行（投影片 p10）"
+  ]
+}

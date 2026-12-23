@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "直覺",
+  "title": "函式呼叫：引數換成答案",
+  "highlight": "引數換成答案",
+  "subtitle": "像把兩張紙交給幫手，拿回一張寫好答案的紙",
+  "life": {
+    "emoji": "🧑‍💼🧑‍🔧",
+    "lines": [
+      "你：「幫我乘 8 和 5」",
+      "幫手拿走兩張紙",
+      "放回一張：40"
+    ],
+    "lookup": {
+      "title": "角色",
+      "rows": [
+        "你 = caller",
+        "幫手 = callee"
+      ]
+    }
+  },
+  "tech": "04.svg",
+  "body": [
+    "**`call 函式名 nArgs`** 呼叫函式；nArgs 說明堆疊頂端有幾個值是**引數**。",
+    "對呼叫者來說，`call Foo.mult 2` 就像 `add`：吃掉兩個值，留下一個結果。"
+  ],
+  "example": [
+    "計算 3 + 8 * 5：`push` 3、8、5，`call Foo.mult 2`，再 `add`",
+    "堆疊變化：3 8 5 → 3 40 → 43"
+  ]
+}

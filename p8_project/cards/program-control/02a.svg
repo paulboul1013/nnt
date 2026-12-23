@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 154">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start">堆疊頂端</text>
+<rect x="8" y="48" width="120" height="50" rx="10" class="box f-yellow"/><text x="68.0" y="82.1" font-size="26" class="mono b" text-anchor="middle">-1</text>
+<line x1="134" y1="73" x2="166" y2="73" class="line " marker-end="url(#arrow)"/>
+<rect x="174" y="48" width="110" height="50" rx="10" class="box f-purple"/><text x="229.0" y="82.1" font-size="26" class="mono b" text-anchor="middle">pop</text>
+<line x1="290" y1="73" x2="322" y2="73" class="line " marker-end="url(#arrow)"/>
+<text x="336" y="82" font-size="26" class="b" text-anchor="start">跳到 END</text>
+<text x="8" y="144" font-size="26" class="muted" text-anchor="start">SP：259 → 258，值已經拿走</text>
+</svg>

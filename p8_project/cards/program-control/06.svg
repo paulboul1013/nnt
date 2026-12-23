@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="170" width="68" height="56" rx="0" class="box f-blue"/><text x="42.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="42.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">270</text>
+<rect x="76" y="170" width="68" height="56" rx="0" class="box f-apricot"/><text x="110.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<text x="110.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">271</text>
+<rect x="144" y="170" width="68" height="56" rx="0" class="box f-apricot"/><text x="178.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<text x="178.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">272</text>
+<rect x="212" y="170" width="68" height="56" rx="0" class="box f-purple"/><text x="246.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">ret</text>
+<text x="246.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">273</text>
+<rect x="280" y="170" width="68" height="56" rx="0" class="box f-purple"/><text x="314.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">266</text>
+<text x="314.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">274</text>
+<rect x="348" y="170" width="68" height="56" rx="0" class="box f-purple"/><text x="382.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">261</text>
+<text x="382.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">275</text>
+<rect x="416" y="170" width="68" height="56" rx="0" class="box f-purple"/><text x="450.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="450.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">276</text>
+<rect x="484" y="170" width="68" height="56" rx="0" class="box f-purple"/><text x="518.0" y="207.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="518.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">277</text>
+<rect x="552" y="170" width="68" height="56" rx="0" class="box f-white"/><text x="586.0" y="207.1" font-size="26" class="mono b" text-anchor="middle"></text>
+<text x="586.0" y="254" font-size="24" class="mono muted sm" text-anchor="middle">278</text>
+<path d="M 80 160 V 144 H 208 V 160" class="line thin"/><text x="144.0" y="130" font-size="26" class="b" text-anchor="middle">引數 2 格</text>
+<path d="M 216 160 V 144 H 548 V 160" class="line thin"/><text x="382.0" y="130" font-size="26" class="b" text-anchor="middle">交接單 5 格</text>
+<text x="586" y="130" font-size="26" class="b" text-anchor="middle">空位</text>
+<line x1="110.0" y1="320" x2="110.0" y2="268" class="line " marker-end="url(#arrow)"/>
+<text x="110.0" y="350" font-size="26" class="b" text-anchor="middle">新 ARG</text>
+<line x1="586.0" y1="320" x2="586.0" y2="268" class="line " marker-end="url(#arrow)"/>
+<text x="618" y="350" font-size="26" class="b" text-anchor="end">SP = 新 LCL</text>
+<rect x="8" y="20" width="612" height="60" rx="10" class="box f-yellow"/><text x="314.0" y="59.8" font-size="28" class="mono b" text-anchor="middle">ARG = SP - 5 - nArgs</text>
+<text x="314" y="412" font-size="30" class="b" text-anchor="middle">278 − 5 − 2 = 271</text>
+</svg>

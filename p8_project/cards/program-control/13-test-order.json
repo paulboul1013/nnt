@@ -1,0 +1,55 @@
+{
+  "type": "flow",
+  "section": "VM 程式控制",
+  "stage": "實戰",
+  "title": "六支測試，照這個順序過",
+  "highlight": "這個順序",
+  "subtitle": "每一支只多考一件事，壞了就知道往哪裡找",
+  "flow_label": "測試",
+  "steps": [
+    {
+      "icon": "🔁",
+      "action": "迴圈",
+      "result": "BasicLoop",
+      "color": "blue"
+    },
+    {
+      "icon": "🐇",
+      "action": "goto 與陣列",
+      "result": "FibonacciSeries",
+      "color": "blue"
+    },
+    {
+      "icon": "📦",
+      "action": "進出函式",
+      "result": "SimpleFunction",
+      "color": "mint"
+    },
+    {
+      "icon": "🪆",
+      "action": "巢狀呼叫",
+      "result": "NestedCall（選做）",
+      "color": "mint"
+    },
+    {
+      "icon": "🚀",
+      "action": "遞迴、多檔案",
+      "result": "FibonacciElement",
+      "color": "apricot"
+    },
+    {
+      "icon": "🏷️",
+      "action": "各檔 static",
+      "result": "StaticsTest",
+      "color": "apricot"
+    }
+  ],
+  "body": [
+    "前三支是單一檔案，**不寫 bootstrap**；最後兩支是資料夾，**一定要寫**。",
+    "NestedCall 是選做，但它有**零引數的呼叫**，能抓到別支漏掉的錯。"
+  ],
+  "example": [
+    "FibonacciElement 通過：SP = 262，`RAM[261]` = 3",
+    "StaticsTest 通過：SP = 263，`RAM[261]` = −2，`RAM[262]` = 8"
+  ]
+}

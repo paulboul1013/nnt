@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "細節",
+  "title": "標籤要加上函式名",
+  "highlight": "函式名",
+  "subtitle": "像兩棟大樓都有 3 樓，寄信時要連大樓名一起寫",
+  "life": {
+    "emoji": "🏢🏢",
+    "lines": [
+      "兩棟樓都有 3 樓",
+      "只寫「3 樓」會送錯",
+      "補上大樓名就清楚"
+    ],
+    "lookup": {
+      "title": "完整地址",
+      "rows": [
+        "bar 棟 3 樓",
+        "mult 棟 3 樓"
+      ]
+    }
+  },
+  "tech": "03.svg",
+  "body": [
+    "每個函式都能有自己的 LOOP，但所有函式最後都翻進**同一個 .asm 檔**。",
+    "所以標籤要寫成 **`函式名$標籤`**，`goto` 和 `if-goto` 也用同一個全名。"
+  ],
+  "example": [
+    "在 `Foo.mult` 裡的 `goto LOOP` 翻成 `@Foo.mult$LOOP`、`0;JMP`",
+    "翻譯器要記住「現在在哪個函式」，讀到 `function` 時更新"
+  ]
+}

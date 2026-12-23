@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="20" y="34" font-size="26" class="b" text-anchor="start">最深的時候，堆疊裡有 5 層</text>
+<text x="150" y="78" font-size="26" class="b" text-anchor="middle">哪一次呼叫</text>
+<text x="346" y="78" font-size="26" class="b" text-anchor="middle">n</text>
+<text x="500" y="78" font-size="26" class="b" text-anchor="middle">交接單位址</text>
+<rect x="30" y="94" width="240" height="48" rx="10" class="box f-blue"/><text x="150.0" y="127.1" font-size="26" class="mono b" text-anchor="middle">Sys.init</text>
+<text x="346" y="127" font-size="26" class="mono b" text-anchor="middle">—</text>
+<text x="500" y="127" font-size="26" class="mono" text-anchor="middle">256–260</text>
+<rect x="30" y="152" width="240" height="48" rx="10" class="box f-apricot"/><text x="150.0" y="185.1" font-size="26" class="mono b" text-anchor="middle">fibonacci</text>
+<text x="346" y="185" font-size="26" class="mono b" text-anchor="middle">4</text>
+<text x="500" y="185" font-size="26" class="mono" text-anchor="middle">262–266</text>
+<rect x="30" y="210" width="240" height="48" rx="10" class="box f-mint"/><text x="150.0" y="243.1" font-size="26" class="mono b" text-anchor="middle">fibonacci</text>
+<text x="346" y="243" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="500" y="243" font-size="26" class="mono" text-anchor="middle">269–273</text>
+<rect x="30" y="268" width="240" height="48" rx="10" class="box f-purple"/><text x="150.0" y="301.1" font-size="26" class="mono b" text-anchor="middle">fibonacci</text>
+<text x="346" y="301" font-size="26" class="mono b" text-anchor="middle">2</text>
+<text x="500" y="301" font-size="26" class="mono" text-anchor="middle">276–280</text>
+<rect x="30" y="326" width="240" height="48" rx="10" class="box f-yellow"/><text x="150.0" y="359.1" font-size="26" class="mono b" text-anchor="middle">fibonacci</text>
+<text x="346" y="359" font-size="26" class="mono b" text-anchor="middle">1</text>
+<text x="500" y="359" font-size="26" class="mono" text-anchor="middle">283–287</text>
+<line x1="606" y1="100" x2="606" y2="376" class="line " marker-end="url(#arrow)"/>
+<text x="20" y="424" font-size="26" class="muted" text-anchor="start">往下越疊越深；n = 1 直接回傳，再一層一層收回</text>
+</svg>

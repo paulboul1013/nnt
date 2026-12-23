@@ -1,0 +1,32 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "機制",
+  "title": "function：替 local 清出位置",
+  "highlight": "清出位置",
+  "subtitle": "像幫手坐下來，先擺兩張寫著 0 的空白計算紙",
+  "life": {
+    "emoji": "🧑‍🔧📄",
+    "lines": [
+      "幫手走到位子上",
+      "擺好兩張計算紙",
+      "每張先寫 0"
+    ],
+    "lookup": {
+      "title": "為什麼寫 0",
+      "rows": [
+        "桌上可能留著",
+        "別人的舊數字"
+      ]
+    }
+  },
+  "tech": "07.svg",
+  "body": [
+    "**`function 函式名 nVars`** 做兩件事：立一個入口標籤，再推入 nVars 個 0。",
+    "推入後 SP 自然往前移，local 區就留在堆疊裡，不會被計算蓋掉。"
+  ],
+  "example": [
+    "`call Foo.mult 2` 的 2 是引數個數，`function` 後面的 2 是 local 個數",
+    "兩個數字各管各的：`Main.fibonacci` 有 1 個引數、0 個 local"
+  ]
+}

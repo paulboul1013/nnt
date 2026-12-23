@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "VM 程式控制",
+  "stage": "機制",
+  "title": "if-goto：先拿走，再決定",
+  "highlight": "if-goto",
+  "subtitle": "同一條 if-goto END，頂端的值不同，去向就不同",
+  "life": {
+    "items": [
+      {
+        "emoji": "🟢",
+        "name": "票有效",
+        "color": "mint",
+        "line": "收票，走快速門"
+      },
+      {
+        "emoji": "🔴",
+        "name": "票無效",
+        "color": "apricot",
+        "line": "收票，走原路"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "不是 0",
+      "color": "mint",
+      "tech": "02a.svg"
+    },
+    {
+      "name": "是 0",
+      "color": "apricot",
+      "tech": "02b.svg"
+    }
+  ],
+  "body": [
+    "**`if-goto`** 一定先彈出頂端的值：不是 0 就跳，是 0 就繼續往下。",
+    "所以比較指令要寫在它前面，由 `gt`、`lt`、`eq` 先留下 −1 或 0。"
+  ],
+  "example": [
+    "`push local 1`、`push argument 1`、`gt`、`if-goto END`",
+    "意思是：如果 local 1 > argument 1，就跳到 END 離開迴圈"
+  ]
+}

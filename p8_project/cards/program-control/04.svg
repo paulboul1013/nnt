@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="88" y="40" font-size="26" class="b" text-anchor="middle">呼叫前</text>
+<text x="540" y="40" font-size="26" class="b" text-anchor="middle">返回後</text>
+<rect x="40" y="280" width="96" height="50" rx="0" class="box f-blue"/><text x="88.0" y="314.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<rect x="40" y="230" width="96" height="50" rx="0" class="box f-apricot"/><text x="88.0" y="264.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<rect x="40" y="180" width="96" height="50" rx="0" class="box f-apricot"/><text x="88.0" y="214.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<rect x="492" y="280" width="96" height="50" rx="0" class="box f-blue"/><text x="540.0" y="314.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<rect x="492" y="230" width="96" height="50" rx="0" class="box f-yellow"/><text x="540.0" y="264.1" font-size="26" class="mono b" text-anchor="middle">40</text>
+<line x1="146" y1="250" x2="196" y2="250" class="line " marker-end="url(#arrow)"/>
+<rect x="206" y="196" width="220" height="108" rx="10" class="box f-mint"/><text x="316.0" y="259.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="316" y="240" font-size="26" class="mono b" text-anchor="middle">Foo.mult</text>
+<text x="316" y="282" font-size="26" class="" text-anchor="middle">算 8 × 5</text>
+<line x1="434" y1="250" x2="484" y2="250" class="line " marker-end="url(#arrow)"/>
+<text x="316" y="178" font-size="26" class="mono b" text-anchor="middle">call Foo.mult 2</text>
+<text x="88" y="372" font-size="26" class="" text-anchor="middle">8 和 5 是引數</text>
+<text x="540" y="372" font-size="26" class="" text-anchor="middle">引數換成 40</text>
+<text x="20" y="424" font-size="26" class="muted" text-anchor="start">3 從頭到尾都沒被動到</text>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "機制",
+  "title": "return：放答案、收桌子",
+  "highlight": "return",
+  "subtitle": "像幫手把答案放在你交出第一張紙的位置，再照交接單復原",
+  "life": {
+    "emoji": "🧹✅",
+    "lines": [
+      "答案蓋在第一張紙上",
+      "其他紙全部不要了",
+      "照交接單復原桌面"
+    ],
+    "lookup": {
+      "title": "你看到的",
+      "rows": [
+        "兩張紙變成",
+        {
+          "text": "一張 40",
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "tech": "08.svg",
+  "body": [
+    "**`return`** 把頂端的值搬到 ARG 指的格子，SP 移到它後面，等於**一次丟掉**整段。",
+    "接著從交接單取回四個舊指標，最後跳到返回位址。"
+  ],
+  "example": [
+    "交接單從 LCL 往回找：−1 THAT、−2 THIS、−3 ARG、−4 LCL、−5 返回位址",
+    "這裡 LCL = 278，所以返回位址在 `RAM[273]`"
+  ]
+}

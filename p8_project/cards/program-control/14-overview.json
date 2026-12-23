@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "VM 程式控制",
+  "stage": "總覽",
+  "title": "一次函式呼叫怎麼走完？",
+  "highlight": "怎麼走完",
+  "subtitle": "Foo.bar 計算 3 + 8 * 5，呼叫 Foo.mult 2",
+  "steps": [
+    {
+      "icon": "📄",
+      "action": "推入引數",
+      "result": "8 和 5",
+      "color": "apricot"
+    },
+    {
+      "icon": "📋",
+      "action": "寫交接單",
+      "result": "273–277 五格",
+      "color": "purple"
+    },
+    {
+      "icon": "📏",
+      "action": "移指標",
+      "result": "ARG、LCL",
+      "color": "white"
+    },
+    {
+      "icon": "🚪",
+      "action": "跳進函式",
+      "result": "goto Foo.mult",
+      "color": "white"
+    },
+    {
+      "icon": "🧮",
+      "action": "清零、計算",
+      "result": "頂端得到 40",
+      "color": "mint"
+    },
+    {
+      "icon": "✅",
+      "action": "放答案",
+      "result": "RAM[271] = 40",
+      "color": "yellow"
+    },
+    {
+      "icon": "🧹",
+      "action": "收桌子",
+      "result": "四個指標還原",
+      "color": "purple"
+    },
+    {
+      "icon": "🏠",
+      "action": "跳回來",
+      "result": "接著做 add",
+      "color": "blue"
+    }
+  ],
+  "body": [
+    "1 由呼叫者推入；2–4 是 **call**，5 是 **function** 和計算，6–8 是 **return**。",
+    "三條 VM 指令合作，讓呼叫者覺得只是「兩個值換成一個值」。"
+  ],
+  "example": [
+    "開始：堆疊是 3、8、5，SP = 273；結束：3、40，SP = 272",
+    "LCL 和 ARG 也回到呼叫前的 266 和 261"
+  ]
+}

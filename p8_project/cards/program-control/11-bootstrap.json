@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "VM 程式控制",
+  "stage": "機制",
+  "title": "bootstrap：開機的第一段",
+  "highlight": "bootstrap",
+  "subtitle": "像開店前先把桌子擺好，再請第一位同事上工",
+  "life": {
+    "emoji": "🔌🏪",
+    "lines": [
+      "開燈、擺好桌子",
+      "決定紙從哪裡疊起",
+      "請店長開始工作"
+    ],
+    "lookup": {
+      "title": "店長",
+      "rows": [
+        "就是 Sys.init"
+      ]
+    }
+  },
+  "tech": "11.svg",
+  "body": [
+    "**bootstrap** 是 .asm 最前面的啟動碼：設 SP = 256，再呼叫 Sys.init。",
+    "要用**完整的 call**，不能只跳過去；否則 SP 會停在 256，少了 5 格。"
+  ],
+  "example": [
+    "翻一個資料夾（多個 .vm）→ 要寫 bootstrap",
+    "翻單一 .vm 檔 → 不寫，由測試腳本代為設定"
+  ]
+}

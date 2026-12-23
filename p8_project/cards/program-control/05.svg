@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="196" y="32" font-size="26" class="b" text-anchor="middle">呼叫後的堆疊</text>
+<rect x="130" y="46" width="130" height="40" rx="0" class="box f-blue"/><text x="195.0" y="75.1" font-size="26" class="mono b" text-anchor="middle">3</text>
+<text x="120" y="75.0" font-size="26" class="mono muted" text-anchor="end">270</text>
+<rect x="130" y="86" width="130" height="40" rx="0" class="box f-apricot"/><text x="195.0" y="115.1" font-size="26" class="mono b" text-anchor="middle">8</text>
+<text x="120" y="115.0" font-size="26" class="mono muted" text-anchor="end">271</text>
+<rect x="130" y="126" width="130" height="40" rx="0" class="box f-apricot"/><text x="195.0" y="155.1" font-size="26" class="mono b" text-anchor="middle">5</text>
+<text x="120" y="155.0" font-size="26" class="mono muted" text-anchor="end">272</text>
+<rect x="130" y="166" width="130" height="40" rx="0" class="box f-purple"/><text x="195.0" y="195.1" font-size="26" class="mono b" text-anchor="middle">ret.1</text>
+<text x="120" y="195.0" font-size="26" class="mono muted" text-anchor="end">273</text>
+<rect x="130" y="206" width="130" height="40" rx="0" class="box f-purple"/><text x="195.0" y="235.1" font-size="26" class="mono b" text-anchor="middle">266</text>
+<text x="120" y="235.0" font-size="26" class="mono muted" text-anchor="end">274</text>
+<rect x="130" y="246" width="130" height="40" rx="0" class="box f-purple"/><text x="195.0" y="275.1" font-size="26" class="mono b" text-anchor="middle">261</text>
+<text x="120" y="275.0" font-size="26" class="mono muted" text-anchor="end">275</text>
+<rect x="130" y="286" width="130" height="40" rx="0" class="box f-purple"/><text x="195.0" y="315.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="120" y="315.0" font-size="26" class="mono muted" text-anchor="end">276</text>
+<rect x="130" y="326" width="130" height="40" rx="0" class="box f-purple"/><text x="195.0" y="355.1" font-size="26" class="mono b" text-anchor="middle">0</text>
+<text x="120" y="355.0" font-size="26" class="mono muted" text-anchor="end">277</text>
+<rect x="130" y="366" width="130" height="40" rx="0" class="box f-white"/><text x="195.0" y="395.1" font-size="26" class="mono" text-anchor="middle"></text>
+<text x="120" y="395.0" font-size="26" class="mono muted" text-anchor="end">278</text>
+<text x="280" y="75" font-size="26" class="" text-anchor="start">Foo.bar 自己的值</text>
+<text x="280" y="115" font-size="26" class="" text-anchor="start">引數 0</text>
+<text x="280" y="155" font-size="26" class="" text-anchor="start">引數 1</text>
+<text x="280" y="195" font-size="26" class="" text-anchor="start">返回位址</text>
+<text x="280" y="235" font-size="26" class="" text-anchor="start">舊的 LCL</text>
+<text x="280" y="275" font-size="26" class="" text-anchor="start">舊的 ARG</text>
+<text x="280" y="315" font-size="26" class="" text-anchor="start">舊的 THIS</text>
+<text x="280" y="355" font-size="26" class="" text-anchor="start">舊的 THAT</text>
+<path d="M 440 170 H 456 V 362 H 440" class="line"/>
+<text x="472" y="258" font-size="26" class="b" text-anchor="start">交接單</text>
+<text x="472" y="292" font-size="26" class="" text-anchor="start">共 5 格</text>
+<line x1="330" y1="386" x2="268" y2="386" class="line " marker-end="url(#arrow)"/>
+<text x="342" y="395" font-size="26" class="b" text-anchor="start">SP = 278</text>
+<text x="20" y="432" font-size="24" class="muted sm" text-anchor="start">ret.1 是 Foo.bar$ret.1 的簡寫</text>
+</svg>
