@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="76" y="8" width="250" height="48" rx="8" class="box f-cream"/><text x="201.0" y="41.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">label L1</text>
+<rect x="76" y="70" width="250" height="48" rx="8" class="box f-white"/><text x="201.0" y="103.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">x &lt; 2 嗎？</text>
+<rect x="76" y="132" width="250" height="48" rx="8" class="box f-yellow"/><text x="201.0" y="165.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">not</text>
+<rect x="76" y="194" width="250" height="48" rx="8" class="box f-yellow"/><text x="201.0" y="227.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">if-goto L2</text>
+<rect x="76" y="256" width="250" height="48" rx="8" class="box f-mint"/><text x="201.0" y="289.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let x = x + 1;</text>
+<rect x="76" y="318" width="250" height="48" rx="8" class="box f-yellow"/><text x="201.0" y="351.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">goto L1</text>
+<rect x="76" y="380" width="250" height="48" rx="8" class="box f-cream"/><text x="201.0" y="413.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">label L2</text>
+<path d="M 70 342 H 28 V 32 H 64" class="line " marker-end="url(#arrow)"/>
+<path d="M 332 218 H 362 V 404 H 342" class="line dash" marker-end="url(#arrow)"/>
+<text x="390" y="36" font-size="26" class="b" text-anchor="start" xml:space="preserve">每一圈的 x</text>
+<line x1="390" y1="50" x2="620" y2="50" class="line thin"/>
+<text x="390" y="94" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第 1 次檢查</text>
+<text x="390" y="130" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">0 &lt; 2</text>
+<text x="490" y="130" font-size="26" class="b" text-anchor="start" xml:space="preserve">成立</text>
+<text x="390" y="162" font-size="26" class="" text-anchor="start" xml:space="preserve">x 變 1</text>
+<text x="390" y="206" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第 2 次檢查</text>
+<text x="390" y="242" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">1 &lt; 2</text>
+<text x="490" y="242" font-size="26" class="b" text-anchor="start" xml:space="preserve">成立</text>
+<text x="390" y="274" font-size="26" class="" text-anchor="start" xml:space="preserve">x 變 2</text>
+<text x="390" y="318" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第 3 次檢查</text>
+<text x="390" y="354" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">2 &lt; 2</text>
+<text x="490" y="354" font-size="26" class="b" text-anchor="start" xml:space="preserve">不成立</text>
+<text x="390" y="386" font-size="26" class="" text-anchor="start" xml:space="preserve">跳到 L2</text>
+<text x="390" y="424" font-size="26" class="b" text-anchor="start" xml:space="preserve">x 最後是 2</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="78" font-size="26" class="b" text-anchor="start" xml:space="preserve">呼叫者</text>
+<text x="8" y="188" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">distance</text>
+<text x="8" y="298" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">getx</text>
+<text x="148" y="24" font-size="26" class="muted" text-anchor="start" xml:space="preserve">THIS 的值，由左到右</text>
+<line x1="248" y1="68" x2="520" y2="68" class="line thin dash"/>
+<line x1="148" y1="178" x2="238" y2="178" class="line thin dash"/>
+<line x1="342" y1="178" x2="426" y2="178" class="line thin dash"/>
+<line x1="530" y1="178" x2="620" y2="178" class="line thin dash"/>
+<line x1="148" y1="288" x2="332" y2="288" class="line thin dash"/>
+<line x1="436" y1="288" x2="620" y2="288" class="line thin dash"/>
+<rect x="150" y="40" width="92" height="56" rx="8" class="box f-white"/><text x="196.0" y="76.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">原本的</text>
+<rect x="244" y="150" width="92" height="56" rx="8" class="box f-blue"/><text x="290.0" y="187.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">9543</text>
+<rect x="338" y="260" width="92" height="56" rx="8" class="box f-apricot"/><text x="384.0" y="297.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">6012</text>
+<rect x="432" y="150" width="92" height="56" rx="8" class="box f-blue"/><text x="478.0" y="187.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">9543</text>
+<rect x="526" y="40" width="92" height="56" rx="8" class="box f-white"/><text x="572.0" y="76.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">原本的</text>
+<line x1="222" y1="100" x2="262" y2="144" class="line " marker-end="url(#arrow)"/>
+<line x1="316" y1="210" x2="356" y2="254" class="line " marker-end="url(#arrow)"/>
+<line x1="406" y1="256" x2="450" y2="212" class="line dash" marker-end="url(#arrow)"/>
+<line x1="500" y1="146" x2="544" y2="102" class="line dash" marker-end="url(#arrow)"/>
+<text x="8" y="354" font-size="26" class="" text-anchor="start" xml:space="preserve">實線：call，保管舊的 THIS</text>
+<text x="8" y="392" font-size="26" class="" text-anchor="start" xml:space="preserve">虛線：return，還原舊的 THIS</text>
+<text x="8" y="430" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">x - other.getx()</text>
+<text x="270" y="430" font-size="26" class="" text-anchor="start" xml:space="preserve">= 2 - 5 = -3，兩個 x 不會混</text>
+</svg>

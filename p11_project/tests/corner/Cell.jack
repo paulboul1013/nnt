@@ -1,0 +1,44 @@
+/** 測試用：field、static、constructor、method 的各種寫法。 */
+class Cell {
+   field int x, y;
+   static int made;
+   field Cell next;        // field 分兩次宣告，編號要接著數
+   static Cell last;
+
+   constructor Cell new(int ax, int ay) {
+      let x = ax;
+      let y = ay;
+      let made = made + 1;
+      let last = this;
+      return this;
+   }
+
+   function int count() { return made; }
+   function Cell latest() { return last; }
+
+   method int getX() { return x; }
+   method int getY() { return y; }
+   method Cell getNext() { return next; }
+
+   method Cell link(Cell other) {
+      let next = other;
+      return this;
+   }
+
+   method int minus(Cell other) { return x - other.getX(); }
+
+   method int nextX() { return next.getX(); }          // 呼叫 field 物件的 method
+   method int twice() { return getX() + getX(); }      // 沒有點，對自己呼叫
+
+   method int shadow(int x) {                          // 參數和 field 同名，用參數
+      var int y;                                       // 區域變數和 field 同名，用區域變數
+      let y = x + 1;
+      return (y * 100) + getY();                       // field 的 y 沒有被改到
+   }
+
+   method int swap() {                                 // 裡面建立新物件，回來後 THIS 要還在
+      var Cell c;
+      let c = Cell.new(y, x);
+      return (c.getX() * 100) + x;
+   }
+}

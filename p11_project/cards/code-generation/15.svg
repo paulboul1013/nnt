@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="28" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">&quot;Hi&quot;</text>
+<text x="424" y="28" font-size="26" class="muted" text-anchor="start" xml:space="preserve">堆疊</text>
+<text x="560" y="28" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">字串</text>
+<rect x="8" y="44" width="400" height="50" rx="8" class="box f-white"/><text x="208.0" y="78.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push constant 2</text>
+<rect x="424" y="44" width="64" height="50" rx="4" class="box f-cream"/><text x="456.0" y="77.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="8" y="110" width="400" height="50" rx="8" class="box f-purple"/><text x="208.0" y="144.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call String.new 1</text>
+<rect x="424" y="110" width="74" height="50" rx="4" class="box f-yellow"/><text x="461.0" y="143.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">地址</text>
+<rect x="8" y="176" width="400" height="50" rx="8" class="box f-white"/><text x="208.0" y="210.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push constant 72</text>
+<rect x="424" y="176" width="74" height="50" rx="4" class="box f-yellow"/><text x="461.0" y="209.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">地址</text>
+<rect x="502" y="176" width="64" height="50" rx="4" class="box f-cream"/><text x="534.0" y="209.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">72</text>
+<rect x="8" y="242" width="400" height="50" rx="8" class="box f-blue"/><text x="208.0" y="276.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call String.appendChar 2</text>
+<rect x="424" y="242" width="74" height="50" rx="4" class="box f-yellow"/><text x="461.0" y="275.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">地址</text>
+<text x="596" y="276" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">H</text>
+<rect x="8" y="308" width="400" height="50" rx="8" class="box f-white"/><text x="208.0" y="342.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push constant 105</text>
+<rect x="424" y="308" width="74" height="50" rx="4" class="box f-yellow"/><text x="461.0" y="341.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">地址</text>
+<rect x="502" y="308" width="64" height="50" rx="4" class="box f-cream"/><text x="534.0" y="341.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">105</text>
+<text x="596" y="342" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">H</text>
+<rect x="8" y="374" width="400" height="50" rx="8" class="box f-blue"/><text x="208.0" y="408.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call String.appendChar 2</text>
+<rect x="424" y="374" width="74" height="50" rx="4" class="box f-yellow"/><text x="461.0" y="407.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">地址</text>
+<text x="596" y="408" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">Hi</text>
+</svg>

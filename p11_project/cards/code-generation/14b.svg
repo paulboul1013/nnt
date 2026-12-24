@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<rect x="8" y="4" width="116" height="44" rx="8" class="box f-mint"/><text x="66.0" y="35.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">8056</text>
+<text x="66" y="80" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">留在堆疊</text>
+<rect x="144" y="4" width="72" height="44" rx="8" class="box f-blue"/><text x="180.0" y="35.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">17</text>
+<text x="180" y="80" font-size="22" class="mono muted sm" text-anchor="middle" xml:space="preserve">temp 0</text>
+<line x1="224" y1="26" x2="266" y2="26" class="line " marker-end="url(#arrow)"/>
+<rect x="274" y="4" width="116" height="44" rx="8" class="box f-yellow"/><text x="332.0" y="35.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">8056</text>
+<text x="332" y="80" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">最後才設 THAT</text>
+<text x="8" y="124" font-size="26" class="b" text-anchor="start" xml:space="preserve">17 寫進 8056，a[2] 變成 17</text>
+</svg>

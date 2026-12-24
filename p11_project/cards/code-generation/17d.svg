@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="6" width="417" height="130" rx="10" class="box f-white"/>
+<text x="28" y="44" font-size="26" class="b" text-anchor="start" xml:space="preserve">外層</text>
+<rect x="100" y="14" width="80" height="44" rx="8" class="box f-cream"/><text x="140.0" y="45.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">L1</text>
+<rect x="190" y="14" width="80" height="44" rx="8" class="box f-cream"/><text x="230.0" y="45.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">L2</text>
+<rect x="28" y="70" width="381" height="58" rx="6" class="box f-yellow"/>
+<text x="46" y="108" font-size="26" class="b" text-anchor="start" xml:space="preserve">內層</text>
+<rect x="118" y="77" width="80" height="44" rx="8" class="box f-cream"/><text x="158.0" y="108.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">L3</text>
+<rect x="208" y="77" width="80" height="44" rx="8" class="box f-cream"/><text x="248.0" y="108.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">L4</text>
+</svg>

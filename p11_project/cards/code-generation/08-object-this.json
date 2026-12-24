@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "程式碼產生",
+  "stage": "細節",
+  "title": "THIS：現在是哪個物件",
+  "highlight": "哪個物件",
+  "subtitle": "像手上的房卡：同樣說「第 0 個抽屜」，換張卡就換一間",
+  "life": {
+    "emoji": "🏨🔑",
+    "lines": [
+      "房卡寫 9543：",
+      "開的是 9543 的抽屜",
+      "換卡，就換房間"
+    ],
+    "lookup": {
+      "title": "工作單",
+      "rows": [
+        "同樣寫「第 0 個」"
+      ]
+    }
+  },
+  "tech": "08.svg",
+  "body": [
+    "物件就是記憶體裡**連續的幾格**，每個 field 一格。`THIS` 記著第一格的地址。",
+    "`pop pointer 0` 是**換房卡**；`this 0`、`this 1` 是用房卡開抽屜。"
+  ],
+  "example": [
+    "要改用 p2：`push local 1`（p2 的地址），再 `pop pointer 0`",
+    "兩次都是 `push this 0`，結果卻不同，因為 THIS 換了"
+  ]
+}

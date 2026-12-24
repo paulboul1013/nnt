@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="2" width="338" height="48" rx="8" class="box f-cream"/><text x="177.0" y="35.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">Square.new(0, 0, 30)</text>
+<text x="362" y="36" font-size="26" class="b" text-anchor="start" xml:space="preserve">查不到，是類別名</text>
+<path d="M 28 54 V 86 H 52" class="line thin" marker-end="url(#arrow)"/>
+<rect x="60" y="63" width="148" height="46" rx="8" class="box f-white"/><text x="134.0" y="95.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">0、0、30</text>
+<rect x="216" y="63" width="291" height="46" rx="8" class="box f-white"/><text x="361.5" y="95.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Square.new 3</text>
+<line x1="8" y1="130" x2="620" y2="130" class="line thin dash"/>
+<rect x="8" y="152" width="260" height="48" rx="8" class="box f-cream"/><text x="138.0" y="185.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">square.moveUp()</text>
+<text x="284" y="186" font-size="26" class="b" text-anchor="start" xml:space="preserve">查得到，是變數</text>
+<path d="M 28 204 V 236 H 52" class="line thin" marker-end="url(#arrow)"/>
+<rect x="60" y="213" width="197" height="46" rx="8" class="box f-blue"/><text x="158.5" y="245.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push this 0</text>
+<rect x="265" y="213" width="338" height="46" rx="8" class="box f-white"/><text x="434.0" y="245.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Square.moveUp 1</text>
+<line x1="8" y1="280" x2="620" y2="280" class="line thin dash"/>
+<rect x="8" y="302" width="118" height="48" rx="8" class="box f-cream"/><text x="67.0" y="335.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">draw()</text>
+<text x="142" y="336" font-size="26" class="b" text-anchor="start" xml:space="preserve">沒有點，對自己做</text>
+<path d="M 28 354 V 386 H 52" class="line thin" marker-end="url(#arrow)"/>
+<rect x="60" y="363" width="244" height="46" rx="8" class="box f-yellow"/><text x="182.0" y="395.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push pointer 0</text>
+<rect x="312" y="363" width="307" height="46" rx="8" class="box f-white"/><text x="465.5" y="395.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Square.draw 1</text>
+</svg>

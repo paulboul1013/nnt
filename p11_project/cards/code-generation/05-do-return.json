@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "程式碼產生",
+  "stage": "機制",
+  "title": "每次呼叫都會留下一個值",
+  "highlight": "留下一個值",
+  "subtitle": "像服務生回來時，托盤上一定有一張回條",
+  "life": {
+    "emoji": "🧾🗑️",
+    "lines": [
+      "有結果：寫在回條",
+      "沒結果：給張空白的",
+      "不需要就丟掉"
+    ],
+    "lookup": {
+      "title": "不丟會怎樣",
+      "rows": [
+        "托盤越疊越高"
+      ]
+    }
+  },
+  "tech": "05.svg",
+  "body": [
+    "VM 規定函式一定要回傳，所以 `return;` 翻成 `push constant 0`、`return`。",
+    "`do` 不需要結果，所以呼叫完**一律**接 `pop temp 0`，不管對方是不是 void。"
+  ],
+  "example": [
+    "`let y = Math.sqrt(x);` 需要結果，所以接的是 `pop local 1`（y）",
+    "漏掉 `pop temp 0` 的 `do` 放在迴圈裡，堆疊會一直長高"
+  ]
+}

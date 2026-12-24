@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="10" width="417" height="50" rx="8" class="box f-white"/><text x="218.5" y="44.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">function Point.distance 2</text>
+<rect x="10" y="78" width="417" height="50" rx="8" class="box f-white"/><text x="218.5" y="112.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Point.distance 2</text>
+</svg>

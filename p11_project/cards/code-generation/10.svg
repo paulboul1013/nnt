@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="34" font-size="26" class="mono" text-anchor="start" xml:space="preserve">let d =</text>
+<rect x="134" y="6" width="60" height="44" rx="8" class="box f-blue"/><text x="164.0" y="37.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">p1</text>
+<text x="206" y="34" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">.distance(</text>
+<rect x="376" y="6" width="60" height="44" rx="8" class="box f-apricot"/><text x="406.0" y="37.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">p2</text>
+<text x="448" y="34" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">);</text>
+<path d="M 164 54 V 92" class="line thin" marker-end="url(#arrow)"/>
+<path d="M 406 54 V 175 H 234" class="line thin" marker-end="url(#arrow)"/>
+<rect x="8" y="100" width="212" height="46" rx="8" class="box f-blue"/><text x="114.0" y="132.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push local 0</text>
+<rect x="8" y="152" width="212" height="46" rx="8" class="box f-apricot"/><text x="114.0" y="184.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push local 1</text>
+<rect x="8" y="204" width="370" height="46" rx="8" class="box f-white"/><text x="193.0" y="236.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Point.distance 2</text>
+<text x="396" y="236" font-size="26" class="b" text-anchor="start" xml:space="preserve">引數 1 個變 2 個</text>
+<line x1="8" y1="270" x2="620" y2="270" class="line thin dash"/>
+<text x="8" y="304" font-size="26" class="b" text-anchor="start" xml:space="preserve">進到 distance 裡面</text>
+<rect x="8" y="320" width="180" height="46" rx="8" class="box f-blue"/><text x="98.0" y="352.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">argument 0</text>
+<text x="206" y="352" font-size="26" class="" text-anchor="start" xml:space="preserve">9543（p1）</text>
+<rect x="8" y="374" width="180" height="46" rx="8" class="box f-apricot"/><text x="98.0" y="406.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">argument 1</text>
+<text x="206" y="406" font-size="26" class="" text-anchor="start" xml:space="preserve">6012（p2）</text>
+<text x="620" y="304" font-size="26" class="muted" text-anchor="end" xml:space="preserve">開頭固定兩行</text>
+<rect x="360" y="320" width="260" height="46" rx="8" class="box f-yellow"/><text x="490.0" y="352.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push argument 0</text>
+<rect x="360" y="374" width="260" height="46" rx="8" class="box f-yellow"/><text x="490.0" y="406.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop pointer 0</text>
+</svg>

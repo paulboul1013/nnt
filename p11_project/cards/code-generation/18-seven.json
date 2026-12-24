@@ -1,0 +1,70 @@
+{
+  "type": "terminal",
+  "section": "程式碼產生",
+  "stage": "實戰",
+  "title": "讀懂第一個 .vm",
+  "highlight": "讀懂",
+  "subtitle": "官方測試 Seven：do Output.printInt(1 + (2 * 3));",
+  "command": "cat Seven/Main.vm",
+  "output": [
+    {
+      "text": "function Main.main 0",
+      "mark": 1
+    },
+    {
+      "text": "push constant 1",
+      "mark": 2
+    },
+    "push constant 2",
+    "push constant 3",
+    {
+      "text": "call Math.multiply 2",
+      "mark": 3,
+      "hl": true
+    },
+    "add",
+    "call Output.printInt 1",
+    {
+      "text": "pop temp 0",
+      "mark": 4,
+      "hl": true
+    },
+    "push constant 0",
+    "return"
+  ],
+  "notes": [
+    {
+      "mark": 1,
+      "title": "0 個區域變數",
+      "lines": [
+        "main 裡沒有 var，",
+        "所以最後的數字是 0。"
+      ]
+    },
+    {
+      "mark": 2,
+      "title": "三個數字先放好",
+      "lines": [
+        "堆疊變成 1、2、3，",
+        "運算子排在後面。"
+      ]
+    },
+    {
+      "mark": 3,
+      "title": "乘法是一次呼叫",
+      "lines": [
+        "2 和 3 換成 6，",
+        "add 再得到 7。"
+      ]
+    },
+    {
+      "mark": 4,
+      "title": "do 丟掉回傳值",
+      "lines": [
+        "最後兩行是 return;",
+        "補 0 再回去。"
+      ]
+    }
+  ],
+  "body": "這是官方編譯器的真實輸出，也是投影片 p112 的標準答案。"
+}

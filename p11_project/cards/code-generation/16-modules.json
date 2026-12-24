@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "程式碼產生",
+  "stage": "細節",
+  "title": "四個模組，各做一件事",
+  "highlight": "各做一件事",
+  "subtitle": "像櫃台分工：有人念單字、有人查簿子、有人抄工作單",
+  "life": {
+    "emoji": "🧑‍💼✍️",
+    "lines": [
+      "念單字的：「x」",
+      "櫃台翻登記簿",
+      "抄寫員寫下一行"
+    ],
+    "lookup": {
+      "title": "櫃台",
+      "rows": [
+        "只負責決定順序"
+      ]
+    }
+  },
+  "tech": "16.svg",
+  "body": [
+    "`CompilationEngine` 是主角：拿 token、查符號表，再叫 `VMWriter` 寫。",
+    "把「寫指令」獨立出來，格式只要寫對一次，拼錯字的機會也少很多。"
+  ],
+  "example": [
+    "圖中是處理 `(x + y) * 2` 的第一個 `x`，最後寫進 `Main.vm`",
+    "主程式 `JackCompiler` 負責找檔案，一個 `.jack` 產生一個 `.vm`"
+  ]
+}

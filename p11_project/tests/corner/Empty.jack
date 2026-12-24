@@ -1,0 +1,5 @@
+/** 沒有任何 field 的類別，也能建立物件。 */
+class Empty {
+   constructor Empty new() { return this; }
+   method int seven() { return 7; }
+}

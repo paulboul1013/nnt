@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "程式碼產生",
+  "stage": "總覽",
+  "title": "編譯器要怎麼一關一關過？",
+  "highlight": "一關一關",
+  "subtitle": "照官方順序，每一關多一點新能力",
+  "steps": [
+    {
+      "icon": "💾",
+      "action": "備份 p10",
+      "result": "留一份原版",
+      "color": "white"
+    },
+    {
+      "icon": "📒",
+      "action": "符號表",
+      "result": "先印出來檢查",
+      "color": "yellow"
+    },
+    {
+      "icon": "🧮",
+      "action": "運算式",
+      "result": "Seven",
+      "color": "mint"
+    },
+    {
+      "icon": "🔀",
+      "action": "變數和跳躍",
+      "result": "ConvertToBin",
+      "color": "mint"
+    },
+    {
+      "icon": "🏨",
+      "action": "物件",
+      "result": "Square",
+      "color": "blue"
+    },
+    {
+      "icon": "📬",
+      "action": "陣列和字串",
+      "result": "Average",
+      "color": "apricot"
+    },
+    {
+      "icon": "🏓",
+      "action": "static",
+      "result": "Pong",
+      "color": "purple"
+    },
+    {
+      "icon": "🧩",
+      "action": "陣列包陣列",
+      "result": "ComplexArrays",
+      "color": "apricot"
+    }
+  ],
+  "body": [
+    "每一關都做同樣四步：**編譯 → 看 `.vm` → 放進模擬器跑 → 不對就改編譯器**。",
+    "官方測試程式保證沒有錯，所以結果不對，一定是編譯器的問題。"
+  ],
+  "example": [
+    "第 5 關需要圖卡 08–12，第 6 關需要圖卡 13–15",
+    "`static` 只有 Pong 用到，前面全過也不代表它是對的"
+  ]
+}

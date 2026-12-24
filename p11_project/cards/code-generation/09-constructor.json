@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "程式碼產生",
+  "stage": "細節",
+  "title": "constructor：編譯器先借地",
+  "highlight": "先借地",
+  "subtitle": "像辦入住：先安排空房、拿到房卡，才搬行李進去",
+  "life": {
+    "emoji": "🛏️🧳",
+    "lines": [
+      "要一間有兩格的房",
+      "拿到 9543 的房卡",
+      "放好行李，交出卡"
+    ],
+    "lookup": {
+      "title": "客人只說",
+      "rows": [
+        "「我要入住」"
+      ]
+    }
+  },
+  "tech": "09.svg",
+  "body": [
+    "Jack 程式裡沒有一行在要記憶體，前三行是**編譯器自動加上**的。",
+    "要幾格，看類別有幾個 **field**；`static` 不住在物件裡，不能算進去。"
+  ],
+  "example": [
+    "`let p1 = Point.new(2, 3);` 做完，p1 裝的就是 9543",
+    "最後的 `push pointer 0`，來自你自己寫的 `return this;`"
+  ]
+}

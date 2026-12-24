@@ -1,0 +1,44 @@
+{
+  "type": "compare",
+  "section": "程式碼產生",
+  "stage": "陷阱",
+  "title": "手指只有一根，別太早用",
+  "highlight": "別太早用",
+  "subtitle": "同一句 let a[i] = b[j]; 先指左邊，或最後才指左邊",
+  "life": {
+    "items": [
+      {
+        "emoji": "👈",
+        "name": "太早指",
+        "color": "apricot",
+        "line": "指好又移走，就忘了"
+      },
+      {
+        "emoji": "📝",
+        "name": "最後指",
+        "color": "blue",
+        "line": "先抄下來，最後再指"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "太早指",
+      "color": "apricot",
+      "tech": "14a.svg"
+    },
+    {
+      "name": "最後指",
+      "color": "blue",
+      "tech": "14b.svg"
+    }
+  ],
+  "body": [
+    "讀 `b[j]` 也要用 THAT，會把剛設好的左邊地址**蓋掉**，而且不會出現錯誤訊息。",
+    "解法：`pop temp 0`、`pop pointer 1`、`push temp 0`、`pop that 0`。"
+  ],
+  "example": [
+    "a 從 8054 開始、i = 2；b 從 8070 開始、j = 3；b[3] 是 17",
+    "投影片 p78 說最後要輸出 6 個指令，其實是上面這 **4 個**"
+  ]
+}

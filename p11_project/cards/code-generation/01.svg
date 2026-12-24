@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="134" y="0" width="360" height="50" rx="8" class="box f-cream"/><text x="314.0" y="34.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let v = g + r2;</text>
+<line x1="314" y1="54" x2="314" y2="84" class="line " marker-end="url(#arrow)"/>
+<rect x="8" y="90" width="612" height="104" rx="10" class="box f-cream"/>
+<rect x="28" y="112" width="236" height="60" rx="8" class="box f-white"/><text x="146.0" y="151.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">看懂結構</text>
+<line x1="270" y1="142" x2="352" y2="142" class="line " marker-end="url(#arrow)"/>
+<rect x="360" y="112" width="240" height="60" rx="8" class="box f-yellow"/><text x="480.0" y="151.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">寫成指令</text>
+<text x="146" y="226" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">p10 已經做好</text>
+<text x="480" y="226" font-size="26" class="b" text-anchor="middle" xml:space="preserve">p11 要寫的</text>
+<line x1="146" y1="240" x2="146" y2="272" class="line dash" marker-end="url(#arrow)"/>
+<line x1="480" y1="240" x2="480" y2="272" class="line " marker-end="url(#arrow)"/>
+<rect x="8" y="280" width="276" height="156" rx="10" class="box f-white"/>
+<text x="24" y="316" font-size="26" class="mono faint" text-anchor="start" xml:space="preserve">&lt;letStatement&gt;</text>
+<text x="24" y="352" font-size="26" class="mono faint" text-anchor="start" xml:space="preserve">  &lt;keyword&gt; let</text>
+<text x="24" y="388" font-size="26" class="mono faint" text-anchor="start" xml:space="preserve">  …</text>
+<text x="24" y="424" font-size="26" class="muted" text-anchor="start" xml:space="preserve">XML：不再輸出</text>
+<rect x="344" y="280" width="276" height="156" rx="10" class="box f-white"/>
+<text x="364" y="314" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">push local 1</text>
+<text x="364" y="350" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">push local 2</text>
+<text x="364" y="386" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">add</text>
+<text x="364" y="422" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">pop local 0</text>
+</svg>

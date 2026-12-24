@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="96" y="28" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">x = -3</text>
+<text x="532" y="28" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">x = 5</text>
+<rect x="206" y="44" width="216" height="42" rx="8" class="box f-white"/><text x="314.0" y="74.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">x &lt; 0 嗎？</text>
+<rect x="206" y="94" width="216" height="42" rx="8" class="box f-yellow"/><text x="314.0" y="124.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">not</text>
+<rect x="206" y="144" width="216" height="42" rx="8" class="box f-yellow"/><text x="314.0" y="174.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">if-goto L1</text>
+<rect x="206" y="194" width="216" height="42" rx="8" class="box f-mint"/><text x="314.0" y="224.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let y = 0;</text>
+<rect x="206" y="244" width="216" height="42" rx="8" class="box f-yellow"/><text x="314.0" y="274.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">goto L2</text>
+<rect x="206" y="294" width="216" height="42" rx="8" class="box f-cream"/><text x="314.0" y="324.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">label L1</text>
+<rect x="206" y="344" width="216" height="42" rx="8" class="box f-mint"/><text x="314.0" y="374.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">let y = 1;</text>
+<rect x="206" y="394" width="216" height="42" rx="8" class="box f-cream"/><text x="314.0" y="424.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">label L2</text>
+<line x1="170" y1="65" x2="170" y2="265" class="line "/>
+<circle cx="170" cy="65" r="8" class="box f-ink"/>
+<circle cx="170" cy="115" r="8" class="box f-ink"/>
+<circle cx="170" cy="165" r="8" class="box f-ink"/>
+<circle cx="170" cy="215" r="8" class="box f-ink"/>
+<circle cx="170" cy="265" r="8" class="box f-ink"/>
+<line x1="170" y1="415" x2="170" y2="415" class="line "/>
+<circle cx="170" cy="415" r="8" class="box f-ink"/>
+<path d="M 160 265 H 110 V 415 H 152" class="line dash" marker-end="url(#arrow)"/>
+<line x1="458" y1="65" x2="458" y2="165" class="line "/>
+<circle cx="458" cy="65" r="8" class="box f-ink"/>
+<circle cx="458" cy="115" r="8" class="box f-ink"/>
+<circle cx="458" cy="165" r="8" class="box f-ink"/>
+<line x1="458" y1="315" x2="458" y2="415" class="line "/>
+<circle cx="458" cy="315" r="8" class="box f-ink"/>
+<circle cx="458" cy="365" r="8" class="box f-ink"/>
+<circle cx="458" cy="415" r="8" class="box f-ink"/>
+<path d="M 468 165 H 518 V 315 H 476" class="line dash" marker-end="url(#arrow)"/>
+<text x="92" y="145" font-size="26" class="b" text-anchor="middle" xml:space="preserve">成立</text>
+<text x="92" y="179" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">不跳</text>
+<text x="534" y="75" font-size="26" class="b" text-anchor="middle" xml:space="preserve">不成立</text>
+<text x="570" y="249" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">跳過</text>
+<text x="54" y="349" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">跳過</text>
+</svg>

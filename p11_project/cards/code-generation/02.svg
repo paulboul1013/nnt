@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="34" font-size="26" class="b" text-anchor="start" xml:space="preserve">類別表</text>
+<text x="126" y="34" font-size="26" class="muted" text-anchor="start" xml:space="preserve">整個類別共用</text>
+<rect x="8" y="48" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="79.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">x</text>
+<rect x="194" y="48" width="180" height="44" rx="8" class="box f-blue"/><text x="284.0" y="79.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">this 0</text>
+<text x="390" y="79" font-size="26" class="mono" text-anchor="start" xml:space="preserve">field int x, y;</text>
+<rect x="8" y="97" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="128.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">y</text>
+<rect x="194" y="97" width="180" height="44" rx="8" class="box f-blue"/><text x="284.0" y="128.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">this 1</text>
+<rect x="8" y="146" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="177.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pointCount</text>
+<rect x="194" y="146" width="180" height="44" rx="8" class="box f-purple"/><text x="284.0" y="177.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">static 0</text>
+<text x="390" y="177" font-size="26" class="muted" text-anchor="start" xml:space="preserve">static，另外數</text>
+<text x="8" y="229" font-size="26" class="b" text-anchor="start" xml:space="preserve">子程式表</text>
+<text x="126" y="229" font-size="26" class="muted" text-anchor="start" xml:space="preserve">每個子程式重新建一張</text>
+<rect x="8" y="243" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="274.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">this</text>
+<rect x="194" y="243" width="180" height="44" rx="8" class="box f-apricot"/><text x="284.0" y="274.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">argument 0</text>
+<text x="390" y="274" font-size="26" class="muted" text-anchor="start" xml:space="preserve">編譯器自動加</text>
+<rect x="8" y="292" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="323.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">other</text>
+<rect x="194" y="292" width="180" height="44" rx="8" class="box f-apricot"/><text x="284.0" y="323.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">argument 1</text>
+<text x="390" y="323" font-size="26" class="mono" text-anchor="start" xml:space="preserve">Point other</text>
+<rect x="8" y="341" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="372.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">dx</text>
+<rect x="194" y="341" width="180" height="44" rx="8" class="box f-mint"/><text x="284.0" y="372.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">local 0</text>
+<text x="390" y="372" font-size="26" class="mono" text-anchor="start" xml:space="preserve">var int dx, dy;</text>
+<rect x="8" y="390" width="180" height="44" rx="8" class="box f-white"/><text x="98.0" y="421.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">dy</text>
+<rect x="194" y="390" width="180" height="44" rx="8" class="box f-mint"/><text x="284.0" y="421.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">local 1</text>
+</svg>

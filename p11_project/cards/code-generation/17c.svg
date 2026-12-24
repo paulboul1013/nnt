@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="20" y="10" width="130" height="50" rx="8" class="box f-blue"/><text x="85.0" y="44.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">FIELD</text>
+<line x1="160" y1="35" x2="236" y2="35" class="line " marker-end="url(#arrow)"/>
+<rect x="248" y="10" width="130" height="50" rx="8" class="box f-blue"/><text x="313.0" y="44.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">this</text>
+<rect x="20" y="78" width="130" height="50" rx="8" class="box f-mint"/><text x="85.0" y="112.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">VAR</text>
+<line x1="160" y1="103" x2="236" y2="103" class="line " marker-end="url(#arrow)"/>
+<rect x="248" y="78" width="130" height="50" rx="8" class="box f-mint"/><text x="313.0" y="112.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">local</text>
+</svg>

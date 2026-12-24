@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="96" y="2.0" width="326" height="42" rx="8" class="box f-yellow"/><text x="259.0" y="32.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push constant 2</text>
+<text x="438" y="32.0" font-size="26" class="" text-anchor="start" xml:space="preserve">x、y 共兩格</text>
+<rect x="96" y="50.5" width="326" height="42" rx="8" class="box f-yellow"/><text x="259.0" y="80.6" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">call Memory.alloc 1</text>
+<text x="438" y="80.5" font-size="26" class="" text-anchor="start" xml:space="preserve">借到 9543</text>
+<rect x="96" y="99.0" width="326" height="42" rx="8" class="box f-yellow"/><text x="259.0" y="129.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop pointer 0</text>
+<text x="438" y="129.0" font-size="26" class="" text-anchor="start" xml:space="preserve">THIS = 9543</text>
+<rect x="96" y="147.5" width="326" height="42" rx="8" class="box f-apricot"/><text x="259.0" y="177.6" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push argument 0</text>
+<text x="438" y="177.5" font-size="26" class="mono" text-anchor="start" xml:space="preserve">let x = ax;</text>
+<rect x="96" y="196.0" width="326" height="42" rx="8" class="box f-blue"/><text x="259.0" y="226.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop this 0</text>
+<text x="438" y="226.0" font-size="26" class="" text-anchor="start" xml:space="preserve">9543 放 2</text>
+<rect x="96" y="244.5" width="326" height="42" rx="8" class="box f-apricot"/><text x="259.0" y="274.6" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push argument 1</text>
+<text x="438" y="274.5" font-size="26" class="mono" text-anchor="start" xml:space="preserve">let y = ay;</text>
+<rect x="96" y="293.0" width="326" height="42" rx="8" class="box f-blue"/><text x="259.0" y="323.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop this 1</text>
+<text x="438" y="323.0" font-size="26" class="" text-anchor="start" xml:space="preserve">9544 放 3</text>
+<rect x="96" y="341.5" width="326" height="42" rx="8" class="box f-white"/><text x="259.0" y="371.6" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push pointer 0</text>
+<text x="438" y="371.5" font-size="26" class="mono" text-anchor="start" xml:space="preserve">return this;</text>
+<rect x="96" y="390.0" width="326" height="42" rx="8" class="box f-white"/><text x="259.0" y="420.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">return</text>
+<text x="438" y="420.0" font-size="26" class="" text-anchor="start" xml:space="preserve">交出 9543</text>
+<path d="M 84 6.0 H 72 V 137.0 H 84" class="line thin"/>
+<text x="36" y="65.5" font-size="26" class="b" text-anchor="middle" xml:space="preserve">自動</text>
+<text x="36" y="97.5" font-size="26" class="b" text-anchor="middle" xml:space="preserve">加上</text>
+<path d="M 84 151.5 H 72 V 428.0 H 84" class="line thin"/>
+<text x="36" y="283.75" font-size="26" class="b" text-anchor="middle" xml:space="preserve">你的</text>
+<text x="36" y="315.75" font-size="26" class="b" text-anchor="middle" xml:space="preserve">程式</text>
+</svg>

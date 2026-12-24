@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="34" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">a</text>
+<rect x="34" y="6" width="100" height="46" rx="8" class="box f-mint"/><text x="84.0" y="38.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">8054</text>
+<line x1="140" y1="29" x2="182" y2="78" class="line thin" marker-end="url(#arrow)"/>
+<rect x="190" y="84" width="84" height="50" rx="2" class="box f-white"/><text x="232.0" y="118.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve"></text>
+<text x="232" y="162" font-size="24" class="mono muted sm" text-anchor="middle" xml:space="preserve">8054</text>
+<rect x="274" y="84" width="84" height="50" rx="2" class="box f-white"/><text x="316.0" y="118.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve"></text>
+<text x="316" y="162" font-size="24" class="mono muted sm" text-anchor="middle" xml:space="preserve">8055</text>
+<rect x="358" y="84" width="84" height="50" rx="2" class="box f-yellow"/><text x="400.0" y="118.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">17</text>
+<text x="400" y="162" font-size="24" class="mono muted sm" text-anchor="middle" xml:space="preserve">8056</text>
+<rect x="442" y="84" width="84" height="50" rx="2" class="box f-white"/><text x="484.0" y="118.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve"></text>
+<text x="484" y="162" font-size="24" class="mono muted sm" text-anchor="middle" xml:space="preserve">8057</text>
+<rect x="526" y="84" width="84" height="50" rx="2" class="box f-white"/><text x="568.0" y="118.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve"></text>
+<text x="568" y="162" font-size="24" class="mono muted sm" text-anchor="middle" xml:space="preserve">8058</text>
+<text x="312" y="34" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">THAT</text>
+<rect x="328" y="6" width="100" height="46" rx="8" class="box f-yellow"/><text x="378.0" y="38.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">8056</text>
+<line x1="400" y1="56" x2="400" y2="78" class="line " marker-end="url(#arrow)"/>
+<text x="8" y="206" font-size="26" class="b" text-anchor="start" xml:space="preserve">先指好</text>
+<text x="100" y="206" font-size="26" class="muted" text-anchor="start" xml:space="preserve">地址 = 起點 + 第幾個</text>
+<rect x="8" y="220" width="212" height="46" rx="8" class="box f-mint"/><text x="114.0" y="252.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push local 0</text>
+<text x="232" y="252" font-size="26" class="mono" text-anchor="start" xml:space="preserve">8054</text>
+<rect x="324" y="220" width="260" height="46" rx="8" class="box f-white"/><text x="454.0" y="252.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push constant 2</text>
+<rect x="8" y="274" width="71" height="46" rx="8" class="box f-white"/><text x="43.5" y="306.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">add</text>
+<text x="94" y="306" font-size="26" class="mono" text-anchor="start" xml:space="preserve">8054 + 2 = 8056</text>
+<rect x="372" y="274" width="228" height="46" rx="8" class="box f-yellow"/><text x="486.0" y="306.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop pointer 1</text>
+<text x="8" y="362" font-size="26" class="b" text-anchor="start" xml:space="preserve">再寫入</text>
+<text x="100" y="362" font-size="26" class="muted" text-anchor="start" xml:space="preserve">把 x（17）放進手指的那格</text>
+<rect x="8" y="378" width="212" height="46" rx="8" class="box f-mint"/><text x="114.0" y="410.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">push local 1</text>
+<text x="232" y="410" font-size="26" class="mono" text-anchor="start" xml:space="preserve">17</text>
+<rect x="324" y="378" width="181" height="46" rx="8" class="box f-yellow"/><text x="414.5" y="410.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">pop that 0</text>
+</svg>

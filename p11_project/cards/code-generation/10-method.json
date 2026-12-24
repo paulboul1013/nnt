@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "程式碼產生",
+  "stage": "細節",
+  "title": "method：偷偷多傳一個物件",
+  "highlight": "多傳一個",
+  "subtitle": "像請人打掃：除了交代工作，還得先遞上房卡",
+  "life": {
+    "emoji": "🧹🔑",
+    "lines": [
+      "「請打掃」",
+      "「哪一間？」",
+      "先遞房卡，再交代"
+    ],
+    "lookup": {
+      "title": "服務生",
+      "rows": [
+        "第一步先換上房卡"
+      ]
+    }
+  },
+  "tech": "10.svg",
+  "body": [
+    "所有 Point 共用同一份 `distance`，所以呼叫時要把**物件的地址**放在第一個。",
+    "method 開頭固定兩行，把收到的地址放進 THIS，之後 `x` 才是 p1 的 x。"
+  ],
+  "example": [
+    "`p1.distance(p2)` 等於 `Point.distance(p1, p2)`",
+    "method 自己的第一個參數，因此變成 `argument 1`"
+  ]
+}

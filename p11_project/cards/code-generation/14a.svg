@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<rect x="8" y="4" width="116" height="44" rx="8" class="box f-white"/><text x="66.0" y="35.1" font-size="26" class="mono faint" text-anchor="middle" xml:space="preserve">8056</text>
+<text x="66" y="80" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">a[2] 的地址</text>
+<line x1="130" y1="26" x2="214" y2="26" class="line " marker-end="url(#arrow)"/>
+<text x="172" y="60" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">蓋掉</text>
+<rect x="222" y="4" width="116" height="44" rx="8" class="box f-yellow"/><text x="280.0" y="35.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">8073</text>
+<text x="280" y="80" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">b[3] 的地址</text>
+<text x="352" y="36" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">← THAT</text>
+<text x="8" y="124" font-size="26" class="b" text-anchor="start" xml:space="preserve">17 寫回 8073，a[2] 還是舊的 4</text>
+</svg>
