@@ -1,0 +1,45 @@
+/** 系統：開機、停止、等待、報錯。 */
+class Sys {
+
+    /** 開機程式 call 的第一個函式。Memory 一定要最先，因為後面幾個的 init 都要借記憶體。 */
+    function void init() {
+        do Memory.init();
+        do Math.init();
+        do Screen.init();
+        do Output.init();
+        do Keyboard.init();
+        do Main.main();
+        do Sys.halt();
+        return;
+    }
+
+    /** Hack 沒有停止的指令，只能原地繞圈。 */
+    function void halt() {
+        while (true) { }
+        return;
+    }
+
+    /** 空轉大約 duration 毫秒。550 圈是在官方桌面版模擬器上試出來的，電腦快慢不同就要調整。
+        要用兩層迴圈，因為 duration * 550 很容易超過 32767。 */
+    function void wait(int duration) {
+        var int i;
+        if (duration < 0) { do Sys.error(1); }
+        while (duration > 0) {
+            let i = 550;
+            while (i > 0) { let i = i - 1; }
+            let duration = duration - 1;
+        }
+        return;
+    }
+
+    /** 印出 ERR 和代碼，然後停住。一個字一個字印，不用字串常數：
+        記憶體用完時也會來到這裡，建立字串會再出錯，變成一直呼叫自己。 */
+    function void error(int errorCode) {
+        do Output.printChar(69);
+        do Output.printChar(82);
+        do Output.printChar(82);
+        do Output.printInt(errorCode);
+        do Sys.halt();
+        return;
+    }
+}

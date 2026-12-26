@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<rect x="4" y="8" width="74" height="50" rx="8" class="box f-blue"/><text x="41.0" y="42.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+3</text>
+<rect x="88" y="8" width="74" height="50" rx="8" class="box f-blue"/><text x="125.0" y="42.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+3</text>
+<rect x="172" y="8" width="74" height="50" rx="8" class="box f-blue"/><text x="209.0" y="42.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+3</text>
+<rect x="256" y="8" width="74" height="50" rx="8" class="box f-blue"/><text x="293.0" y="42.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">+3</text>
+<text x="346" y="42" font-size="26" class="b" text-anchor="start" xml:space="preserve">……</text>
+<text x="4" y="98" font-size="30" class="b" text-anchor="start" xml:space="preserve">10000 圈</text>
+<text x="4" y="136" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">y 變大兩倍，圈數也變兩倍</text>
+</svg>

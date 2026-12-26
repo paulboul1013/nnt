@@ -1,0 +1,84 @@
+/** 記憶體：讀寫任何一格 RAM，以及借還 heap（RAM[2048] 到 RAM[16383]）。
+
+    每一塊前面都有 2 格標籤：ram[塊] 是下一塊空地的地址（0 代表沒有了），ram[塊 + 1] 是這塊能用幾格。
+    空地名單照地址由小到大排，歸還時才能馬上和相鄰的空地合併，heap 不會越用越碎。 */
+class Memory {
+
+    static Array ram;      // 起點是 0 的陣列，所以 ram[i] 就是 RAM 第 i 格
+    static int freeList;   // 第一塊空地的地址，0 代表全部借出去了
+
+    function void init() {
+        let ram = 0;
+        let freeList = 2048;
+        let ram[freeList] = 0;
+        let ram[freeList + 1] = 14334;   // 16384 - 2048，再扣掉標籤 2 格
+        return;
+    }
+
+    function int peek(int address) {
+        return ram[address];
+    }
+
+    function void poke(int address, int value) {
+        let ram[address] = value;
+        return;
+    }
+
+    /** 找第一塊夠大的空地（first fit），回傳標籤後面那一格的地址。 */
+    function int alloc(int size) {
+        var int previous, block;
+        if (size < 0) { do Sys.error(5); }
+        if (size = 0) { let size = 1; }   // 沒有 field 的類別，constructor 會要 0 格
+
+        let block = freeList;
+        while (~(block = 0)) {
+            if (~(ram[block + 1] < size)) {
+                if (ram[block + 1] < (size + 2)) {
+                    // 切完剩下的不夠放標籤：整塊借出去，從名單拿掉
+                    if (previous = 0) { let freeList = ram[block]; }
+                    else { let ram[previous] = ram[block]; }
+                } else {
+                    // 從尾端切一塊。前面剩下的留在名單裡，只有大小變了
+                    let ram[block + 1] = ram[block + 1] - (size + 2);
+                    let block = block + 2 + ram[block + 1];
+                    let ram[block + 1] = size;
+                }
+                return block + 2;
+            }
+            let previous = block;
+            let block = ram[block];
+        }
+        do Sys.error(6);
+        return 0;
+    }
+
+    /** 照地址插回空地名單，再和前後相鄰的空地合併。 */
+    function void deAlloc(Array o) {
+        var int previous, block, next;
+        let block = o - 2;
+        let next = freeList;
+        while (~(next = 0) & (next < block)) {
+            let previous = next;
+            let next = ram[next];
+        }
+        let ram[block] = next;
+        do Memory.join(block);
+        if (previous = 0) { let freeList = block; }
+        else {
+            let ram[previous] = block;
+            do Memory.join(previous);
+        }
+        return;
+    }
+
+    // 如果 block 的尾巴剛好接著名單上的下一塊，就併成一塊。
+    function void join(int block) {
+        var int next;
+        let next = ram[block];
+        if ((block + 2 + ram[block + 1]) = next) {
+            let ram[block] = ram[next];
+            let ram[block + 1] = ram[block + 1] + 2 + ram[next + 1];
+        }
+        return;
+    }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start" xml:space="preserve">數字 → 字串</text>
+<text x="166" y="32" font-size="26" class="muted" text-anchor="start" xml:space="preserve">先處理前面，最後一位最後才接</text>
+<rect x="8" y="48" width="80" height="50" rx="8" class="box f-blue"/><text x="48.0" y="82.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">314</text>
+<line x1="92" y1="73" x2="128" y2="73" class="line thin" marker-end="url(#arrow)"/>
+<rect x="136" y="48" width="64" height="50" rx="8" class="box f-blue"/><text x="168.0" y="82.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">31</text>
+<line x1="204" y1="73" x2="240" y2="73" class="line thin" marker-end="url(#arrow)"/>
+<rect x="248" y="48" width="48" height="50" rx="8" class="box f-blue"/><text x="272.0" y="82.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">3</text>
+<text x="312" y="82" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">每次 / 10，剩一位就停</text>
+<rect x="8" y="130" width="110" height="50" rx="8" class="box f-purple"/><text x="63.0" y="164.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&quot;3&quot;</text>
+<text x="63" y="208" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">3</text>
+<line x1="124" y1="155" x2="176" y2="155" class="line " marker-end="url(#arrow)"/>
+<rect x="184" y="130" width="110" height="50" rx="8" class="box f-purple"/><text x="239.0" y="164.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&quot;31&quot;</text>
+<text x="239" y="208" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">接 1</text>
+<line x1="300" y1="155" x2="352" y2="155" class="line " marker-end="url(#arrow)"/>
+<rect x="360" y="130" width="110" height="50" rx="8" class="box f-purple"/><text x="415.0" y="164.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">&quot;314&quot;</text>
+<text x="415" y="208" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">接 4</text>
+<line x1="8" y1="230" x2="620" y2="230" class="line thin dash"/>
+<text x="8" y="274" font-size="26" class="b" text-anchor="start" xml:space="preserve">字串 → 數字</text>
+<text x="166" y="274" font-size="26" class="muted" text-anchor="start" xml:space="preserve">每讀一個字，舊的乘 10 再加</text>
+<rect x="8" y="290" width="60" height="42" rx="8" class="box f-purple"/><text x="38.0" y="320.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">3</text>
+<text x="84" y="320" font-size="24" class="mono muted sm" text-anchor="start" xml:space="preserve">51 - 48 = 3</text>
+<line x1="262" y1="311" x2="304" y2="311" class="line thin" marker-end="url(#arrow)"/>
+<text x="318" y="320" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">0 × 10 + 3 =</text>
+<rect x="530" y="290" width="80" height="42" rx="8" class="box f-blue"/><text x="570.0" y="320.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="8" y="340" width="60" height="42" rx="8" class="box f-purple"/><text x="38.0" y="370.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">1</text>
+<text x="84" y="370" font-size="24" class="mono muted sm" text-anchor="start" xml:space="preserve">49 - 48 = 1</text>
+<line x1="262" y1="361" x2="304" y2="361" class="line thin" marker-end="url(#arrow)"/>
+<text x="318" y="370" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">3 × 10 + 1 =</text>
+<rect x="530" y="340" width="80" height="42" rx="8" class="box f-blue"/><text x="570.0" y="370.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">31</text>
+<rect x="8" y="390" width="60" height="42" rx="8" class="box f-purple"/><text x="38.0" y="420.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">4</text>
+<text x="84" y="420" font-size="24" class="mono muted sm" text-anchor="start" xml:space="preserve">52 - 48 = 4</text>
+<line x1="262" y1="411" x2="304" y2="411" class="line thin" marker-end="url(#arrow)"/>
+<text x="318" y="420" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">31 × 10 + 4 =</text>
+<rect x="530" y="390" width="80" height="42" rx="8" class="box f-yellow"/><text x="570.0" y="420.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">314</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="10" width="130" height="50" rx="8" class="box f-white"/><text x="75.0" y="44.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">-32768</text>
+<line x1="148" y1="35" x2="226" y2="35" class="line " marker-end="url(#arrow)"/>
+<text x="187" y="24" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">abs</text>
+<rect x="234" y="10" width="130" height="50" rx="8" class="box f-yellow"/><text x="299.0" y="44.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">-32768</text>
+<text x="10" y="112" font-size="26" class="b" text-anchor="start" xml:space="preserve">正的最多到 32767</text>
+</svg>

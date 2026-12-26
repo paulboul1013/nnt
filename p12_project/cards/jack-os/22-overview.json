@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "section": "Jack 作業系統",
+  "stage": "總覽",
+  "title": "八個類別要怎麼一關一關過？",
+  "highlight": "一關一關",
+  "subtitle": "每一關只換一個類別，其他七個先用內建的",
+  "steps": [
+    {
+      "icon": "📦",
+      "action": "Memory",
+      "result": "腳本自動比對",
+      "color": "mint"
+    },
+    {
+      "icon": "🗃️",
+      "action": "Array",
+      "result": "腳本自動比對",
+      "color": "mint"
+    },
+    {
+      "icon": "🧮",
+      "action": "Math",
+      "result": "腳本自動比對",
+      "color": "blue"
+    },
+    {
+      "icon": "🔢",
+      "action": "String",
+      "result": "看 12 行字",
+      "color": "purple"
+    },
+    {
+      "icon": "🔤",
+      "action": "Output",
+      "result": "四角 A B C D",
+      "color": "purple"
+    },
+    {
+      "icon": "🏠",
+      "action": "Screen",
+      "result": "房子和太陽",
+      "color": "apricot"
+    },
+    {
+      "icon": "⌨️",
+      "action": "Keyboard",
+      "result": "四個 ok",
+      "color": "purple"
+    },
+    {
+      "icon": "🌅",
+      "action": "Sys",
+      "result": "等 2 秒",
+      "color": "yellow"
+    }
+  ],
+  "body": [
+    "每一關都是四步：**看測試 → 放進你的類別 → 編譯資料夾 → 載入模擬器**。",
+    "前三關最適合先做：有標準答案，而且後面的類別都會用到它們。"
+  ],
+  "example": [
+    "官方說順序隨意，這是由底層往上疊的建議；`Output` 要自己補上大寫 A",
+    "最後把八個檔案一起放進 Pong，能玩，整台電腦就完成了"
+  ]
+}

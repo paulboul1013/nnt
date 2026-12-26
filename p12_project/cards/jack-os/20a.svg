@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="10" width="230" height="50" rx="8" class="box f-blue"/><text x="125.0" y="43.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">multiply(x, y)</text>
+<path d="M 246 24 L 300 24 L 300 100 L 252 100" class="line " marker-end="url(#arrow)"/>
+<rect x="10" y="78" width="230" height="50" rx="8" class="box f-white"/><text x="125.0" y="111.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">let x = x * 2;</text>
+<path d="M 60 74 L 60 66" class="line " marker-end="url(#arrow)"/>
+<text x="316" y="54" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">又叫到</text>
+<text x="316" y="88" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">自己</text>
+</svg>

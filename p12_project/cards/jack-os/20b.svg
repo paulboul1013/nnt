@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="10" width="150" height="50" rx="8" class="box f-white"/><text x="85.0" y="43.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">182 × 182</text>
+<line x1="168" y1="35" x2="210" y2="35" class="line " marker-end="url(#arrow)"/>
+<rect x="218" y="10" width="209" height="50" rx="8" class="box f-white"/><text x="322.5" y="43.4" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">33124 太大</text>
+<line x1="322" y1="64" x2="322" y2="76" class="line thin" marker-end="url(#arrow)"/>
+<rect x="218" y="80" width="209" height="50" rx="8" class="box f-yellow"/><text x="322.5" y="114.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">-32412</text>
+<text x="10" y="114" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">裝不下就變負</text>
+</svg>

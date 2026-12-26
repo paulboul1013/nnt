@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="8" width="236" height="128" rx="6" class="box f-apricot"/>
+<text x="24" y="40" font-size="22" class="muted sm" text-anchor="start" xml:space="preserve">512 × 256</text>
+<circle cx="216" cy="106" r="7" class="f-ink"/>
+<text x="202" y="114" font-size="22" class="mono b sm" text-anchor="end" xml:space="preserve">(450, 200)</text>
+<text x="268" y="38" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第幾列</text>
+<text x="362" y="38" font-size="26" class="mono" text-anchor="start" xml:space="preserve">200 × 32</text>
+<text x="510" y="38" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">= 6400</text>
+<text x="268" y="82" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第幾塊</text>
+<text x="362" y="82" font-size="26" class="mono" text-anchor="start" xml:space="preserve">450 / 16</text>
+<text x="510" y="82" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">= 28</text>
+<text x="268" y="126" font-size="26" class="muted" text-anchor="start" xml:space="preserve">第幾顆</text>
+<text x="362" y="126" font-size="26" class="" text-anchor="start" xml:space="preserve">剩下的餘數</text>
+<text x="510" y="126" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">= 2</text>
+<text x="8" y="190" font-size="26" class="mono" text-anchor="start" xml:space="preserve">16384 + 6400 + 28 =</text>
+<rect x="326" y="160" width="116" height="46" rx="8" class="box f-yellow"/><text x="384.0" y="192.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">22812</text>
+<line x1="8" y1="226" x2="620" y2="226" class="line thin dash"/>
+<text x="8" y="262" font-size="26" class="b" text-anchor="start" xml:space="preserve">螢幕上看：第 0 顆在最左邊</text>
+<rect x="10" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="48" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="86" y="276" width="38" height="38" class="line thin f-ink"/>
+<rect x="124" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="162" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="200" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="238" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="276" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="314" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="352" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="390" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="428" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="466" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="504" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="542" y="276" width="38" height="38" class="line thin f-white"/>
+<rect x="580" y="276" width="38" height="38" class="line thin f-white"/>
+<line x1="105" y1="344" x2="105" y2="322" class="line thin" marker-end="url(#arrow)"/>
+<text x="122" y="344" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">第 2 顆</text>
+<text x="8" y="388" font-size="26" class="b" text-anchor="start" xml:space="preserve">RAM 裡看：第 0 位在最右邊</text>
+<text x="8" y="428" font-size="28" class="mono faint" text-anchor="start" xml:space="preserve">0000000000000</text>
+<text x="231" y="428" font-size="28" class="mono b" text-anchor="start" xml:space="preserve">1</text>
+<text x="248" y="428" font-size="28" class="mono faint" text-anchor="start" xml:space="preserve">00</text>
+<text x="300" y="428" font-size="28" class="mono b" text-anchor="start" xml:space="preserve">= 4</text>
+</svg>

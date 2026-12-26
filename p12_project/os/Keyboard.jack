@@ -1,0 +1,63 @@
+/** 鍵盤：只有一格 RAM[24576]。按著的時候是那個鍵的代碼，放開是 0。 */
+class Keyboard {
+
+    function void init() {
+        return;   // 沒有東西要準備
+    }
+
+    /** 現在按著的鍵，沒有就是 0。只看一眼，不等待。 */
+    function char keyPressed() {
+        return Memory.peek(24576);
+    }
+
+    // 顯示游標，等一個鍵按下再放開，回傳它的代碼。要不要印出來由呼叫的人決定。
+    function char waitKey() {
+        var char key;
+        do Output.printChar(0);   // 游標是黑色方塊
+        while (key = 0) { let key = Keyboard.keyPressed(); }
+        while (~(Keyboard.keyPressed() = 0)) { }
+        do Output.backSpace();    // 擦掉游標
+        return key;
+    }
+
+    function char readChar() {
+        var char key;
+        let key = Keyboard.waitKey();
+        do Output.printChar(key);
+        return key;
+    }
+
+    /** 讀到換行為止，換行不算在內。最多 80 個字，多打的不理會；刪到空了就不再倒退，不會擦到提示文字。 */
+    function String readLine(String message) {
+        var String line;
+        var char key;
+        do Output.printString(message);
+        let line = String.new(80);
+        let key = Keyboard.waitKey();
+        while (~(key = String.newLine())) {
+            if (key = String.backSpace()) {
+                if (line.length() > 0) {
+                    do line.eraseLastChar();
+                    do Output.backSpace();
+                }
+            } else {
+                if (line.length() < 80) {
+                    do line.appendChar(key);
+                    do Output.printChar(key);
+                }
+            }
+            let key = Keyboard.waitKey();
+        }
+        do Output.println();
+        return line;
+    }
+
+    function int readInt(String message) {
+        var String line;
+        var int value;
+        let line = Keyboard.readLine(message);
+        let value = line.intValue();
+        do line.dispose();
+        return value;
+    }
+}

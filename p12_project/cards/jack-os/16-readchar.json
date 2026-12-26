@@ -1,0 +1,31 @@
+{
+  "type": "concept",
+  "section": "Jack 作業系統",
+  "stage": "機制",
+  "title": "讀一個字：等按下，再等放開",
+  "highlight": "再等放開",
+  "subtitle": "像門鈴：按一次只能算一次，手放開才結束",
+  "life": {
+    "emoji": "🔔👆",
+    "lines": [
+      "「叮——」還按著",
+      "不能算好幾次",
+      "放開了，記一次"
+    ],
+    "lookup": {
+      "title": "為什麼要等",
+      "rows": [
+        "電腦比手指快太多"
+      ]
+    }
+  },
+  "tech": "16.svg",
+  "body": [
+    "鍵盤就是一格 RAM：按著是代碼，放開是 0。`keyPressed` 只**看一眼**。",
+    "`readChar` 多了**兩段等待**，少了第二段，按一下 K 就會讀到一長串 K。"
+  ],
+  "example": [
+    "一層疊一層：`keyPressed` → `readChar` → `readLine` → `readInt`",
+    "倒退鍵是 129：字串刪掉最後一個字，螢幕上的游標也退一格"
+  ]
+}

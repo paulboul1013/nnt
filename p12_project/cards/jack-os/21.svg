@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="4" width="440" height="48" rx="8" class="box f-cream"/><text x="228.0" y="37.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">do Output.printInt(6 * 7);</text>
+<line x1="134" y1="56" x2="134" y2="76" class="line " marker-end="url(#arrow)"/>
+<rect x="8" y="84" width="252" height="50" rx="8" class="box f-blue"/><text x="134.0" y="117.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">Math.multiply</text>
+<text x="276" y="118" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">6、7</text>
+<line x1="368" y1="110" x2="400" y2="110" class="line thin" marker-end="url(#arrow)"/>
+<text x="410" y="118" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">42</text>
+<line x1="134" y1="138" x2="134" y2="152" class="line thin" marker-end="url(#arrow)"/>
+<rect x="8" y="156" width="252" height="50" rx="8" class="box f-purple"/><text x="134.0" y="189.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">String.setInt</text>
+<text x="276" y="190" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">42</text>
+<line x1="368" y1="182" x2="400" y2="182" class="line thin" marker-end="url(#arrow)"/>
+<text x="410" y="190" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">代碼 52、50</text>
+<line x1="134" y1="210" x2="134" y2="224" class="line thin" marker-end="url(#arrow)"/>
+<rect x="8" y="228" width="252" height="50" rx="8" class="box f-purple"/><text x="134.0" y="261.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">Output.printChar</text>
+<text x="276" y="262" font-size="24" class="mono sm" text-anchor="start" xml:space="preserve">52、50</text>
+<line x1="368" y1="254" x2="400" y2="254" class="line thin" marker-end="url(#arrow)"/>
+<text x="410" y="262" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">16 和 30（第一列）</text>
+<line x1="134" y1="282" x2="134" y2="296" class="line thin" marker-end="url(#arrow)"/>
+<rect x="8" y="300" width="252" height="50" rx="8" class="box f-mint"/><text x="134.0" y="333.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">Memory.poke</text>
+<text x="276" y="334" font-size="24" class="mono b sm" text-anchor="start" xml:space="preserve">7696</text>
+<line x1="368" y1="326" x2="400" y2="326" class="line thin" marker-end="url(#arrow)"/>
+<text x="410" y="334" font-size="24" class="b sm" text-anchor="start" xml:space="preserve">寫進螢幕的 RAM</text>
+<line x1="134" y1="354" x2="134" y2="378" class="line " marker-end="url(#arrow)"/>
+<text x="8" y="412" font-size="26" class="b" text-anchor="start" xml:space="preserve">螢幕亮起來</text>
+<rect x="208" y="374" width="7" height="7" class="f-ink"/>
+<rect x="243" y="374" width="7" height="7" class="f-ink"/>
+<rect x="250" y="374" width="7" height="7" class="f-ink"/>
+<rect x="257" y="374" width="7" height="7" class="f-ink"/>
+<rect x="264" y="374" width="7" height="7" class="f-ink"/>
+<rect x="201" y="381" width="7" height="7" class="f-ink"/>
+<rect x="208" y="381" width="7" height="7" class="f-ink"/>
+<rect x="236" y="381" width="7" height="7" class="f-ink"/>
+<rect x="243" y="381" width="7" height="7" class="f-ink"/>
+<rect x="264" y="381" width="7" height="7" class="f-ink"/>
+<rect x="271" y="381" width="7" height="7" class="f-ink"/>
+<rect x="194" y="388" width="7" height="7" class="f-ink"/>
+<rect x="201" y="388" width="7" height="7" class="f-ink"/>
+<rect x="208" y="388" width="7" height="7" class="f-ink"/>
+<rect x="264" y="388" width="7" height="7" class="f-ink"/>
+<rect x="271" y="388" width="7" height="7" class="f-ink"/>
+<rect x="187" y="395" width="7" height="7" class="f-ink"/>
+<rect x="201" y="395" width="7" height="7" class="f-ink"/>
+<rect x="208" y="395" width="7" height="7" class="f-ink"/>
+<rect x="257" y="395" width="7" height="7" class="f-ink"/>
+<rect x="264" y="395" width="7" height="7" class="f-ink"/>
+<rect x="180" y="402" width="7" height="7" class="f-ink"/>
+<rect x="201" y="402" width="7" height="7" class="f-ink"/>
+<rect x="208" y="402" width="7" height="7" class="f-ink"/>
+<rect x="250" y="402" width="7" height="7" class="f-ink"/>
+<rect x="257" y="402" width="7" height="7" class="f-ink"/>
+<rect x="180" y="409" width="7" height="7" class="f-ink"/>
+<rect x="187" y="409" width="7" height="7" class="f-ink"/>
+<rect x="194" y="409" width="7" height="7" class="f-ink"/>
+<rect x="201" y="409" width="7" height="7" class="f-ink"/>
+<rect x="208" y="409" width="7" height="7" class="f-ink"/>
+<rect x="215" y="409" width="7" height="7" class="f-ink"/>
+<rect x="243" y="409" width="7" height="7" class="f-ink"/>
+<rect x="250" y="409" width="7" height="7" class="f-ink"/>
+<rect x="201" y="416" width="7" height="7" class="f-ink"/>
+<rect x="208" y="416" width="7" height="7" class="f-ink"/>
+<rect x="236" y="416" width="7" height="7" class="f-ink"/>
+<rect x="243" y="416" width="7" height="7" class="f-ink"/>
+<rect x="201" y="423" width="7" height="7" class="f-ink"/>
+<rect x="208" y="423" width="7" height="7" class="f-ink"/>
+<rect x="236" y="423" width="7" height="7" class="f-ink"/>
+<rect x="243" y="423" width="7" height="7" class="f-ink"/>
+<rect x="264" y="423" width="7" height="7" class="f-ink"/>
+<rect x="271" y="423" width="7" height="7" class="f-ink"/>
+<rect x="194" y="430" width="7" height="7" class="f-ink"/>
+<rect x="201" y="430" width="7" height="7" class="f-ink"/>
+<rect x="208" y="430" width="7" height="7" class="f-ink"/>
+<rect x="215" y="430" width="7" height="7" class="f-ink"/>
+<rect x="236" y="430" width="7" height="7" class="f-ink"/>
+<rect x="243" y="430" width="7" height="7" class="f-ink"/>
+<rect x="250" y="430" width="7" height="7" class="f-ink"/>
+<rect x="257" y="430" width="7" height="7" class="f-ink"/>
+<rect x="264" y="430" width="7" height="7" class="f-ink"/>
+<rect x="271" y="430" width="7" height="7" class="f-ink"/>
+<text x="316" y="412" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">每個字寫 11 次，一列一次</text>
+</svg>

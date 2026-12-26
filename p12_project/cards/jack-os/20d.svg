@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 139">
+<rect x="10" y="10" width="200" height="50" rx="8" class="box f-mint"/><text x="110.0" y="43.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">Array.new(3)</text>
+<line x1="216" y1="35" x2="242" y2="35" class="line " marker-end="url(#arrow)"/>
+<rect x="248" y="10" width="180" height="50" rx="8" class="box f-mint"/><text x="338.0" y="43.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">alloc(3)</text>
+<text x="10" y="112" font-size="26" class="b" text-anchor="start" xml:space="preserve">陣列沒有 field，大小由參數決定</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 147">
+<rect x="4" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="18.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="32" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="46.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="60" y="8" width="28" height="50" rx="0" class="box f-yellow"/><text x="74.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="88" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="102.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="116" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="130.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="144" y="8" width="28" height="50" rx="0" class="box f-yellow"/><text x="158.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="172" y="8" width="28" height="50" rx="0" class="box f-yellow"/><text x="186.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="200" y="8" width="28" height="50" rx="0" class="box f-yellow"/><text x="214.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="228" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="242.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="256" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="270.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="284" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="298.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="312" y="8" width="28" height="50" rx="0" class="box f-yellow"/><text x="326.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="340" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="354.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="368" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="382.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="396" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="410.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="424" y="8" width="28" height="50" rx="0" class="box f-white"/><text x="438.0" y="40.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<text x="4" y="98" font-size="30" class="b" text-anchor="start" xml:space="preserve">16 圈</text>
+<text x="4" y="136" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">y 再大也是 16 圈，遇到 1 才加</text>
+</svg>

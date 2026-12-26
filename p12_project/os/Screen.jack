@@ -1,0 +1,132 @@
+/** 畫圖：512 x 256 個點，左上角是 (0, 0)。
+
+    螢幕從 RAM[16384] 開始，每列 32 格，每格管 16 個點，最低位是最左邊的點。
+    每次只能讀寫一整格，所以長條盡量一格一格畫，比一點一點快很多。 */
+class Screen {
+
+    static Array screen;    // 螢幕記憶體
+    static Array bits;      // bits[i] 只有第 i 位是 1
+    static boolean black;   // 目前的顏色
+
+    function void init() {
+        var int i, bit;
+        let screen = 16384;
+        let black = true;
+        let bits = Array.new(16);
+        let bit = 1;
+        while (i < 16) {
+            let bits[i] = bit;
+            let bit = bit + bit;
+            let i = i + 1;
+        }
+        return;
+    }
+
+    function void clearScreen() {
+        var int i;
+        while (i < 8192) {
+            let screen[i] = 0;
+            let i = i + 1;
+        }
+        return;
+    }
+
+    function void setColor(boolean b) {
+        let black = b;
+        return;
+    }
+
+    // 把一格裡 mask 是 1 的那幾個點塗成目前的顏色，其他點不變。
+    function void paint(int address, int mask) {
+        if (black) { let screen[address] = screen[address] | mask; }
+        else { let screen[address] = screen[address] & ~mask; }
+        return;
+    }
+
+    function boolean isOutside(int x, int y) {
+        return (x < 0) | (x > 511) | (y < 0) | (y > 255);
+    }
+
+    function void drawPixel(int x, int y) {
+        if (Screen.isOutside(x, y)) { do Sys.error(7); }
+        do Screen.paint((y * 32) + (x / 16), bits[x & 15]);   // x & 15 是 x 除以 16 的餘數
+        return;
+    }
+
+    /** 水平線和垂直線當成很細的長方形。斜線從左邊走到右邊，每一步往右或往上下一格。 */
+    function void drawLine(int x1, int y1, int x2, int y2) {
+        var int dx, dy, a, b, diff, address, bit, nextRow;
+        if (Screen.isOutside(x1, y1) | Screen.isOutside(x2, y2)) { do Sys.error(8); }
+        if (x1 > x2) { do Screen.drawLine(x2, y2, x1, y1); return; }
+        let dx = x2 - x1;
+        let dy = Math.abs(y2 - y1);
+        if ((dx = 0) | (dy = 0)) {
+            do Screen.drawRectangle(x1, Math.min(y1, y2), x2, Math.max(y1, y2));
+            return;
+        }
+        if (y1 < y2) { let nextRow = 32; }
+        else { let nextRow = -32; }
+
+        let address = (y1 * 32) + (x1 / 16);
+        let bit = bits[x1 & 15];
+        // diff = a * dy - b * dx：小於 0 表示走得太陡，該往右
+        while (~(a > dx) & ~(b > dy)) {
+            do Screen.paint(address, bit);
+            if (diff < 0) {
+                let a = a + 1;
+                let diff = diff + dy;
+                let bit = bit + bit;
+                if (bit = 0) {   // 超過第 15 位，換右邊那一格
+                    let bit = 1;
+                    let address = address + 1;
+                }
+            } else {
+                let b = b + 1;
+                let diff = diff - dx;
+                let address = address + nextRow;
+            }
+        }
+        return;
+    }
+
+    /** 實心長方形。頭尾兩格可能只塗一部分，中間的整格一起塗。 */
+    function void drawRectangle(int x1, int y1, int x2, int y2) {
+        var int first, last, left, right, address;
+        if ((x1 > x2) | (y1 > y2) | Screen.isOutside(x1, y1) | Screen.isOutside(x2, y2)) { do Sys.error(9); }
+        let first = (y1 * 32) + (x1 / 16);
+        let last = (y1 * 32) + (x2 / 16);
+        let left = -bits[x1 & 15];                         // 第 x1 & 15 位以上都是 1
+        let right = bits[x2 & 15] + bits[x2 & 15] - 1;     // 第 x2 & 15 位以下都是 1
+        if (first = last) { let left = left & right; }
+
+        while (~(y1 > y2)) {
+            do Screen.paint(first, left);
+            if (first < last) {
+                let address = first + 1;
+                while (address < last) {
+                    let screen[address] = black;   // true 是 -1，剛好 16 個點全黑
+                    let address = address + 1;
+                }
+                do Screen.paint(last, right);
+            }
+            let first = first + 32;
+            let last = last + 32;
+            let y1 = y1 + 1;
+        }
+        return;
+    }
+
+    /** 實心圓：一疊水平線，離圓心 dy 的那列左右各畫 sqrt(r * r - dy * dy) 點。整個圓都要在螢幕裡。 */
+    function void drawCircle(int x, int y, int r) {
+        var int dy, half;
+        if (Screen.isOutside(x, y)) { do Sys.error(12); }
+        if ((r < 0) | (r > 181) | Screen.isOutside(x - r, y - r) | Screen.isOutside(x + r, y + r)) { do Sys.error(13); }
+        while (~(dy > r)) {
+            let half = Math.sqrt((r * r) - (dy * dy));
+            do Screen.drawRectangle(x - half, y - dy, x + half, y - dy);
+            do Screen.drawRectangle(x - half, y + dy, x + half, y + dy);
+            let dy = dy + 1;
+        }
+        return;
+    }
+}

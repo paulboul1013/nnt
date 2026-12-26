@@ -1,0 +1,13 @@
+/** 陣列。大小由參數決定，不是看有幾個 field，所以 new 是 function，自己去借記憶體。 */
+class Array {
+
+    function Array new(int size) {
+        if (size < 1) { do Sys.error(2); }
+        return Memory.alloc(size);
+    }
+
+    method void dispose() {
+        do Memory.deAlloc(this);
+        return;
+    }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "points",
+  "section": "Jack 作業系統",
+  "stage": "陷阱",
+  "title": "四個自己寫 OS 才會踩的坑",
+  "highlight": "才會踩的坑",
+  "subtitle": "以前寫程式不用管，因為 OS 幫你擋掉了",
+  "points": [
+    {
+      "icon": "🔁",
+      "heading": "乘法裡不能寫 *",
+      "color": "blue",
+      "tech": "20a.svg",
+      "lines": [
+        "`*` 會變成呼叫 `Math.multiply`，",
+        "要寫 `x + x`；除法也一樣。"
+      ]
+    },
+    {
+      "icon": "💥",
+      "heading": "平方會溢位",
+      "color": "apricot",
+      "tech": "20b.svg",
+      "lines": [
+        "一格最多 32767。",
+        "開根號、畫圓都要先防這件事。"
+      ]
+    },
+    {
+      "icon": "➖",
+      "heading": "-32768 沒有正的版本",
+      "color": "purple",
+      "tech": "20c.svg",
+      "lines": [
+        "取絕對值以後還是負的，",
+        "負數乘除時要特別小心。"
+      ]
+    },
+    {
+      "icon": "📦",
+      "heading": "Array.new 是 function",
+      "color": "mint",
+      "tech": "20d.svg",
+      "lines": [
+        "寫成 constructor 會先多借一次，",
+        "所以骨架故意寫 `function`。"
+      ]
+    }
+  ],
+  "body": [
+    "就算出現錯誤，**訊息也不會告訴你原因**，只會看到答案怪怪的，或一直跑不完。",
+    "共同的原因：你現在就是最底層，**下面沒有人幫你處理例外**了。"
+  ]
+}

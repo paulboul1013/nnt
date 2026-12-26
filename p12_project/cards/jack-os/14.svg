@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<rect x="8" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="8" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="8" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="35" font-size="26" class="mono faint" text-anchor="end" xml:space="preserve">0</text>
+<rect x="8" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="44" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="44" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="71" font-size="26" class="mono faint" text-anchor="end" xml:space="preserve">0</text>
+<rect x="8" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="80" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="80" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="107" font-size="26" class="mono faint" text-anchor="end" xml:space="preserve">0</text>
+<rect x="8" y="116" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="116" width="36" height="36" class="line thin f-ink"/>
+<rect x="80" y="116" width="36" height="36" class="line thin f-ink"/>
+<rect x="116" y="116" width="36" height="36" class="line thin f-ink"/>
+<rect x="152" y="116" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="116" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="116" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="116" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="143" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">14</text>
+<rect x="8" y="152" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="152" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="152" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="152" width="36" height="36" class="line thin f-ink"/>
+<rect x="152" y="152" width="36" height="36" class="line thin f-ink"/>
+<rect x="188" y="152" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="152" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="152" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="179" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">24</text>
+<rect x="8" y="188" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="188" width="36" height="36" class="line thin f-ink"/>
+<rect x="80" y="188" width="36" height="36" class="line thin f-ink"/>
+<rect x="116" y="188" width="36" height="36" class="line thin f-ink"/>
+<rect x="152" y="188" width="36" height="36" class="line thin f-ink"/>
+<rect x="188" y="188" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="188" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="188" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="215" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">30</text>
+<rect x="8" y="224" width="36" height="36" class="line thin f-ink"/>
+<rect x="44" y="224" width="36" height="36" class="line thin f-ink"/>
+<rect x="80" y="224" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="224" width="36" height="36" class="line thin f-ink"/>
+<rect x="152" y="224" width="36" height="36" class="line thin f-ink"/>
+<rect x="188" y="224" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="224" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="224" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="251" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">27</text>
+<rect x="8" y="260" width="36" height="36" class="line thin f-ink"/>
+<rect x="44" y="260" width="36" height="36" class="line thin f-ink"/>
+<rect x="80" y="260" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="260" width="36" height="36" class="line thin f-ink"/>
+<rect x="152" y="260" width="36" height="36" class="line thin f-ink"/>
+<rect x="188" y="260" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="260" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="260" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="287" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">27</text>
+<rect x="8" y="296" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="296" width="36" height="36" class="line thin f-ink"/>
+<rect x="80" y="296" width="36" height="36" class="line thin f-ink"/>
+<rect x="116" y="296" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="296" width="36" height="36" class="line thin f-ink"/>
+<rect x="188" y="296" width="36" height="36" class="line thin f-ink"/>
+<rect x="224" y="296" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="296" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="323" font-size="26" class="mono b" text-anchor="end" xml:space="preserve">54</text>
+<rect x="8" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="332" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="332" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="359" font-size="26" class="mono faint" text-anchor="end" xml:space="preserve">0</text>
+<rect x="8" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="44" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="80" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="116" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="152" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="188" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="224" y="368" width="36" height="36" class="line thin f-white"/>
+<rect x="260" y="368" width="36" height="36" class="line thin f-white"/>
+<text x="350" y="395" font-size="26" class="mono faint" text-anchor="end" xml:space="preserve">0</text>
+<text x="152" y="434" font-size="26" class="b" text-anchor="middle" xml:space="preserve">8 格寬、11 格高</text>
+<path d="M 362 134 L 392 134" class="line " marker-end="url(#arrow)"/>
+<rect x="400" y="108" width="64" height="50" rx="8" class="box f-yellow"/><text x="432.0" y="142.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">14</text>
+<text x="478" y="142" font-size="22" class="mono b sm" text-anchor="start" xml:space="preserve">= 2+4+8</text>
+<text x="400" y="200" font-size="26" class="" text-anchor="start" xml:space="preserve">第 1、2、3 格</text>
+<text x="400" y="236" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">（從 0 數起）</text>
+<line x1="400" y1="262" x2="620" y2="262" class="line thin dash"/>
+<text x="400" y="302" font-size="26" class="muted" text-anchor="start" xml:space="preserve">右邊 2 欄、</text>
+<text x="400" y="338" font-size="26" class="muted" text-anchor="start" xml:space="preserve">最下面 1 列</text>
+<text x="400" y="374" font-size="26" class="muted" text-anchor="start" xml:space="preserve">固定留白當間隔</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">RAM[24576]</text>
+<text x="186" y="32" font-size="26" class="muted" text-anchor="start" xml:space="preserve">隨時間的變化（由左到右）</text>
+<rect x="8" y="48" width="97" height="60" rx="8" class="box f-white"/><text x="56.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="111" y="48" width="97" height="60" rx="8" class="box f-white"/><text x="159.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="214" y="48" width="97" height="60" rx="8" class="box f-yellow"/><text x="262.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">75</text>
+<rect x="317" y="48" width="97" height="60" rx="8" class="box f-yellow"/><text x="365.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">75</text>
+<rect x="420" y="48" width="97" height="60" rx="8" class="box f-yellow"/><text x="468.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">75</text>
+<rect x="523" y="48" width="97" height="60" rx="8" class="box f-white"/><text x="571.5" y="87.8" font-size="28" class="mono b" text-anchor="middle" xml:space="preserve">0</text>
+<text x="108" y="146" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">沒人按</text>
+<text x="365" y="146" font-size="24" class="b sm" text-anchor="middle" xml:space="preserve">K 一直按著</text>
+<text x="571" y="146" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">放開</text>
+<rect x="8" y="172" width="300" height="82" rx="10" class="box f-blue"/>
+<text x="22" y="206" font-size="26" class="b" text-anchor="start" xml:space="preserve">① 等到不是 0</text>
+<text x="54" y="240" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">有人按了</text>
+<rect x="320" y="172" width="300" height="82" rx="10" class="box f-yellow"/>
+<text x="334" y="206" font-size="26" class="b" text-anchor="start" xml:space="preserve">② 記住 c = 75</text>
+<text x="366" y="240" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">是 K</text>
+<rect x="8" y="266" width="300" height="82" rx="10" class="box f-blue"/>
+<text x="22" y="300" font-size="26" class="b" text-anchor="start" xml:space="preserve">③ 等到變回 0</text>
+<text x="54" y="334" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">放開才算數</text>
+<rect x="320" y="266" width="300" height="82" rx="10" class="box f-mint"/>
+<text x="334" y="300" font-size="26" class="b" text-anchor="start" xml:space="preserve">④ 印出 c，回傳</text>
+<text x="366" y="334" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">游標往右一格</text>
+<text x="8" y="388" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">readLine</text>
+<text x="146" y="388" font-size="26" class="" text-anchor="start" xml:space="preserve">一直 readChar，直到按 Enter（128）</text>
+<text x="8" y="426" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">readInt</text>
+<text x="146" y="426" font-size="26" class="" text-anchor="start" xml:space="preserve">readLine 之後，再轉成數字</text>
+</svg>

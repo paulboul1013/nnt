@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="436" y="30" font-size="26" class="b" text-anchor="middle" xml:space="preserve">整個 RAM</text>
+<rect x="356" y="44" width="160" height="54" rx="8" class="box f-white"/><text x="436.0" y="80.1" font-size="26" class="" text-anchor="middle" xml:space="preserve"></text>
+<text x="530" y="81" font-size="26" class="mono muted" text-anchor="start" xml:space="preserve">0</text>
+<rect x="356" y="102" width="160" height="54" rx="8" class="box f-white"/><text x="436.0" y="138.1" font-size="26" class="" text-anchor="middle" xml:space="preserve"></text>
+<text x="530" y="139" font-size="26" class="mono muted" text-anchor="start" xml:space="preserve">1</text>
+<text x="436" y="186" font-size="26" class="b" text-anchor="middle" xml:space="preserve">⋮</text>
+<rect x="356" y="198" width="160" height="54" rx="8" class="box f-yellow"/><text x="436.0" y="234.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">17</text>
+<text x="530" y="235" font-size="26" class="mono muted" text-anchor="start" xml:space="preserve">5000</text>
+<text x="436" y="282" font-size="26" class="b" text-anchor="middle" xml:space="preserve">⋮</text>
+<rect x="356" y="294" width="160" height="54" rx="8" class="box f-apricot"/><text x="436.0" y="330.1" font-size="26" class="" text-anchor="middle" xml:space="preserve">螢幕</text>
+<text x="530" y="331" font-size="26" class="mono muted" text-anchor="start" xml:space="preserve">16384</text>
+<rect x="356" y="352" width="160" height="54" rx="8" class="box f-purple"/><text x="436.0" y="388.1" font-size="26" class="" text-anchor="middle" xml:space="preserve">鍵盤</text>
+<text x="530" y="389" font-size="26" class="mono muted" text-anchor="start" xml:space="preserve">24576</text>
+<text x="8" y="68" font-size="24" class="muted sm" text-anchor="start" xml:space="preserve">static Array</text>
+<rect x="8" y="80" width="150" height="54" rx="8" class="box f-mint"/><text x="83.0" y="116.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">ram = 0</text>
+<line x1="164" y1="100" x2="348" y2="72" class="line " marker-end="url(#arrow)"/>
+<text x="256" y="64" font-size="24" class="muted sm" text-anchor="middle" xml:space="preserve">起點是 0</text>
+<text x="8" y="208" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">ram[5000]</text>
+<text x="8" y="246" font-size="26" class="" text-anchor="start" xml:space="preserve">= 起點 + 5000</text>
+<text x="8" y="284" font-size="26" class="" text-anchor="start" xml:space="preserve">= 0 + 5000</text>
+<path d="M 200 238 L 348 232" class="line " marker-end="url(#arrow)"/>
+<rect x="8" y="318" width="316" height="48" rx="8" class="box f-mint"/><text x="166.0" y="351.1" font-size="26" class="b" text-anchor="middle" xml:space="preserve">peek(5000) → 17</text>
+<rect x="8" y="378" width="316" height="48" rx="8" class="box f-mint"/><text x="166.0" y="411.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">poke(5000, 17)</text>
+</svg>

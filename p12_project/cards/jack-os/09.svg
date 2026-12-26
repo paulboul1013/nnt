@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="26" font-size="26" class="b" text-anchor="start" xml:space="preserve">歸還前</text>
+<text x="100" y="26" font-size="26" class="muted" text-anchor="start" xml:space="preserve">空地只有一塊</text>
+<rect x="8" y="40" width="44" height="50" rx="0" class="box f-white"/><text x="30.0" y="72.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="52" y="40" width="88" height="50" rx="0" class="box f-cream"/><text x="96.0" y="72.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">14325</text>
+<rect x="140" y="40" width="84" height="50" rx="0" class="box f-white"/><text x="182.0" y="72.7" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">空</text>
+<rect x="224" y="40" width="44" height="50" rx="0" class="box f-white"/><text x="246.0" y="73.4" font-size="24" class="mono faint sm" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="268" y="40" width="44" height="50" rx="0" class="box f-cream"/><text x="290.0" y="73.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="312" y="40" width="44" height="50" class="box f-mint"/>
+<rect x="356" y="40" width="44" height="50" class="box f-mint"/>
+<rect x="400" y="40" width="44" height="50" rx="0" class="box f-white"/><text x="422.0" y="73.4" font-size="24" class="mono faint sm" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="444" y="40" width="44" height="50" rx="0" class="box f-cream"/><text x="466.0" y="73.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="488" y="40" width="44" height="50" class="box f-mint"/>
+<rect x="532" y="40" width="44" height="50" class="box f-mint"/>
+<rect x="576" y="40" width="44" height="50" class="box f-mint"/>
+<text x="312" y="114" font-size="22" class="muted sm" text-anchor="start" xml:space="preserve">使用中</text>
+<text x="488" y="114" font-size="22" class="muted sm" text-anchor="start" xml:space="preserve">使用中</text>
+<line x1="8" y1="136" x2="620" y2="136" class="line thin dash"/>
+<text x="8" y="178" font-size="26" class="mono b" text-anchor="start" xml:space="preserve">deAlloc(16381)</text>
+<text x="236" y="178" font-size="26" class="muted" text-anchor="start" xml:space="preserve">16381 − 2 = 16379，標籤在這</text>
+<rect x="8" y="246" width="86" height="50" rx="0" class="box f-yellow"/><text x="51.0" y="278.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">16379</text>
+<rect x="94" y="246" width="88" height="50" rx="0" class="box f-cream"/><text x="138.0" y="278.7" font-size="22" class="mono b sm" text-anchor="middle" xml:space="preserve">14325</text>
+<rect x="182" y="246" width="42" height="50" rx="0" class="box f-white"/><text x="203.0" y="278.7" font-size="22" class="muted sm" text-anchor="middle" xml:space="preserve">空</text>
+<rect x="224" y="246" width="44" height="50" rx="0" class="box f-white"/><text x="246.0" y="279.4" font-size="24" class="mono faint sm" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="268" y="246" width="44" height="50" rx="0" class="box f-cream"/><text x="290.0" y="279.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="312" y="246" width="44" height="50" class="box f-mint"/>
+<rect x="356" y="246" width="44" height="50" class="box f-mint"/>
+<rect x="400" y="246" width="44" height="50" rx="0" class="box f-white"/><text x="422.0" y="279.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="444" y="246" width="44" height="50" rx="0" class="box f-cream"/><text x="466.0" y="279.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="488" y="246" width="44" height="50" class="box f-white"/>
+<rect x="532" y="246" width="44" height="50" class="box f-white"/>
+<rect x="576" y="246" width="44" height="50" class="box f-white"/>
+<path d="M 47 240 L 47 208 L 422 208 L 422 238" class="line " marker-end="url(#arrow)"/>
+<text x="400" y="320" font-size="22" class="mono b sm" text-anchor="start" xml:space="preserve">16379</text>
+<text x="488" y="320" font-size="22" class="b sm" text-anchor="start" xml:space="preserve">變回空地</text>
+<text x="312" y="320" font-size="22" class="muted sm" text-anchor="start" xml:space="preserve">使用中</text>
+<text x="8" y="372" font-size="26" class="" text-anchor="start" xml:space="preserve">① 自己的 next 寫 0：我是最後一塊</text>
+<text x="8" y="412" font-size="26" class="" text-anchor="start" xml:space="preserve">② 原本最後一塊的 next 改成 16379</text>
+</svg>

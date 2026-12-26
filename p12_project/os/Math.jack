@@ -1,0 +1,88 @@
+/** 數學。硬體只會加減，乘、除、開根號都是一個位元一個位元算，最多 16 圈。
+
+    這個類別裡不能寫 * 和 /，它們就是在呼叫這裡的 multiply 和 divide。 */
+class Math {
+
+    static Array powersOfTwo;   // 1、2、4……第 15 個是 -32768
+    static int remainder;       // divideNegative 目前還剩多少沒分完
+
+    function void init() {
+        var int i, power;
+        let powersOfTwo = Array.new(16);
+        let power = 1;
+        while (i < 16) {
+            let powersOfTwo[i] = power;
+            let power = power + power;
+            let i = i + 1;
+        }
+        return;
+    }
+
+    /** 直式乘法：y 的第 i 位是 1，就加上 x * 2^i。負數和溢位都不用特別處理。 */
+    function int multiply(int x, int y) {
+        var int sum, i;
+        while (~(y = 0)) {
+            if (~((y & powersOfTwo[i]) = 0)) {
+                let sum = sum + x;
+                let y = y - powersOfTwo[i];   // 用過的位元清掉，y 變成 0 就能提早結束
+            }
+            let x = x + x;
+            let i = i + 1;
+        }
+        return sum;
+    }
+
+    /** 只留整數部分，-7 / 2 是 -3。
+        先把兩邊都變成負數再除：-32768 沒有對應的正數，但每個正數都有對應的負數。 */
+    function int divide(int x, int y) {
+        var int quotient;
+        if (y = 0) { do Sys.error(3); }
+        let quotient = Math.divideNegative(-Math.abs(x), -Math.abs(y));
+        if ((x < 0) = (y < 0)) { return quotient; }
+        return -quotient;
+    }
+
+    // x 不是正數、y 是負數。y 一路加倍到比 x 還遠，再一層一層回頭：商乘 2，夠扣就再加 1。
+    function int divideNegative(int x, int y) {
+        var int quotient;
+        if ((y < x) | (y > -1)) {   // 加倍後不再是負數，就是溢位了，也算太遠
+            let remainder = x;
+            return 0;
+        }
+        let quotient = Math.divideNegative(x, y + y);
+        let quotient = quotient + quotient;
+        if (remainder > y) { return quotient; }
+        let remainder = remainder - y;
+        return quotient + 1;
+    }
+
+    /** 從大的位元開始猜，平方沒超過 x 就留下。答案最多 181，所以從 2^7 開始。 */
+    function int sqrt(int x) {
+        var int root, guess, square, i;
+        if (x < 0) { do Sys.error(4); }
+        let i = 7;
+        while (i > -1) {
+            let guess = root + powersOfTwo[i];
+            let square = Math.multiply(guess, guess);
+            if ((square > 0) & ~(square > x)) { let root = guess; }   // 溢位會變成負數
+            let i = i - 1;
+        }
+        return root;
+    }
+
+    function int max(int a, int b) {
+        if (a > b) { return a; }
+        return b;
+    }
+
+    function int min(int a, int b) {
+        if (a < b) { return a; }
+        return b;
+    }
+
+    /** abs(-32768) 還是 -32768，因為 32768 放不進 16 位元。 */
+    function int abs(int x) {
+        if (x < 0) { return -x; }
+        return x;
+    }
+}

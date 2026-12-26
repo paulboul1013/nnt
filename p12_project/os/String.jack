@@ -1,0 +1,103 @@
+/** 字串：最多能裝幾個字、現在有幾個字，還有放字元的陣列。 */
+class String {
+
+    field Array chars;
+    field int capacity, count;
+
+    /** maxLength 可以是 0，這時不借陣列，因為陣列至少要 1 格。 */
+    constructor String new(int maxLength) {
+        if (maxLength < 0) { do Sys.error(14); }
+        if (maxLength > 0) { let chars = Array.new(maxLength); }
+        let capacity = maxLength;
+        let count = 0;
+        return this;
+    }
+
+    method void dispose() {
+        if (capacity > 0) { do chars.dispose(); }
+        do Memory.deAlloc(this);
+        return;
+    }
+
+    method int length() {
+        return count;
+    }
+
+    method char charAt(int j) {
+        if ((j < 0) | ~(j < count)) { do Sys.error(15); }
+        return chars[j];
+    }
+
+    method void setCharAt(int j, char c) {
+        if ((j < 0) | ~(j < count)) { do Sys.error(16); }
+        let chars[j] = c;
+        return;
+    }
+
+    /** 回傳自己，才能寫成 let s = s.appendChar(c)。編譯器產生字串常數也靠這一點。 */
+    method String appendChar(char c) {
+        if (count = capacity) { do Sys.error(17); }
+        let chars[count] = c;
+        let count = count + 1;
+        return this;
+    }
+
+    method void eraseLastChar() {
+        if (count = 0) { do Sys.error(18); }
+        let count = count - 1;
+        return;
+    }
+
+    /** 開頭可以有負號，讀到不是數字的字就停。 */
+    method int intValue() {
+        var int value, i;
+        var boolean negative, stop;
+        if (count > 0) { let negative = (chars[0] = 45); }
+        if (negative) { let i = 1; }
+        while ((i < count) & ~stop) {
+            if ((chars[i] < 48) | (chars[i] > 57)) { let stop = true; }
+            else {
+                let value = (value * 10) + (chars[i] - 48);
+                let i = i + 1;
+            }
+        }
+        if (negative) { return -value; }
+        return value;
+    }
+
+    /** 改成這個數字，原本的字全部不要。 */
+    method void setInt(int val) {
+        let count = 0;
+        if (val < 0) { do appendDigit(45); }
+        do appendNumber(val);
+        return;
+    }
+
+    // 先接前面的位數，再接最後一位。負數不先變正數，因為 -32768 沒有對應的正數。
+    method void appendNumber(int val) {
+        var int rest;
+        let rest = val / 10;
+        if (~(rest = 0)) { do appendNumber(rest); }
+        do appendDigit(48 + Math.abs(val - (rest * 10)));
+        return;
+    }
+
+    // 和 appendChar 一樣，只有裝不下時的錯誤碼不同。
+    method void appendDigit(char c) {
+        if (count = capacity) { do Sys.error(19); }
+        do appendChar(c);
+        return;
+    }
+
+    function char newLine() {
+        return 128;
+    }
+
+    function char backSpace() {
+        return 129;
+    }
+
+    function char doubleQuote() {
+        return 34;
+    }
+}

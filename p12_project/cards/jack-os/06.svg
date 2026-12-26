@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 440">
+<text x="8" y="32" font-size="26" class="b" text-anchor="start" xml:space="preserve">√30 是多少？</text>
+<text x="620" y="32" font-size="26" class="muted" text-anchor="end" xml:space="preserve">從大的位元開始試</text>
+<text x="90" y="84" font-size="26" class="b" text-anchor="middle" xml:space="preserve">試試看</text>
+<text x="290" y="84" font-size="26" class="b" text-anchor="middle" xml:space="preserve">平方</text>
+<text x="450" y="84" font-size="26" class="b" text-anchor="middle" xml:space="preserve">≤ 30？</text>
+<text x="570" y="84" font-size="26" class="b" text-anchor="middle" xml:space="preserve">y</text>
+<rect x="10" y="104" width="160" height="54" rx="8" class="box f-white"/><text x="90.0" y="139.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">0 + 8 = 8</text>
+<line x1="176" y1="131" x2="226" y2="131" class="line thin" marker-end="url(#arrow)"/>
+<rect x="234" y="104" width="112" height="54" rx="8" class="box f-white"/><text x="290.0" y="140.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">64</text>
+<text x="450" y="140" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">✗ 太大</text>
+<rect x="534" y="104" width="72" height="54" rx="8" class="box f-white"/><text x="570.0" y="140.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="10" y="176" width="160" height="54" rx="8" class="box f-white"/><text x="90.0" y="211.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">0 + 4 = 4</text>
+<line x1="176" y1="203" x2="226" y2="203" class="line thin" marker-end="url(#arrow)"/>
+<rect x="234" y="176" width="112" height="54" rx="8" class="box f-blue"/><text x="290.0" y="212.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">16</text>
+<text x="450" y="212" font-size="26" class="b" text-anchor="middle" xml:space="preserve">✓ 留下</text>
+<rect x="534" y="176" width="72" height="54" rx="8" class="box f-mint"/><text x="570.0" y="212.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="10" y="248" width="160" height="54" rx="8" class="box f-white"/><text x="90.0" y="283.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">4 + 2 = 6</text>
+<line x1="176" y1="275" x2="226" y2="275" class="line thin" marker-end="url(#arrow)"/>
+<rect x="234" y="248" width="112" height="54" rx="8" class="box f-white"/><text x="290.0" y="284.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">36</text>
+<text x="450" y="284" font-size="26" class="muted" text-anchor="middle" xml:space="preserve">✗ 太大</text>
+<rect x="534" y="248" width="72" height="54" rx="8" class="box f-white"/><text x="570.0" y="284.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="10" y="320" width="160" height="54" rx="8" class="box f-white"/><text x="90.0" y="355.4" font-size="24" class="mono b sm" text-anchor="middle" xml:space="preserve">4 + 1 = 5</text>
+<line x1="176" y1="347" x2="226" y2="347" class="line thin" marker-end="url(#arrow)"/>
+<rect x="234" y="320" width="112" height="54" rx="8" class="box f-blue"/><text x="290.0" y="356.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">25</text>
+<text x="450" y="356" font-size="26" class="b" text-anchor="middle" xml:space="preserve">✓ 留下</text>
+<rect x="534" y="320" width="72" height="54" rx="8" class="box f-yellow"/><text x="570.0" y="356.1" font-size="26" class="mono b" text-anchor="middle" xml:space="preserve">5</text>
+<line x1="8" y1="392" x2="620" y2="392" class="line thin dash"/>
+<text x="8" y="428" font-size="26" class="muted" text-anchor="start" xml:space="preserve">前面還試過 128、64、32、16，都太大</text>
+</svg>
