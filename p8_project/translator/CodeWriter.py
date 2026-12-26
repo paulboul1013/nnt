@@ -10,6 +10,7 @@ FIXED = {"temp": (5, 8), "pointer": (3, 2)}                                  # (
 SAVED = ["LCL", "ARG", "THIS", "THAT"]   # call 依這個順序存在返回位址後面，return 從後面往回還原
 STACK_START = 256
 MAX_CONSTANT = 32767   # A 指令只有 15 位元放數字
+CALL, RETURN = "$$CALL", "$$RETURN"   # 共用子程序的標籤；VM 的名字裡不能有 $，所以不會撞名
 
 PUSH_D = ["@SP", "M=M+1", "A=M-1", "M=D"]   # 把 D 推入堆疊
 POP_D = ["@SP", "AM=M-1", "D=M"]            # 彈出到 D，之後 A 指著剛彈出的那一格
@@ -22,6 +23,7 @@ class CodeWriter:
         self._function = ""        # 目前在哪個函式裡，標籤要加上它的名字
         self._label_count = 0      # 標籤在整個 .asm 裡不能重複，換檔案也不歸零
         self._return_count = 0     # 同上，每個 call 一個返回標籤
+        self._shared = {}          # 用到的共用子程序：標籤 → 寫出它的方法，close 時才寫在檔尾
         if bootstrap:
             self.writeComment("bootstrap")
             self._write([f"@{STACK_START}", "D=A", "@SP", "M=D"])
@@ -72,29 +74,47 @@ class CodeWriter:
         self._write([f"({name})"] + ["@SP", "M=M+1", "A=M-1", "M=0"] * local_count)
 
     def writeCall(self, name, argument_count):
+        """只交代三件事就跳到共用的 CALL：R13 是要去哪裡，R14 是 ARG 要從 SP 往回幾格，D 是返回位址。"""
+        self._shared[CALL] = self._write_shared_call
         return_label = self._scoped(f"ret.{self._return_count}")
         self._return_count += 1
-        self._write([f"@{return_label}", "D=A"] + PUSH_D)
+        self._write([
+            f"@{name}", "D=A", "@R13", "M=D",
+            f"@{1 + len(SAVED) + argument_count}", "D=A", "@R14", "M=D",   # 跨過 CALL 會存的 5 格和引數
+            f"@{return_label}", "D=A",
+            f"@{CALL}", "0;JMP",
+            f"({return_label})"])
+
+    def writeReturn(self):
+        self._shared[RETURN] = self._write_shared_return
+        self._write([f"@{RETURN}", "0;JMP"])
+
+    def close(self):
+        for write in self._shared.values():
+            write()
+        self._file.close()
+
+    def _write_shared_call(self):
+        self.writeComment("共用的 call")
+        self._write([f"({CALL})"] + PUSH_D)   # 返回位址
         for pointer in SAVED:
             self._write([f"@{pointer}", "D=M"] + PUSH_D)
         self._write([
             "@SP", "D=M", "@LCL", "M=D",
-            f"@{1 + len(SAVED) + argument_count}", "D=D-A", "@ARG", "M=D",   # 往回跨過剛存的 5 格和引數
-            f"@{name}", "0;JMP",
-            f"({return_label})"])
+            "@R14", "D=D-M", "@ARG", "M=D",
+            "@R13", "A=M", "0;JMP"])
 
-    def writeReturn(self):
+    def _write_shared_return(self):
         """R13 從 LCL 往回走，依序取出存起來的指標；R14 是返回位址。"""
+        self.writeComment("共用的 return")
         self._write([
+            f"({RETURN})",
             "@LCL", "D=M", "@R13", "M=D",
             f"@{1 + len(SAVED)}", "A=D-A", "D=M", "@R14", "M=D"])   # 沒有引數時，回傳值會蓋掉這一格，要先取出
         self._write(POP_D + ["@ARG", "A=M", "M=D", "D=A+1", "@SP", "M=D"])
         for pointer in reversed(SAVED):
             self._write(["@R13", "AM=M-1", "D=M", f"@{pointer}", "M=D"])
         self._write(["@R14", "A=M", "0;JMP"])
-
-    def close(self):
-        self._file.close()
 
     def _scoped(self, label):
         """不同函式可以有同名的標籤，翻譯後要加上函式名才不會重複。"""

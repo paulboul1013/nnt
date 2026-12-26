@@ -26,6 +26,7 @@ MUTANTS = {
         ('"@SP", "M=D"])\n        for pointer in reversed', '"@SP", "M=D", "@5", "D=A", "@R13", "A=M-D", "D=M", "@R14", "M=D"])\n        for pointer in reversed')]),
     "restore-order": ("四個指標的還原順序相反", "CodeWriter.py", [("in reversed(SAVED)", "in SAVED")]),
     "return-label": ("返回標籤不遞增", "CodeWriter.py", [("self._return_count += 1", "pass")]),
+    "shared-always": ("沒用到也寫共用子程序", "CodeWriter.py", [("self._shared = {}", "self._shared = {CALL: self._write_shared_call, RETURN: self._write_shared_return}")]),
     "bootstrap-jump": ("bootstrap 只跳到 Sys.init，沒有 call", "CodeWriter.py", [('self.writeCall("Sys.init", 0)', 'self._write(["@Sys.init", "0;JMP"])')]),
     "bootstrap-always": ("單一檔案也寫 bootstrap", "VMTranslator.py", [("bootstrap=len(sources) > 1", "bootstrap=True")]),
     "static-shared": ("static 不分檔案", "VMTranslator.py", [("writer.setFileName(source.stem)", "writer.setFileName(target.stem)")]),
